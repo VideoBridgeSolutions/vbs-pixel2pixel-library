@@ -12,6 +12,7 @@
  },
  "kg": 24,
  "form": null,
+ "mounts": [],
  "power": {
   "source": "mains",
   "typW": null,
@@ -41,6 +42,7 @@
  "family": "",
  "alsoFits": [],
  "pools": [],
+ "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
  "v": 1,

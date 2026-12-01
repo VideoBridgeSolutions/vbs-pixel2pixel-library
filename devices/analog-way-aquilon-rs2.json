@@ -12,6 +12,7 @@
  },
  "kg": 28.2,
  "form": null,
+ "mounts": [],
  "power": {
   "source": "mains",
   "typW": null,
@@ -32,6 +33,7 @@
    "side": "rear",
    "note": "2x HDMI 2.0, or 2x DP 1.2 as a separate version/option",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -47,6 +49,7 @@
    "side": "rear",
    "note": "Analog framelock: blackburst / tri-level sync",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -62,6 +65,7 @@
    "side": "rear",
    "note": "Loop output of framelock input",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -77,6 +81,7 @@
    "side": "rear",
    "note": "Count inferred from the 3 supplied 5-pin connectors; not confirmed as per-port count",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -92,6 +97,7 @@
    "side": "rear",
    "note": "Standard Ethernet LAN",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -107,6 +113,7 @@
    "side": "rear",
    "note": "Gigabit Ethernet; 64x64 channels @48 kHz; AES67 support",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -122,6 +129,7 @@
    "side": "rear",
    "note": "Manufacturer lists 2 USB plugs front and rear; split and connector type not confirmed",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -137,6 +145,7 @@
    "side": "front",
    "note": "Manufacturer lists 2 USB plugs front and rear; split and connector type not confirmed",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -152,6 +161,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -167,6 +177,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -179,7 +190,8 @@
    "label": "Input slot",
    "count": 4,
    "def": null,
-   "note": ""
+   "note": "",
+   "dir": null
   },
   {
    "id": "out",
@@ -187,7 +199,8 @@
    "label": "Output slot",
    "count": 3,
    "def": null,
-   "note": ""
+   "note": "",
+   "dir": null
   }
  ],
  "cards": [],
@@ -439,7 +452,7 @@
   "https://www.productioncentral.org/technology/analog-way/aql-rs2",
   "https://manuals.plus/analog-way/aquilon-rs2-4k8k-multi-screen-presentation-system-manual"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : typ_w (typical power consumption not published; only max 700 W), power_connector (AC inlet type not stated in datasheet/QSG; only '2 x power supply cords' mentioned), Tally/GPI-O connector type (db15 is a guess), USB connector type and exact front/rear split (sources only say 2 USB plugs, front and rear), Exact connector types of the rear panel for SDI (BNC assumed standard for SDI), Rear panel side placement of each port group (inferred from QSG, not an explicit per-port statement)\nIA — non confirmé : typ_w (no typical power consumption published; only max 700 W), power_connector (inlet type not stated in the datasheet or quick start guide; the 12-7 A rating is given but the connector is not), Tally/GPI-O connector count and exact pinout, Device sync ports: count and connector type (not in the manufacturer documents I found), USB: connector type and front/rear split (the manufacturer says 2 USB plugs, front and rear), Framelock BNC counts: 1 in + 1 loop out assumed from 'dedicated BNC with loop out'; one retailer lists 2x BNC, Rear-panel placement of each port group (the quick start guide does not give a per-connector front/rear list)",
  "defaultCfg": {
   "cards": {
@@ -460,8 +473,9 @@
  "family": "",
  "alsoFits": [],
  "pools": [],
+ "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 3,
- "updated": "2026-11-05T14:11:22.643Z"
+ "v": 4,
+ "updated": "2026-11-10T08:10:40.370Z"
 }

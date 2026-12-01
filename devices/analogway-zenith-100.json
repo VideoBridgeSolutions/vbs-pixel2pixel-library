@@ -12,6 +12,7 @@
  },
  "kg": 11.7,
  "form": null,
+ "mounts": [],
  "power": {
   "source": "mains",
   "typW": null,
@@ -32,6 +33,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -47,6 +49,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -62,6 +65,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -77,6 +81,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -92,6 +97,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -107,6 +113,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -122,6 +129,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -137,6 +145,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -152,6 +161,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -167,6 +177,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -182,6 +193,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -197,6 +209,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -212,6 +225,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -227,6 +241,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -242,6 +257,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -257,6 +273,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -272,6 +289,7 @@
    "side": "front",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -284,7 +302,8 @@
    "label": "Audio option slot",
    "count": 1,
    "def": null,
-   "note": "optional Dante/AES67 card: 2x Ethernet (redundant) + 2 analog stereo line in / 2 line out (3.5mm)"
+   "note": "optional Dante/AES67 card: 2x Ethernet (redundant) + 2 analog stereo line in / 2 line out (3.5mm)",
+   "dir": null
   }
  ],
  "cards": [],
@@ -568,6 +587,7 @@
  "family": "",
  "alsoFits": [],
  "pools": [],
+ "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
  "v": 3,

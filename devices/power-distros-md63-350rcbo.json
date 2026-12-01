@@ -12,6 +12,7 @@
  },
  "kg": null,
  "form": null,
+ "mounts": [],
  "power": {
   "source": "mains",
   "typW": null,
@@ -32,6 +33,7 @@
    "side": "front",
    "note": "19-pin; 12x 16A RCBO (6 per Socapex)",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -47,6 +49,7 @@
    "side": "front",
    "note": "16A RCBO each",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -62,6 +65,7 @@
    "side": "front",
    "note": "40A 4P RCD + 16A 4P MCB each",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -77,6 +81,7 @@
    "side": "front",
    "note": "40A 4P RCD + 32A 4P MCB each",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -100,6 +105,7 @@
  "family": "",
  "alsoFits": [],
  "pools": [],
+ "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
  "v": 1,

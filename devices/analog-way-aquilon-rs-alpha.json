@@ -12,6 +12,7 @@
  },
  "kg": 23.9,
  "form": null,
+ "mounts": [],
  "power": {
   "source": "mains",
   "typW": null,
@@ -32,6 +33,7 @@
    "side": "rear",
    "note": "HDMI 2.0, or DisplayPort 1.2 as option",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -47,6 +49,7 @@
    "side": "rear",
    "note": "Gigabit Ethernet, Dante 64x64 @48kHz, AES67 support, dual redundancy",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -62,6 +65,7 @@
    "side": "rear",
    "note": "Web RCS / API; default IP 192.168.2.140",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -77,6 +81,7 @@
    "side": "rear",
    "note": "Dedicated BNC with loop out; exact in/out count inferred from 'BNC with loop out'",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -92,6 +97,7 @@
    "side": "rear",
    "note": "Connector type not confirmed",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -107,6 +113,7 @@
    "side": "rear",
    "note": "2 USB plugs per quick start guide; type and location not confirmed",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -122,6 +129,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -137,6 +145,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -152,6 +161,7 @@
    "side": "front",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -164,7 +174,8 @@
    "label": "Input slot",
    "count": 2,
    "def": null,
-   "note": ""
+   "note": "",
+   "dir": null
   },
   {
    "id": "out",
@@ -172,7 +183,8 @@
    "label": "Output slot",
    "count": 1,
    "def": null,
-   "note": ""
+   "note": "",
+   "dir": null
   }
  ],
  "cards": [],
@@ -375,7 +387,7 @@
   "https://mail.analogway.com/emea/products/livepremier-presentation-systems/aquilon-rs-alpha/",
   "https://theatrixx.com/en/product/aquilon-rs-alpha/"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : typ_w (no typical power consumption published; only max and BTU/hr), max_w (datasheet says 400 W, quick start guide says 540 W; 400 W used), power_connector (inlet type not stated in the sources; 2 power cords are supplied), USB front/rear split and type (quick start guide says 2 USB plugs; USB-A assumed), Tally / GPI-O port count and connector (named in the quick start guide; MCO 5-pin connectors are supplied), Genlock (not confirmed for the RS alpha, so not listed), Exact rear-panel layout of the Ethernet control port and the front/rear side of each port\nIA — non confirmé : typ_w (no typical consumption published; only max 400 W, ~1365 BTU/hr), power_connector (inlet type not stated in the sources found), max_w conflict: datasheet 400 W vs quick start guide 540 W, front/rear side of each connector (not confirmed in text; the rear label on I/O is inferred), Genlock BNC count (in + loop out inferred), Tally/GPI-O connector type and pin count, USB connector type and location, Ethernet control port count and location",
  "defaultCfg": {
   "cards": {
@@ -392,8 +404,9 @@
  "family": "",
  "alsoFits": [],
  "pools": [],
+ "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 4,
- "updated": "2026-11-05T14:11:46.063Z"
+ "v": 5,
+ "updated": "2026-11-10T08:10:29.226Z"
 }

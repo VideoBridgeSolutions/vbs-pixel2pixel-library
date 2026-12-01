@@ -12,6 +12,7 @@
  },
  "kg": 1.7,
  "form": null,
+ "mounts": [],
  "power": {
   "source": "mains",
   "typW": null,
@@ -32,6 +33,7 @@
    "side": "rear",
    "note": "Side not confirmed in the datasheet text",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -47,6 +49,7 @@
    "side": "rear",
    "note": "Side not confirmed in the datasheet text. Four independent 1080p (or 1920x1200) outputs.",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -62,6 +65,7 @@
    "side": "front",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -190,6 +194,7 @@
  "family": "",
  "alsoFits": [],
  "pools": [],
+ "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
  "v": 2,

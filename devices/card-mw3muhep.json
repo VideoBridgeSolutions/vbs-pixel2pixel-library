@@ -12,6 +12,7 @@
  },
  "kg": null,
  "form": null,
+ "mounts": [],
  "power": {
   "source": "mains",
   "typW": null,
@@ -32,6 +33,7 @@
    "side": "rear",
    "note": "",
    "pool": "p1",
+   "optional": false,
    "mirror": null,
    "ord": 0,
    "shares": null
@@ -47,6 +49,7 @@
    "side": "rear",
    "note": "",
    "pool": "p1",
+   "optional": false,
    "mirror": null,
    "ord": 1,
    "shares": null
@@ -62,6 +65,7 @@
    "side": "rear",
    "note": "",
    "pool": "p1",
+   "optional": false,
    "mirror": null,
    "ord": 3,
    "shares": null
@@ -77,6 +81,7 @@
    "side": "rear",
    "note": "",
    "pool": "p1",
+   "optional": false,
    "mirror": null,
    "ord": 2,
    "shares": null
@@ -171,6 +176,7 @@
    "max": 8
   }
  ],
+ "cardDir": null,
  "cardMode": "fixed",
  "author": "vbs",
  "v": 2,

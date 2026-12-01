@@ -12,6 +12,7 @@
  },
  "kg": 24,
  "form": null,
+ "mounts": [],
  "power": {
   "source": "mains",
   "typW": null,
@@ -32,6 +33,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -47,6 +49,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -62,6 +65,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -77,6 +81,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -92,6 +97,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -107,6 +113,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -122,6 +129,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -137,6 +145,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -152,6 +161,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -164,7 +174,8 @@
    "label": "Input slot",
    "count": 3,
    "def": null,
-   "note": "HDMI/DP (2x HDMI 1.4a + 2x DP 1.1), Dual-link DVI (2x), SDI (4x 3G-SDI)"
+   "note": "HDMI/DP (2x HDMI 1.4a + 2x DP 1.1), Dual-link DVI (2x), SDI (4x 3G-SDI)",
+   "dir": null
   },
   {
    "id": "output-slot",
@@ -172,7 +183,8 @@
    "label": "Output slot",
    "count": 2,
    "def": null,
-   "note": "HDMI 1.4a (4x), SDI (4x 3G-SDI)"
+   "note": "HDMI 1.4a (4x), SDI (4x 3G-SDI)",
+   "dir": null
   },
   {
    "id": "output-mvr-slot",
@@ -180,7 +192,8 @@
    "label": "Output/MVR slot",
    "count": 1,
    "def": null,
-   "note": "HDMI 1.4a MVR card (2x)"
+   "note": "HDMI 1.4a MVR card (2x)",
+   "dir": null
   }
  ],
  "cards": [],
@@ -201,6 +214,7 @@
  "family": "",
  "alsoFits": [],
  "pools": [],
+ "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
  "v": 1,

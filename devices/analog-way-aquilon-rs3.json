@@ -12,6 +12,7 @@
  },
  "kg": 35,
  "form": null,
+ "mounts": [],
  "power": {
   "source": "mains",
   "typW": null,
@@ -32,6 +33,7 @@
    "side": "rear",
    "note": "2 dedicated Multiviewer outputs (a DP 1.2 variant exists separately)",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -47,6 +49,7 @@
    "side": "rear",
    "note": "64x64 ch @48kHz / 32x32 @96kHz; AES67; physical connector type RJ45 not explicitly confirmed in manufacturer text",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -62,6 +65,7 @@
    "side": "front",
    "note": "Manual: 2 USB ports on front panel; connector type assumed",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -77,6 +81,7 @@
    "side": "rear",
    "note": "Manual: 2 USB ports on rear panel; connector type assumed",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -92,6 +97,7 @@
    "side": "rear",
    "note": "Connector type not confirmed in sources found",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -107,6 +113,7 @@
    "side": "rear",
    "note": "Can also act as sync generator; connector type not confirmed",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -122,6 +129,7 @@
    "side": "rear",
    "note": "Unit ships with 3x MCO 5-pin connectors (likely mating GPIO plugs); count/type of GPIO sockets not confirmed",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -137,6 +145,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -152,6 +161,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -167,6 +177,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -182,6 +193,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -194,7 +206,8 @@
    "label": "Input connector cards (field-swappable)",
    "count": 6,
    "def": null,
-   "note": "HDMI 2.0 / DP 1.2 / 12G-SDI / HDMI 1.4 / NDI+12G-SDI / SFP+ / Optical / SDVoE options"
+   "note": "HDMI 2.0 / DP 1.2 / 12G-SDI / HDMI 1.4 / NDI+12G-SDI / SFP+ / Optical / SDVoE options",
+   "dir": null
   },
   {
    "id": "slot-2",
@@ -202,7 +215,8 @@
    "label": "Output connector cards (field-swappable)",
    "count": 3,
    "def": null,
-   "note": "HDMI 2.0 / DP 1.2 / 12G-SDI / SFP+ / Optical / SDVoE options"
+   "note": "HDMI 2.0 / DP 1.2 / 12G-SDI / SFP+ / Optical / SDVoE options",
+   "dir": null
   }
  ],
  "cards": [],
@@ -500,7 +514,7 @@
   "https://catalog.corporateav.net/avcat/ctl10693/index.cfm?manufacturer=analog-way&product=aql-rs3",
   "https://manuals.plus/m/7ed3ac0e9e06b1e4247f237535d8ee6d91dd9c64e6ff702bc96d41f55638062c.pdf"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : typ_w (typical power consumption not published in sources found), power_connector (inlet type not stated; datasheet only says 3x power supply cords included), Tally/GPI-O connector type and pin count, LAN control port count/speed, USB port count/type on front panel (taken from RS1/alpha guides), Weight and dimensions come from an older datasheet revision (current 2024 PDF text not fully readable), Rear-panel exact connector layout (not read from the PDF drawing)\nIA — non confirmé : typ_w (typical power consumption not published in sources found), power_connector (PSU inlet type not found; 3 power cords supplied), LAN/control Ethernet port count and location, Framelock connector type (BNC assumed), GPIO connector type and count (phoenix/MCO 5-pin assumed), Dante connector type (RJ45 assumed), USB connector type (USB-A assumed), Exact mm dimensions (converted from inches: 17.28x8.7x28.03 in), Weight in kg (converted from 77.16 lb, taken from a distributor listing, not the PDF itself), Rear vs front placement of ports other than USB (rear assumed)",
  "defaultCfg": {
   "cards": {
@@ -523,8 +537,9 @@
  "family": "",
  "alsoFits": [],
  "pools": [],
+ "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 3,
- "updated": "2026-11-05T14:11:09.292Z"
+ "v": 4,
+ "updated": "2026-11-10T08:10:45.780Z"
 }

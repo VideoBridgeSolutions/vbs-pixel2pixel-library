@@ -12,6 +12,7 @@
  },
  "kg": null,
  "form": null,
+ "mounts": [],
  "power": {
   "source": "mains",
   "typW": null,
@@ -32,6 +33,7 @@
    "side": "rear",
    "note": "",
    "pool": "m1",
+   "optional": false,
    "mirror": null,
    "ord": 0,
    "shares": null
@@ -47,6 +49,7 @@
    "side": "rear",
    "note": "",
    "pool": "m1",
+   "optional": false,
    "mirror": null,
    "ord": 6,
    "shares": null
@@ -62,6 +65,7 @@
    "side": "rear",
    "note": "",
    "pool": "m1",
+   "optional": false,
    "mirror": null,
    "ord": 5,
    "shares": null
@@ -77,6 +81,7 @@
    "side": "rear",
    "note": "",
    "pool": "m1",
+   "optional": false,
    "mirror": null,
    "ord": 4,
    "shares": null
@@ -92,6 +97,7 @@
    "side": "rear",
    "note": "",
    "pool": "m1",
+   "optional": false,
    "mirror": null,
    "ord": 3,
    "shares": null
@@ -107,6 +113,7 @@
    "side": "rear",
    "note": "",
    "pool": "m1",
+   "optional": false,
    "mirror": null,
    "ord": 2,
    "shares": null
@@ -122,6 +129,7 @@
    "side": "rear",
    "note": "",
    "pool": "m1",
+   "optional": false,
    "mirror": null,
    "ord": 1,
    "shares": null
@@ -137,6 +145,7 @@
    "side": "rear",
    "note": "",
    "pool": "m1",
+   "optional": false,
    "mirror": null,
    "ord": 7,
    "shares": null
@@ -152,6 +161,7 @@
    "side": "rear",
    "note": "",
    "pool": "m2",
+   "optional": false,
    "mirror": null,
    "ord": 8,
    "shares": {
@@ -170,6 +180,7 @@
    "side": "rear",
    "note": "",
    "pool": "m2",
+   "optional": false,
    "mirror": null,
    "ord": 9,
    "shares": {
@@ -188,6 +199,7 @@
    "side": "rear",
    "note": "",
    "pool": "m2",
+   "optional": false,
    "mirror": null,
    "ord": 10,
    "shares": {
@@ -206,6 +218,7 @@
    "side": "rear",
    "note": "",
    "pool": "m2",
+   "optional": false,
    "mirror": null,
    "ord": 11,
    "shares": {
@@ -350,6 +363,7 @@
    "max": 1
   }
  ],
+ "cardDir": null,
  "cardMode": "modes",
  "author": "vbs",
  "v": 3,

@@ -12,6 +12,7 @@
  },
  "kg": null,
  "form": null,
+ "mounts": [],
  "power": {
   "source": "mains",
   "typW": null,
@@ -32,6 +33,7 @@
    "side": "rear",
    "note": "",
    "pool": "p1",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -91,6 +93,7 @@
    "max": 8
   }
  ],
+ "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
  "v": 1,

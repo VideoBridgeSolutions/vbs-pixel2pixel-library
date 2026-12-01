@@ -12,6 +12,7 @@
  },
  "kg": 8.3,
  "form": null,
+ "mounts": [],
  "power": {
   "source": "mains",
   "typW": 350,
@@ -32,6 +33,7 @@
    "side": "rear",
    "note": "DP 1.4a, max 5120x2880; 2 or 4 licensed (Dual/Quad)",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -47,6 +49,7 @@
    "side": "rear",
    "note": "optional, mDP 1.4a, max 4096x2160",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -62,6 +65,7 @@
    "side": "rear",
    "note": "connector not stated",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -77,6 +81,7 @@
    "side": "rear",
    "note": "IPMI LAN; speed/connector not stated",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -92,6 +97,7 @@
    "side": "front",
    "note": "type A assumed",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -107,6 +113,7 @@
    "side": "rear",
    "note": "type A assumed",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -122,6 +129,7 @@
    "side": "rear",
    "note": "type A assumed",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -134,7 +142,8 @@
    "label": "Capture option",
    "count": 1,
    "def": null,
-   "note": "optional HDMI / 3G-SDI / 12G-SDI inputs (not all combinations possible); genlock/framelock optional"
+   "note": "optional HDMI / 3G-SDI / 12G-SDI inputs (not all combinations possible); genlock/framelock optional",
+   "dir": null
   }
  ],
  "cards": [],
@@ -302,6 +311,7 @@
  "family": "",
  "alsoFits": [],
  "pools": [],
+ "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
  "v": 13,

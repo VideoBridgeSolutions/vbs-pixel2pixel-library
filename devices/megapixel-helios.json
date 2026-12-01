@@ -12,6 +12,7 @@
  },
  "kg": 3.9,
  "form": null,
+ "mounts": [],
  "power": {
   "source": "mains",
   "typW": null,
@@ -32,6 +33,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -47,6 +49,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -62,6 +65,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -74,7 +78,8 @@
    "label": "Baseband input slot",
    "count": 2,
    "def": null,
-   "note": "HDMI or DisplayPort input modules (versions per module, e.g. HDMI 2.0 / DP 1.4 / HDMI 2.1 SKUs)"
+   "note": "HDMI or DisplayPort input modules (versions per module, e.g. HDMI 2.0 / DP 1.4 / HDMI 2.1 SKUs)",
+   "dir": null
   },
   {
    "id": "sfp-input-slot",
@@ -82,7 +87,8 @@
    "label": "SFP input slot",
    "count": 4,
    "def": null,
-   "note": "12G-SDI or 10G SMPTE ST 2110 SFP modules"
+   "note": "12G-SDI or 10G SMPTE ST 2110 SFP modules",
+   "dir": null
   }
  ],
  "cards": [],
@@ -105,6 +111,7 @@
  "family": "",
  "alsoFits": [],
  "pools": [],
+ "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
  "v": 1,

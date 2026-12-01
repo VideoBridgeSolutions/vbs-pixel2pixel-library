@@ -12,6 +12,7 @@
  },
  "kg": 8.8,
  "form": null,
+ "mounts": [],
  "power": {
   "source": "mains",
   "typW": null,
@@ -32,6 +33,7 @@
    "side": "front",
    "note": "2 per phase; C16 1P+N MCB each; common 30 mA 4P RCCB",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -47,6 +49,7 @@
    "side": "front",
    "note": "19-pin round, 6 circuits (pins 1-18); shares the 6 C16 circuits; common 30 mA RCCB",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -62,6 +65,7 @@
    "side": "front",
    "note": "16-pin rectangular, 6 circuits; shares the 6 C16 circuits",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -77,6 +81,7 @@
    "side": "front",
    "note": "feed-through to next unit; behind 32A 4P general breaker + 30 mA RCCB",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -100,6 +105,7 @@
  "family": "",
  "alsoFits": [],
  "pools": [],
+ "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
  "v": 1,

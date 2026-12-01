@@ -12,6 +12,7 @@
  },
  "kg": 17.7,
  "form": null,
+ "mounts": [],
  "power": {
   "source": "mains",
   "typW": null,
@@ -32,6 +33,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -47,6 +49,7 @@
    "side": "rear",
    "note": "3 VFC slots; HDMI 2.0 VFC cards standard",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -62,6 +65,7 @@
    "side": "rear",
    "note": "HD-BNC; 3x 12G or 12x 3G",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -77,6 +81,7 @@
    "side": "rear",
    "note": "connector not stated (vx 4+ uses etherCON)",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -92,6 +97,7 @@
    "side": "rear",
    "note": "high-speed network; connector not stated (likely QSFP28 as vx 4+)",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -107,6 +113,7 @@
    "side": "rear",
    "note": "system management controller",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -122,6 +129,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -137,6 +145,7 @@
    "side": "rear",
    "note": "USB 3.0; type A assumed",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -152,6 +161,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -167,6 +177,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -182,6 +193,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -197,6 +209,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -209,7 +222,8 @@
    "label": "VFC slot",
    "count": 3,
    "def": "1x-hdmi-2-0-output",
-   "note": "HDMI 2.0 VFC standard; other VFC types available"
+   "note": "HDMI 2.0 VFC standard; other VFC types available",
+   "dir": null
   }
  ],
  "cards": [
@@ -221,7 +235,7 @@
    "ports": [
     {
      "group": "DVI",
-     "label": "Port",
+     "label": "DVI",
      "count": 4,
      "start": 1,
      "signal": "dvi",
@@ -230,6 +244,7 @@
      "side": "rear",
      "note": "",
      "pool": "",
+     "optional": false,
      "mirror": null,
      "ord": null,
      "shares": null
@@ -281,7 +296,7 @@
    "ports": [
     {
      "group": "SDI",
-     "label": "Port",
+     "label": "SDI",
      "count": 4,
      "start": 1,
      "signal": "sdi3g",
@@ -290,6 +305,7 @@
      "side": "rear",
      "note": "",
      "pool": "",
+     "optional": false,
      "mirror": null,
      "ord": null,
      "shares": null
@@ -341,7 +357,7 @@
    "ports": [
     {
      "group": "HDMI",
-     "label": "Port",
+     "label": "HDMI 2.0",
      "count": 1,
      "start": 1,
      "signal": "hdmi20",
@@ -350,6 +366,7 @@
      "side": "rear",
      "note": "",
      "pool": "",
+     "optional": false,
      "mirror": null,
      "ord": null,
      "shares": null
@@ -380,7 +397,7 @@
    "ports": [
     {
      "group": "DP 1.4",
-     "label": "Port",
+     "label": "DP 1.4",
      "count": 1,
      "start": 1,
      "signal": "dp14",
@@ -389,6 +406,7 @@
      "side": "rear",
      "note": "",
      "pool": "",
+     "optional": false,
      "mirror": null,
      "ord": null,
      "shares": null
@@ -419,7 +437,7 @@
    "ports": [
     {
      "group": "IP",
-     "label": "Port",
+     "label": "IP",
      "count": 4,
      "start": 1,
      "signal": "eth25g",
@@ -428,6 +446,7 @@
      "side": "rear",
      "note": "",
      "pool": "",
+     "optional": false,
      "mirror": null,
      "ord": null,
      "shares": null
@@ -772,8 +791,9 @@
  "family": "",
  "alsoFits": [],
  "pools": [],
+ "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 4,
- "updated": "2026-11-04T21:07:50.612Z"
+ "v": 5,
+ "updated": "2026-12-01T22:24:41.714Z"
 }

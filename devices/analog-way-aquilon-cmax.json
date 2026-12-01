@@ -12,6 +12,7 @@
  },
  "kg": 45,
  "form": null,
+ "mounts": [],
  "power": {
   "source": "mains",
   "typW": null,
@@ -32,6 +33,7 @@
    "side": "rear",
    "note": "Analog framelock / blackburst / tri-level sync",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -47,6 +49,7 @@
    "side": "rear",
    "note": "Loop-through of Frame Lock input",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -62,6 +65,7 @@
    "side": "rear",
    "note": "Gigabit Ethernet, 64x64 Dante channels @48kHz, AES67 support",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -77,6 +81,7 @@
    "side": "rear",
    "note": "Unit control; location (front/rear) inferred from QSG",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -92,6 +97,7 @@
    "side": "rear",
    "note": "3 x 5-pin MCO connectors supplied in the box; connector count and exact type not confirmed",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -107,6 +113,7 @@
    "side": "front",
    "note": "2 x USB plugs per QSG; front location and type A inferred from other Aquilon QSGs",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -122,6 +129,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -137,6 +145,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -152,6 +161,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -167,6 +177,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -182,6 +193,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -194,7 +206,8 @@
    "label": "Input connector card slot (field-swappable)",
    "count": 8,
    "def": null,
-   "note": "8, 16, 24 or 32 4K60p inputs via 2, 4, 6 or 8 cards. Card options: 4x DisplayPort 1.2/1.4, 4x HDMI 2.0, 4x HDMI 2.0 over optical fiber, 4x 12G-SDI (also 3G/6G), 4x 12G-SFP non-MSA, 4x 12G-SDI + 1x 2.5GbE NDI, 4x SDVoE, 8x HDMI 1.4, 8x 3G-SDI, 4x 25GbE SFP (ST 2110)."
+   "note": "8, 16, 24 or 32 4K60p inputs via 2, 4, 6 or 8 cards. Card options: 4x DisplayPort 1.2/1.4, 4x HDMI 2.0, 4x HDMI 2.0 over optical fiber, 4x 12G-SDI (also 3G/6G), 4x 12G-SFP non-MSA, 4x 12G-SDI + 1x 2.5GbE NDI, 4x SDVoE, 8x HDMI 1.4, 8x 3G-SDI, 4x 25GbE SFP (ST 2110).",
+   "dir": null
   },
   {
    "id": "slot-2",
@@ -202,7 +215,8 @@
    "label": "Output connector card slot (field-swappable)",
    "count": 6,
    "def": null,
-   "note": "Up to 24 4K60p outputs via 6 cards. Card options: 4x DisplayPort 1.2, 4x HDMI 2.0, 4x HDMI 2.0 over optical fiber, 4x 12G-SDI (also 3G/6G), 4x 12G-SFP non-MSA, 4x SDVoE, 4x 25GbE SFP (ST 2110), 6x 40G QSFP+ (Link)."
+   "note": "Up to 24 4K60p outputs via 6 cards. Card options: 4x DisplayPort 1.2, 4x HDMI 2.0, 4x HDMI 2.0 over optical fiber, 4x 12G-SDI (also 3G/6G), 4x 12G-SFP non-MSA, 4x SDVoE, 4x 25GbE SFP (ST 2110), 6x 40G QSFP+ (Link).",
+   "dir": null
   }
  ],
  "cards": [],
@@ -531,14 +545,15 @@
   "https://lang-ag.myshopify.com/collections/event-switcher/products/analog-way-aquilon-cmax-rs6-l",
   "https://cdn-docs.av-iq.com/dataSheet/Aquilon-Cmax-datasheet-en.pdf"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : typ_w (no typical power consumption published), power_connector (inlet connector type not stated; the quick start guide only says 3 power cords are supplied), w_mm/h_mm/d_mm/kg (taken from reseller listing, not confirmed on the Analog Way datasheet), max_w (datasheet says 1500 W fully loaded with SDVoE cards; quick start guide says 1010 W), Tally/GPI-O connector type and pin count, Device Sync connector type, Control Ethernet speed, USB connector type and panel side, Fixed rear-panel connector counts for the I/O cards, which depend on the installed card configuration\nIA — non confirmé : typ_w (no typical power consumption published), power_connector (AC inlet type not found in Cmax manufacturer data; IEC C13 appears only for the C+ in a reseller listing), max_w (datasheet says 1500 W fully loaded; QSG says 1010 W – conflicting), Tally/GPI-O connector type and pin/port count (3 x MCO 5-pin connectors supplied; not confirmed as Phoenix), USB connector type (assumed USB-A) and front/rear location, Control Ethernet front/rear location, Multiviewer output connector type and location (2 multiviewers listed, connector not found), Exact per-card port layout of I/O cards (modular; listed as slots, not fixed ports), Full list of the 10 input card models, Datasheet PDF read only via search snippets; Analog Way's own PDF was not opened in full",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],
  "pools": [],
+ "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 3,
- "updated": "2026-11-05T14:13:08.041Z"
+ "v": 4,
+ "updated": "2026-11-10T08:10:16.241Z"
 }

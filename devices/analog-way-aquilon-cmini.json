@@ -12,6 +12,7 @@
  },
  "kg": 26.4,
  "form": null,
+ "mounts": [],
  "power": {
   "source": "mains",
   "typW": null,
@@ -32,6 +33,7 @@
    "side": "rear",
    "note": "2 dedicated 4K multiviewer outputs. Card is HDMI 2.0 or DP 1.2 depending on the card reference (taken from the Aquilon C datasheet; confirm for Cmini).",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": 12,
    "shares": null
@@ -47,6 +49,7 @@
    "side": "rear",
    "note": "Framelock, blackburst, tri-level sync",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": 13,
    "shares": null
@@ -62,6 +65,7 @@
    "side": "rear",
    "note": "Loop out of the dedicated sync BNC",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": 14,
    "shares": null
@@ -77,6 +81,7 @@
    "side": "rear",
    "note": "Dual redundancy Ethernet ports, AES67 support, 64x64 @48 kHz. RJ45 type from the Aquilon family quick start guide.",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": 15,
    "shares": null
@@ -92,6 +97,7 @@
    "side": "front",
    "note": "From the Aquilon family quick start guide (Cmax: 2x USB). Not confirmed in the Cmini datasheet. Also has an OLED display and a standby button.",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": 16,
    "shares": null
@@ -107,6 +113,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": 17,
    "shares": null
@@ -122,6 +129,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": 18,
    "shares": null
@@ -137,6 +145,7 @@
    "side": "front",
    "note": "2 on front panel (USB type assumed A); front also has OLED display and standby button",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": 19,
    "shares": null
@@ -152,6 +161,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": 20,
    "shares": null
@@ -167,6 +177,7 @@
    "side": "rear",
    "note": "Box includes 3x MCO 5-pin connectors; exact connector type/count of GPIO not confirmed",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": 21,
    "shares": null
@@ -179,7 +190,8 @@
    "label": "Input connector card slot",
    "count": 2,
    "def": null,
-   "note": "2 swappable input cards. Models: 4x HDMI 2.0, 8x HDMI 1.4, 4x fiber SC (HDMI 2.0), 4x DisplayPort 1.2/1.4, 8x 3G-SDI, 4x 12G-SDI, plus NDI/SDVoE/ST 2110/SFP options. Max 8x 4K60p or 16x 2K/DL inputs"
+   "note": "2 swappable input cards. Models: 4x HDMI 2.0, 8x HDMI 1.4, 4x fiber SC (HDMI 2.0), 4x DisplayPort 1.2/1.4, 8x 3G-SDI, 4x 12G-SDI, plus NDI/SDVoE/ST 2110/SFP options. Max 8x 4K60p or 16x 2K/DL inputs",
+   "dir": null
   },
   {
    "id": "out",
@@ -187,7 +199,8 @@
    "label": "Output slot",
    "count": 3,
    "def": null,
-   "note": ""
+   "note": "",
+   "dir": null
   }
  ],
  "cards": [],
@@ -420,7 +433,7 @@
   "https://s3.eu-west-3.amazonaws.com/aw.store01/Site+Internet/Series/LivePremier/Products/Aquilon+RS6/Quick+Start+Guide/Aquilon-RS6-quick-start-guide.pdf",
   "https://github.com/Seoulav/AV-Portal/pull/596"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : typ_w (no typical power consumption published; only max 610 W), power_connector (AC inlet type not found in the available text), Exact height in mm (converted from 5.23 in; no mm value found for the Cmini), Width/depth in mm (borrowed from the Aquilon C datasheet, which lists the same 17.28 in x 27.56 in), Weight is from a retailer listing, not the PDF itself, Tally/GPI-O connector type and pin count, Device Sync connector type and count, Front panel USB ports (type and count), Control Ethernet and Dante connector types/counts (inferred from the Aquilon family quick start guides), Output card slot count (12x 4K60p outputs implies 3 four-port cards, but I did not confirm this), Link option connector (QSFP+) availability and port count on the Cmini, Fixed I/O port list (all video I/O is card-based and depends on the configuration)\nIA — non confirmé : typ_w (typical power consumption not published; only max consumption found), power_connector (inlet connector type not found; the datasheet only lists the 100-240 VAC, 12-7 A, 50/60 Hz input), Ethernet control port count and type (RJ45 LAN for Web RCS/API); not found in the Cmini sources, Tally/GPI-O connector type and pin count (feature confirmed, connector not found), Device sync / Link connector (Link is an option or future hardware upgrade; connector not found), Front USB ports (count and type taken from the Aquilon family, not the Cmini), Multiviewer output connector (HDMI 2.0 vs DP 1.2 depends on card; Cmini-specific count not found), Output slot count (3) is inferred from 12 outputs at 4 per card, Weight 26.4 kg comes from a reseller listing (Lang) that gives it as 'without accessories'; the Analog Way datasheet PDF was not read directly, Max-power figure 610 W comes from a copy of the Analog Way datasheet (Scandec) and a secondary citation; the analogway.com PDF was not opened directly, Per-card port counts for HDMI 2.0 inputs are not on the Cmini page; they come from the series catalogue, Exact port counts for a given configuration; ports depend on the cards fitted (all counts shown are maximums for a single card type)",
  "defaultCfg": {
   "cards": {
@@ -439,8 +452,9 @@
  "family": "",
  "alsoFits": [],
  "pools": [],
+ "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 14,
- "updated": "2026-11-05T14:46:39.968Z"
+ "v": 15,
+ "updated": "2026-11-10T08:10:22.839Z"
 }

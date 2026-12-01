@@ -12,6 +12,7 @@
  },
  "kg": 31,
  "form": null,
+ "mounts": [],
  "power": {
   "source": "mains",
   "typW": null,
@@ -32,6 +33,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -47,6 +49,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -62,6 +65,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -77,6 +81,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -92,6 +97,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -107,6 +113,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -122,6 +129,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -137,6 +145,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -152,6 +161,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -167,6 +177,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -179,7 +190,8 @@
    "label": "Input slot",
    "count": 8,
    "def": null,
-   "note": "HDMI 2.0 quad (4x HDMI 2.0), DP 1.2 quad (4x DP 1.2), Tri-Combo (1x HDMI 2.0, 1x DP 1.2, 4x 12G-SDI BNC); up to 2x 4K60 per card"
+   "note": "HDMI 2.0 quad (4x HDMI 2.0), DP 1.2 quad (4x DP 1.2), Tri-Combo (1x HDMI 2.0, 1x DP 1.2, 4x 12G-SDI BNC); up to 2x 4K60 per card",
+   "dir": null
   },
   {
    "id": "output-slot",
@@ -187,7 +199,8 @@
    "label": "Output slot",
    "count": 3,
    "def": null,
-   "note": "HDMI 2.0 quad, DP 1.2 quad, Tri-Combo; up to 2x 4K60 per card"
+   "note": "HDMI 2.0 quad, DP 1.2 quad, Tri-Combo; up to 2x 4K60 per card",
+   "dir": null
   },
   {
    "id": "output-mvr-slot",
@@ -195,7 +208,8 @@
    "label": "Output/MVR slot",
    "count": 1,
    "def": null,
-   "note": "HDMI 2.0 MVR card: 4x HDMI 2.0 (4x FHD or 1x 4K60), or a regular output card"
+   "note": "HDMI 2.0 MVR card: 4x HDMI 2.0 (4x FHD or 1x 4K60), or a regular output card",
+   "dir": null
   }
  ],
  "cards": [],
@@ -216,6 +230,7 @@
  "family": "",
  "alsoFits": [],
  "pools": [],
+ "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
  "v": 1,

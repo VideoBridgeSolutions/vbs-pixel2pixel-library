@@ -12,6 +12,7 @@
  },
  "kg": 0.3,
  "form": null,
+ "mounts": [],
  "power": {
   "source": "mains",
   "typW": 8.2,
@@ -32,6 +33,7 @@
    "side": "rear",
    "note": "HDBaseT long reach",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -47,6 +49,7 @@
    "side": "rear",
    "note": "HDMI 2.0 features",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -62,6 +65,7 @@
    "side": "rear",
    "note": "3-pin terminal block",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -85,6 +89,7 @@
  "family": "",
  "alsoFits": [],
  "pools": [],
+ "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
  "v": 1,

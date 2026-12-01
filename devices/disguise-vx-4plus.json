@@ -12,6 +12,7 @@
  },
  "kg": 21,
  "form": null,
+ "mounts": [],
  "power": {
   "source": "mains",
   "typW": null,
@@ -32,6 +33,7 @@
    "side": "rear",
    "note": "DisplayPort 1.4 GUI output",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -47,6 +49,7 @@
    "side": "rear",
    "note": "4 VFC bays; ships with HDMI 2.0 VFC cards (DP 1.4, quad DVI-DL, quad 3G-SDI, 4x25GbE IP VFC options)",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -62,6 +65,7 @@
    "side": "rear",
    "note": "HD-BNC; 4x 12G-SDI or 16x 3G-SDI",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -77,6 +81,7 @@
    "side": "rear",
    "note": "port A",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -92,6 +97,7 @@
    "side": "rear",
    "note": "ports B-C",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -107,6 +113,7 @@
    "side": "rear",
    "note": "ports D-E, QSFP28",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -122,6 +129,7 @@
    "side": "rear",
    "note": "system management port; speed/connector not stated",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -137,6 +145,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -152,6 +161,7 @@
    "side": "rear",
    "note": "USB 3.0; type A assumed",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -167,6 +177,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -182,6 +193,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -197,6 +209,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -212,6 +225,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -227,6 +241,7 @@
    "side": "front",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -239,7 +254,8 @@
    "label": "Slot",
    "count": 4,
    "def": "1x-hdmi-2-0-output",
-   "note": ""
+   "note": "",
+   "dir": null
   }
  ],
  "cards": [
@@ -260,6 +276,7 @@
      "side": "rear",
      "note": "",
      "pool": "",
+     "optional": false,
      "mirror": null,
      "ord": null,
      "shares": null
@@ -320,6 +337,7 @@
      "side": "rear",
      "note": "",
      "pool": "",
+     "optional": false,
      "mirror": null,
      "ord": null,
      "shares": null
@@ -380,6 +398,7 @@
      "side": "rear",
      "note": "",
      "pool": "",
+     "optional": false,
      "mirror": null,
      "ord": null,
      "shares": null
@@ -419,6 +438,7 @@
      "side": "rear",
      "note": "",
      "pool": "",
+     "optional": false,
      "mirror": null,
      "ord": null,
      "shares": null
@@ -458,6 +478,7 @@
      "side": "rear",
      "note": "",
      "pool": "",
+     "optional": false,
      "mirror": null,
      "ord": null,
      "shares": null
@@ -830,6 +851,7 @@
  "family": "",
  "alsoFits": [],
  "pools": [],
+ "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
  "v": 15,

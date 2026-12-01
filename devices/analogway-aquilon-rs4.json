@@ -12,6 +12,7 @@
  },
  "kg": 37.3,
  "form": null,
+ "mounts": [],
  "power": {
   "source": "mains",
   "typW": null,
@@ -32,6 +33,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -47,6 +49,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -62,6 +65,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -77,6 +81,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -92,6 +97,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -107,6 +113,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -122,6 +129,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -137,6 +145,7 @@
    "side": "front",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -152,6 +161,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -167,6 +177,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -179,7 +190,8 @@
    "label": "Input slot",
    "count": 6,
    "def": null,
-   "note": "field-swappable; options (LivePremier family per RS2 2026 datasheet): HDMI 1.4, HDMI 2.0, DP 1.2/1.4, 8x 3G-SDI, 12G-SDI, NDI+12G-SDI, SFP+, optical, SDVoE, ST 2110"
+   "note": "field-swappable; options (LivePremier family per RS2 2026 datasheet): HDMI 1.4, HDMI 2.0, DP 1.2/1.4, 8x 3G-SDI, 12G-SDI, NDI+12G-SDI, SFP+, optical, SDVoE, ST 2110",
+   "dir": null
   },
   {
    "id": "output-slot",
@@ -187,7 +199,8 @@
    "label": "Output slot",
    "count": 4,
    "def": null,
-   "note": "field-swappable; options: HDMI 2.0, DP 1.2/1.4, 12G-SDI, SFP+, optical, SDVoE, ST 2110"
+   "note": "field-swappable; options: HDMI 2.0, DP 1.2/1.4, 12G-SDI, SFP+, optical, SDVoE, ST 2110",
+   "dir": null
   }
  ],
  "cards": [
@@ -214,6 +227,7 @@
      "side": "rear",
      "note": "",
      "pool": "",
+     "optional": false,
      "mirror": null,
      "ord": null,
      "shares": null
@@ -505,8 +519,9 @@
  "family": "",
  "alsoFits": [],
  "pools": [],
+ "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 10,
- "updated": "2026-11-05T07:59:16.221Z"
+ "v": 11,
+ "updated": "2026-11-10T08:10:52.926Z"
 }

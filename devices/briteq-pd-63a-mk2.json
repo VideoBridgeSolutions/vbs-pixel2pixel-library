@@ -12,6 +12,7 @@
  },
  "kg": 9.7,
  "form": null,
+ "mounts": [],
  "power": {
   "source": "mains",
   "typW": null,
@@ -32,6 +33,7 @@
    "side": "front",
    "note": "outputs A/B; C32 4P MCB each; common 30 mA 4P RCCB",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -47,6 +49,7 @@
    "side": "front",
    "note": "one per phase L1/L2/L3; C16 2P MCB each; common 30 mA 4P RCCB",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -70,6 +73,7 @@
  "family": "",
  "alsoFits": [],
  "pools": [],
+ "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
  "v": 1,

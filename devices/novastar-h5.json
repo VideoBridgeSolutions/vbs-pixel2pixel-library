@@ -12,6 +12,7 @@
  },
  "kg": 17,
  "form": null,
+ "mounts": [],
  "power": {
   "source": "mains",
   "typW": null,
@@ -32,6 +33,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -47,6 +49,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -59,7 +62,8 @@
    "label": "Input card slot",
    "count": 10,
    "def": null,
-   "note": "H-series input cards, up to 40 input channels (HDMI/DVI/SDI/DP/VGA/CVBS cards)"
+   "note": "H-series input cards, up to 40 input channels (HDMI/DVI/SDI/DP/VGA/CVBS cards)",
+   "dir": null
   },
   {
    "id": "output-card-slot",
@@ -67,7 +71,8 @@
    "label": "Output card slot",
    "count": 3,
    "def": null,
-   "note": "sending cards e.g. H_16xRJ45+2xfiber, H_20xRJ45; up to 12 output channels"
+   "note": "sending cards e.g. H_16xRJ45+2xfiber, H_20xRJ45; up to 12 output channels",
+   "dir": null
   },
   {
    "id": "control-card",
@@ -75,7 +80,8 @@
    "label": "Control card",
    "count": 1,
    "def": null,
-   "note": "H_Control: Ethernet, USB, RS232, power switch"
+   "note": "H_Control: Ethernet, USB, RS232, power switch",
+   "dir": null
   }
  ],
  "cards": [],
@@ -97,6 +103,7 @@
  "family": "",
  "alsoFits": [],
  "pools": [],
+ "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
  "v": 1,

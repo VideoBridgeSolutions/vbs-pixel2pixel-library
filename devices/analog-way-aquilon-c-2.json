@@ -12,6 +12,7 @@
  },
  "kg": 29.8,
  "form": null,
+ "mounts": [],
  "power": {
   "source": "mains",
   "typW": null,
@@ -32,6 +33,7 @@
    "side": "rear",
    "note": "Alternative card: 2x DP 1.2 outputs",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -47,6 +49,7 @@
    "side": "rear",
    "note": "64x64 Dante channels @48 kHz, AES67; redundant Ethernet ports",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -62,6 +65,7 @@
    "side": "rear",
    "note": "Count not confirmed in datasheet",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -77,6 +81,7 @@
    "side": "rear",
    "note": "Blackburst / tri-level / frame lock",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -92,6 +97,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -107,6 +113,7 @@
    "side": "rear",
    "note": "1x On/Off, 2x GPI, 8x GPO across 3 connectors (per user manual)",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -122,6 +129,7 @@
    "side": "front",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -137,6 +145,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -152,6 +161,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -167,6 +177,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -182,6 +193,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -194,7 +206,8 @@
    "label": "Input card slots (field-swappable, not hot-swappable)",
    "count": 4,
    "def": null,
-   "note": "8 or 16 4K60p inputs via 2 or 4 cards. Cards available: 4x HDMI 2.0, 8x HDMI 1.4, 4x DP 1.2, 4x 12G-SDI, 4x 12G-SDI + 1x 2.5GbE NDI, 4x SFP+, 4x Optical Fiber, 4x SDVoE"
+   "note": "8 or 16 4K60p inputs via 2 or 4 cards. Cards available: 4x HDMI 2.0, 8x HDMI 1.4, 4x DP 1.2, 4x 12G-SDI, 4x 12G-SDI + 1x 2.5GbE NDI, 4x SFP+, 4x Optical Fiber, 4x SDVoE",
+   "dir": null
   },
   {
    "id": "slot-2",
@@ -202,7 +215,8 @@
    "label": "Output card slots (field-swappable)",
    "count": 3,
    "def": null,
-   "note": "Up to 16 active 4K60p outputs. Latest datasheet says 6 output cards; older datasheet says 4. Cards available: 4x HDMI 2.0, 4x DP 1.2, 4x 12G-SDI, 4x SFP+, 4x Optical Fiber, 4x SDVoE"
+   "note": "Up to 16 active 4K60p outputs. Latest datasheet says 6 output cards; older datasheet says 4. Cards available: 4x HDMI 2.0, 4x DP 1.2, 4x 12G-SDI, 4x SFP+, 4x Optical Fiber, 4x SDVoE",
+   "dir": null
   }
  ],
  "cards": [],
@@ -447,7 +461,7 @@
   "https://forms.exertisproav.de/de/bilder-und-dateien/artikel/aquilon-c-datasheet-en.pdf",
   "https://manuals.plus/m/867dcc503fc4c62c81780053e57fc648d9d980f512f79f98d13982db52ceab3f"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : typ_w (typical power consumption: not given by the manufacturer, only max 740 W), power_connector (AC inlet type not stated in datasheet; 2 power cords are supplied), Tally/GPI-O port: connector type and count, Device Sync port(s): connector type and count, LAN/Ethernet control port count and speed, Rear USB and front USB connector type (assumed USB-A), Output card slot count (6 in latest datasheet vs 4 in older one), Exact fixed I/O of a base unit (modular; depends on installed cards), Weight (31.5 kg latest datasheet vs 29.8 kg in the 2021 datasheet)\nIA — non confirmé : typ_w (typical power consumption not published), power_connector (inlet type not stated in the datasheet; a reseller lists IEC C13 for the C+ only), Number and exact connector type of Ethernet control port(s), Exact physical type of the MCO 5-pin connectors (mapped to phoenix), Rear-panel position of Dante/USB/sync ports (assumed rear; front has USB + OLED), Weight varies by source (29.8 kg base datasheet vs 31.5 kg Link version), Fixed card ports (input/output) are modular so they are listed as slots rather than fixed ports, Optional Link cards (6x QSFP+ 40G) and 'Device Sync' port not detailed",
  "defaultCfg": {
   "cards": {
@@ -468,8 +482,9 @@
  "family": "",
  "alsoFits": [],
  "pools": [],
+ "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 3,
- "updated": "2026-11-05T12:41:32.583Z"
+ "v": 4,
+ "updated": "2026-11-10T08:10:03.287Z"
 }

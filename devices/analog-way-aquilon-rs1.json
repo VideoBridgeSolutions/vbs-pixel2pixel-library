@@ -12,6 +12,7 @@
  },
  "kg": 26.1,
  "form": null,
+ "mounts": [],
  "power": {
   "source": "mains",
   "typW": null,
@@ -32,6 +33,7 @@
    "side": "rear",
    "note": "2 dedicated Multiviewer outputs; optional card with 2x DP 1.2 sold separately",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -47,6 +49,7 @@
    "side": "rear",
    "note": "Framelock / blackburst / tri-level sync",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -62,6 +65,7 @@
    "side": "rear",
    "note": "Loop output of the Framelock input",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -77,6 +81,7 @@
    "side": "rear",
    "note": "3x MCO 5-pin connectors supplied; connector type mapped to phoenix as closest option",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -92,6 +97,7 @@
    "side": "rear",
    "note": "Link speed not stated for control port",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -107,6 +113,7 @@
    "side": "rear",
    "note": "Gigabit Ethernet; 64x64 Dante @48kHz, AES67 support",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -122,6 +129,7 @@
    "side": "rear",
    "note": "USB connector type not explicitly confirmed",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -137,6 +145,7 @@
    "side": "front",
    "note": "Front panel also has OLED display, Power/Enter/Exit buttons and a coder; USB connector type not explicitly confirmed",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -152,6 +161,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -167,6 +177,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -182,6 +193,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -194,7 +206,8 @@
    "label": "Input connector cards (HDMI 2.0 / DP 1.2 / 12G-SDI)",
    "count": 4,
    "def": null,
-   "note": "Pre-installed: 8x HDMI + 4x DP + 4x SDI across 4 cards"
+   "note": "Pre-installed: 8x HDMI + 4x DP + 4x SDI across 4 cards",
+   "dir": null
   },
   {
    "id": "slot-2",
@@ -202,7 +215,8 @@
    "label": "Output connector cards",
    "count": 2,
    "def": null,
-   "note": "Pre-installed with 8x HDMI 2.0; plus a multiviewer output card"
+   "note": "Pre-installed with 8x HDMI 2.0; plus a multiviewer output card",
+   "dir": null
   }
  ],
  "cards": [],
@@ -447,14 +461,15 @@
   "https://manualzz.com/doc/55903710/analog-way-aquilon-rs1-quick-start-guide",
   "https://manualzz.com/doc/55682190/analog-way-aquilon-c--aquilon-rs1--aquilon-rs2-user-manual"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : typ_w (typical power consumption not published; only max 540 W), power_connector (inlet type not stated in the datasheet text I could access), Ethernet control port count, USB connector type (USB-A assumed), GPIO MCO 5-pin connector family mapped to phoenix (assumed), Front panel display and controls not detailed, Exact rear-panel layout not verified, Dimensions with handles differ between datasheet revisions (177 mm vs 221.2 mm height)\nIA — non confirmé : typ_w (typical power consumption not published; only max 540 W), power_connector (AC inlet type not stated in the datasheets found; 2 power cords supplied), USB connector type (USB-A assumed; manual only says 'USB ports'), Ethernet control port speed, MCO 5-pin connector mapping (mapped to 'phoenix'), Exact port positions/numbering on the rear panel, Dimensions with rack ears (width given: 439.8 mm without ears, 482.4 mm with handles; height differs between datasheet revisions: 177 mm vs 221.2 mm with handles)",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],
  "pools": [],
+ "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 3,
- "updated": "2026-11-05T14:11:37.219Z"
+ "v": 4,
+ "updated": "2026-11-10T08:10:35.105Z"
 }

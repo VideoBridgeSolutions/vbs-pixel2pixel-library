@@ -12,6 +12,7 @@
  },
  "kg": 42.6,
  "form": null,
+ "mounts": [],
  "power": {
   "source": "mains",
   "typW": null,
@@ -32,6 +33,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -47,6 +49,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -62,6 +65,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -77,6 +81,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -92,6 +97,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -107,6 +113,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -122,6 +129,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -137,6 +145,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -152,6 +161,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": 3,
    "ord": null,
    "shares": null
@@ -167,6 +177,7 @@
    "side": "front",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -179,7 +190,8 @@
    "label": "Input slot",
    "count": 6,
    "def": "q8-in-hdmi-dp-sdi",
-   "note": ""
+   "note": "",
+   "dir": null
   },
   {
    "id": "out",
@@ -187,7 +199,8 @@
    "label": "Output slot",
    "count": 4,
    "def": "q8-out-hdmi-sdi-opt",
-   "note": ""
+   "note": "",
+   "dir": null
   }
  ],
  "cards": [
@@ -214,6 +227,7 @@
      "side": "rear",
      "note": "",
      "pool": "",
+     "optional": false,
      "mirror": null,
      "ord": null,
      "shares": null
@@ -229,6 +243,7 @@
      "side": "rear",
      "note": "",
      "pool": "",
+     "optional": false,
      "mirror": 0,
      "ord": null,
      "shares": null
@@ -244,6 +259,7 @@
      "side": "rear",
      "note": "",
      "pool": "",
+     "optional": false,
      "mirror": 0,
      "ord": null,
      "shares": null
@@ -395,6 +411,7 @@
  "family": "",
  "alsoFits": [],
  "pools": [],
+ "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
  "v": 15,

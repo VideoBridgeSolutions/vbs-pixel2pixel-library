@@ -12,6 +12,7 @@
  },
  "kg": 19.6,
  "form": null,
+ "mounts": [],
  "power": {
   "source": "mains",
   "typW": 850,
@@ -32,6 +33,7 @@
    "side": "rear",
    "note": "DisplayPort 2.1b, max 5120x2880; 1-2 (Dual) / 3-4 (Quad) licensed",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -47,6 +49,7 @@
    "side": "rear",
    "note": "standard GUI option 4x mDP 1.4",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -62,6 +65,7 @@
    "side": "rear",
    "note": "standard; options 4x 1G or 2x 25G; connector not stated",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -77,6 +81,7 @@
    "side": "rear",
    "note": "IPMI LAN",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -92,6 +97,7 @@
    "side": "front",
    "note": "type A assumed",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -107,6 +113,7 @@
    "side": "front",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -122,6 +129,7 @@
    "side": "rear",
    "note": "type A assumed",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -137,6 +145,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -152,6 +161,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -167,6 +177,7 @@
    "side": "rear",
    "note": "SMPTE timecode on XLR",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -179,7 +190,8 @@
    "label": "Capture option",
    "count": 1,
    "def": null,
-   "note": "optional HDMI 2.0 / HDMI 2.1 / 3G-SDI / 12G-SDI inputs; genlock/framelock optional"
+   "note": "optional HDMI 2.0 / HDMI 2.1 / 3G-SDI / 12G-SDI inputs; genlock/framelock optional",
+   "dir": null
   }
  ],
  "cards": [],
@@ -399,6 +411,7 @@
  "family": "",
  "alsoFits": [],
  "pools": [],
+ "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
  "v": 4,

@@ -12,6 +12,7 @@
  },
  "kg": 43.8,
  "form": null,
+ "mounts": [],
  "power": {
   "source": "mains",
   "typW": null,
@@ -32,6 +33,7 @@
    "side": "rear",
    "note": "2x HDMI 2.0, or 2x DisplayPort 1.2 with the optional card",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -47,6 +49,7 @@
    "side": "rear",
    "note": "Analog frame lock input; connector type not stated in the sources reviewed",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -62,6 +65,7 @@
    "side": "rear",
    "note": "Analog frame lock loop output; connector type not stated in the sources reviewed",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -77,6 +81,7 @@
    "side": "rear",
    "note": "From the LivePremier manual: 1x On/Off, 2x GPI, 8x GPO. 3 MCO 5-pin mating connectors are supplied",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -92,6 +97,7 @@
    "side": "rear",
    "note": "Gigabit Ethernet; 64x64 channels @48kHz; AES67 supported",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -107,6 +113,7 @@
    "side": "rear",
    "note": "Unit control via Web RCS or API; default IP 192.168.2.140",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -122,6 +129,7 @@
    "side": "rear",
    "note": "Quick start guide gives only '2 x USB plugs'; connector type and location are not confirmed",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -137,6 +145,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -152,6 +161,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -167,6 +177,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -182,6 +193,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -194,7 +206,8 @@
    "label": "Input connector cards",
    "count": 8,
    "def": null,
-   "note": "Field swappable; shipped with 16x HDMI 2.0, 8x DP 1.2 and 8x 12G-SDI. Optional cards: HDMI 1.4, NDI+12G-SDI, SFP+, optical, SDVoE"
+   "note": "Field swappable; shipped with 16x HDMI 2.0, 8x DP 1.2 and 8x 12G-SDI. Optional cards: HDMI 1.4, NDI+12G-SDI, SFP+, optical, SDVoE",
+   "dir": null
   },
   {
    "id": "slot-2",
@@ -202,7 +215,8 @@
    "label": "Output connector cards",
    "count": 5,
    "def": null,
-   "note": "Field swappable; shipped with 20x HDMI 2.0. Optional: DP 1.2, 12G-SDI, SFP+, optical, SDVoE"
+   "note": "Field swappable; shipped with 20x HDMI 2.0. Optional: DP 1.2, 12G-SDI, SFP+, optical, SDVoE",
+   "dir": null
   }
  ],
  "cards": [],
@@ -522,7 +536,7 @@
   "https://www.analogway.com/products/aquilon-rs6",
   "https://manualzz.com/doc/55682190/analog-way-aquilon-c--aquilon-rs1--aquilon-rs2-user-manual"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : typ_w (typical power consumption is not published; only max 1300 W), power_connector (the inlet type is not stated in the datasheet or quick start guide; 3 power cords are supplied), side (front/rear) of every port group is assumed to be rear and was not confirmed against the panel drawing, Frame Lock connector type (assumed BNC), USB connector type and location (assumed USB-A; guide only says '2 x USB plugs'), Tally/GPIO connector type (MCO 5-pin from the LivePremier manual, mapped to phoenix), max_w discrepancy: quick start guide says 1010 W, datasheet says 1300 W (datasheet used)",
  "defaultCfg": {
   "cards": {
@@ -549,8 +563,9 @@
  "family": "",
  "alsoFits": [],
  "pools": [],
+ "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 6,
- "updated": "2026-11-05T14:10:23.678Z"
+ "v": 7,
+ "updated": "2026-11-10T08:11:05.093Z"
 }

@@ -2,7 +2,7 @@
  "id": "analog-way-aquilon-c",
  "brand": "Analog Way",
  "model": "Aquilon C+",
- "category": "media-server",
+ "category": "switcher",
  "dims": {
   "w": 482.4,
   "h": 221.2,
@@ -12,6 +12,7 @@
  },
  "kg": 37.3,
  "form": null,
+ "mounts": [],
  "power": {
   "source": "mains",
   "typW": null,
@@ -32,6 +33,7 @@
    "side": "rear",
    "note": "2 dedicated 4K multiviewer outputs; connector type NOT confirmed from datasheet (HDMI assumed).",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -47,6 +49,7 @@
    "side": "rear",
    "note": "Analog frame lock input; connector type assumed BNC (not confirmed in datasheet)",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -62,6 +65,7 @@
    "side": "rear",
    "note": "Frame lock loop output; connector type assumed BNC",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -77,6 +81,7 @@
    "side": "rear",
    "note": "Used for effect sync in multi-machine (link) mode; connector type and count not confirmed",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -92,6 +97,7 @@
    "side": "rear",
    "note": "Box includes 3x MCO 5-pin connectors; exact connector type/count of GPIO not confirmed",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -107,6 +113,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -122,6 +129,7 @@
    "side": "rear",
    "note": "Primary and secondary RJ45 Gigabit Ethernet; 64x64 channels @48kHz, AES67 support",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -137,6 +145,7 @@
    "side": "rear",
    "note": "2 on rear panel per LivePremier user manual (USB type assumed A)",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -152,6 +161,7 @@
    "side": "front",
    "note": "2 on front panel (USB type assumed A); front also has OLED display and standby button",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -167,6 +177,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -182,6 +193,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -197,6 +209,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -209,7 +222,8 @@
    "label": "Input connector card slots",
    "count": 6,
    "def": null,
-   "note": "Field-swappable; 2/4/6 cards for 8/16/24 4K60p inputs. Card types: 4x HDMI 2.0, 4x DisplayPort 1.2, 4x 12G-SDI, 4x SFP+ (AVoIP: NDI, SDVoE, ST 2110). Max 24x 4K60p or 48x 2K/DL inputs."
+   "note": "Field-swappable; 2/4/6 cards for 8/16/24 4K60p inputs. Card types: 4x HDMI 2.0, 4x DisplayPort 1.2, 4x 12G-SDI, 4x SFP+ (AVoIP: NDI, SDVoE, ST 2110). Max 24x 4K60p or 48x 2K/DL inputs.",
+   "dir": null
   },
   {
    "id": "slot-2",
@@ -217,7 +231,8 @@
    "label": "Output connector card slots",
    "count": 5,
    "def": null,
-   "note": "Field-swappable; up to 20 active 4K60p outputs (7 card models incl. 4x HDMI 2.0, 4x DP 1.2, 12G-SDI, SFP+ per datasheet/product page). Exact per-card list not fully confirmed."
+   "note": "Field-swappable; up to 20 active 4K60p outputs (7 card models incl. 4x HDMI 2.0, 4x DP 1.2, 12G-SDI, SFP+ per datasheet/product page). Exact per-card list not fully confirmed.",
+   "dir": null
   }
  ],
  "cards": [],
@@ -508,7 +523,7 @@
   "https://manualzz.com/doc/55682190/analog-way-aquilon-c--aquilon-rs1--aquilon-rs2-user-manual",
   "https://catalogue.lang-ag.com/files/22184/16101.pdf"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : typ_w (no typical power consumption published; only max 1010 W), Inlet connector IEC C13 comes from a reseller listing (Lang AG), not the manufacturer datasheet, Exact per-card port lists (inputs and outputs) were not itemised as fixed ports because they depend on the cards installed, Device Sync connector type and count, Tally/GPI-O connector type (MCO 5-pin) and count, USB connector type (USB-A assumed), Dimensions: two datasheet versions differ (with or without rack ears), Image processing card slot count/layout\nIA — non confirmé : typ_w (typical power consumption not published), power inlet connector (IEC C13 comes from reseller listing, not the manufacturer datasheet), Multiviewer output connector type, Frame Lock connector type (BNC assumed), Device Sync connector type and count, Tally/GPI-O connector type and count, USB connector type (USB-A assumed), exact max power (1050 W vs 1010 W depending on datasheet revision), weight (37.3 kg datasheet vs 39 kg reseller), Dimensions with/without rack ears differ between datasheet revisions, Exact SFP+ card model name/count per card and the 7 card models",
  "defaultCfg": {
   "cards": {
@@ -533,8 +548,9 @@
  "family": "",
  "alsoFits": [],
  "pools": [],
+ "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 3,
- "updated": "2026-11-05T14:14:23.753Z"
+ "v": 5,
+ "updated": "2026-11-10T08:10:10.109Z"
 }

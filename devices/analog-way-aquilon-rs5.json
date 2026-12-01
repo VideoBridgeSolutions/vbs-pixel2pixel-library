@@ -12,6 +12,7 @@
  },
  "kg": 42,
  "form": null,
+ "mounts": [],
  "power": {
   "source": "mains",
   "typW": null,
@@ -32,6 +33,7 @@
    "side": "rear",
    "note": "2 dedicated 4K multiviewer outputs; optional control card with 2x DP 1.2 instead",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -47,6 +49,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -62,6 +65,7 @@
    "side": "rear",
    "note": "64x64 @48 kHz or 32x32 @96 kHz, AES67; from LivePremier-family docs",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -77,6 +81,7 @@
    "side": "rear",
    "note": "from control card description; connector count/type to verify for RS5",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -92,6 +97,7 @@
    "side": "rear",
    "note": "from control card description; to verify for RS5",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -107,6 +113,7 @@
    "side": "rear",
    "note": "3x 5-pin connectors per LivePremier-family manual (1 On/Off, 2 GPI, 8 GPO); not RS5-specific",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -122,6 +129,7 @@
    "side": "front",
    "note": "2 USB plugs per LivePremier/Aquilon quick-start guides; side/type not confirmed for RS5",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -137,6 +145,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -152,6 +161,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -167,6 +177,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -182,6 +193,7 @@
    "side": "rear",
    "note": "",
    "pool": "",
+   "optional": false,
    "mirror": null,
    "ord": null,
    "shares": null
@@ -194,7 +206,8 @@
    "label": "Input connector cards (4K60p, field-swappable)",
    "count": 8,
    "def": null,
-   "note": "pre-installed: HDMI 2.0 x4 cards, DP 1.2 x2 cards, 12G-SDI x2 cards"
+   "note": "pre-installed: HDMI 2.0 x4 cards, DP 1.2 x2 cards, 12G-SDI x2 cards",
+   "dir": null
   },
   {
    "id": "slot-2",
@@ -202,7 +215,8 @@
    "label": "Output connector cards (field-swappable)",
    "count": 4,
    "def": null,
-   "note": "16x HDMI 2.0"
+   "note": "16x HDMI 2.0",
+   "dir": null
   }
  ],
  "cards": [
@@ -229,6 +243,7 @@
      "side": "rear",
      "note": "",
      "pool": "p1",
+     "optional": false,
      "mirror": null,
      "ord": null,
      "shares": null
@@ -571,7 +586,7 @@
   "https://www.analogway.com/downloads",
   "https://manualzz.com/doc/55682190/analog-way-aquilon-c--aquilon-rs1--aquilon-rs2-user-manual"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : typ_w (typical power consumption: not published; only max 1050 W), power_connector (AC inlet connector type not stated in the datasheet text I could access), side (front/rear location of each port group not confirmed), Control/sync ports (genlock, USB, GPIO, RS-232, LAN control port): not confirmed in the datasheet text I accessed, so not listed, Ethernet connector type for Dante ports (RJ45 assumed), 12G-SDI input card layout (8x 12G-SDI per datasheet vs 8x 3G / 4x 12G per reseller catalogue), Optional Link / QSFP+ card: not part of the standard RS5 configuration, not listed\nIA — non confirmé : typ_w (typical power consumption: not published; only max 1050 W), power_connector (AC inlet type not stated in the datasheet text I could read; 3 power cords supplied), kg (42 kg vs 61 kg: second value unlabeled in the extract; 42 kg 'without accessories' used), Framelock connector type/count on RS5 (taken from the Aquilon control card description), Tally/GPIO connector count and type (taken from the generic LivePremier manual, not the RS5 datasheet), USB ports: count, connector type and front/rear location (from LivePremier-family quick-start guides), Dante RJ45 ports (from LivePremier-family docs; the RS5 datasheet only mentions dual-redundant Ethernet ports), Exact connector cards per slot: the default 16 HDMI / 8 DP / 8 SDI mix is from the datasheet, but I did not verify the per-card layout, Front-panel connectors other than USB (OLED display and controls are not ports), Datasheet PDF could only be read through search snippets, not in full",
  "defaultCfg": {
   "cards": {
@@ -597,8 +612,9 @@
  "family": "",
  "alsoFits": [],
  "pools": [],
+ "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 8,
- "updated": "2026-11-05T14:10:39.249Z"
+ "v": 9,
+ "updated": "2026-11-10T08:10:59.544Z"
 }
