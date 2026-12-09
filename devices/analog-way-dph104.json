@@ -173,13 +173,14 @@
  "model3d": {
   "body": "#2B2F36",
   "panel": "#23262C",
-  "ears": true,
+  "ears": false,
   "earColor": "#3A3E46",
-  "handles": "front",
+  "handles": "none",
   "handleColor": "#B8BEC8",
   "feet": false,
   "bodyW": null
  },
+ "mesh": null,
  "pic": null,
  "picFront": null,
  "src": [
@@ -197,6 +198,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 2,
- "updated": "2026-11-05T14:52:41.842Z"
+ "v": 3,
+ "updated": "2026-12-09T15:14:05.155Z"
 }

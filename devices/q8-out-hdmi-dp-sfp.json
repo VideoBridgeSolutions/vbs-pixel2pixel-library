@@ -78,6 +78,7 @@
  "front": null,
  "rear": null,
  "model3d": null,
+ "mesh": null,
  "pic": null,
  "picFront": null,
  "src": [],

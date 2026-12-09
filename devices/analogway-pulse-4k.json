@@ -468,6 +468,7 @@
   "feet": false,
   "bodyW": null
  },
+ "mesh": null,
  "pic": null,
  "picFront": null,
  "src": [

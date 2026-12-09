@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 6,
- "date": "2026-12-01T22:24:45.131Z",
- "count": 100,
+ "version": 7,
+ "date": "2026-12-09T15:14:09.379Z",
+ "count": 102,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -11,7 +11,7 @@
    "model": "FiDO-2R-12G",
    "category": "extender",
    "file": "devices/aja-fido-2r-12g.json",
-   "hash": "76ee53d0",
+   "hash": "26af5fe4",
    "v": 1
   },
   {
@@ -20,7 +20,7 @@
    "model": "FiDO-2T-12G",
    "category": "extender",
    "file": "devices/aja-fido-2t-12g.json",
-   "hash": "34d75c7e",
+   "hash": "ecfd0e08",
    "v": 1
   },
   {
@@ -29,7 +29,7 @@
    "model": "Aquilon C+",
    "category": "switcher",
    "file": "devices/analog-way-aquilon-c.json",
-   "hash": "430d74fd",
+   "hash": "6acf5367",
    "v": 5
   },
   {
@@ -38,7 +38,7 @@
    "model": "Aquilon C",
    "category": "switcher",
    "file": "devices/analog-way-aquilon-c-2.json",
-   "hash": "c4406c02",
+   "hash": "573f28ce",
    "v": 4
   },
   {
@@ -47,7 +47,7 @@
    "model": "Aquilon CMax",
    "category": "switcher",
    "file": "devices/analog-way-aquilon-cmax.json",
-   "hash": "ab0eeda6",
+   "hash": "6f2a5b3c",
    "v": 4
   },
   {
@@ -56,7 +56,7 @@
    "model": "Aquilon CMini",
    "category": "switcher",
    "file": "devices/analog-way-aquilon-cmini.json",
-   "hash": "e359ff6c",
+   "hash": "d86aa198",
    "v": 15
   },
   {
@@ -65,7 +65,7 @@
    "model": "Aquilon RS Alpha",
    "category": "switcher",
    "file": "devices/analog-way-aquilon-rs-alpha.json",
-   "hash": "db290782",
+   "hash": "59e32212",
    "v": 5
   },
   {
@@ -74,7 +74,7 @@
    "model": "Aquilon RS1",
    "category": "switcher",
    "file": "devices/analog-way-aquilon-rs1.json",
-   "hash": "3219ec77",
+   "hash": "fe975f41",
    "v": 4
   },
   {
@@ -83,7 +83,7 @@
    "model": "Aquilon RS2",
    "category": "switcher",
    "file": "devices/analog-way-aquilon-rs2.json",
-   "hash": "5070cf5f",
+   "hash": "ff2b4941",
    "v": 4
   },
   {
@@ -92,7 +92,7 @@
    "model": "Aquilon RS3",
    "category": "switcher",
    "file": "devices/analog-way-aquilon-rs3.json",
-   "hash": "a94792af",
+   "hash": "47b1387b",
    "v": 4
   },
   {
@@ -101,7 +101,7 @@
    "model": "Aquilon RS5",
    "category": "switcher",
    "file": "devices/analog-way-aquilon-rs5.json",
-   "hash": "c21c8f2e",
+   "hash": "d64d0c4a",
    "v": 9
   },
   {
@@ -110,7 +110,7 @@
    "model": "Aquilon RS6",
    "category": "switcher",
    "file": "devices/analog-way-aquilon-rs6.json",
-   "hash": "f18a35e7",
+   "hash": "d3d6d7d9",
    "v": 7
   },
   {
@@ -119,8 +119,8 @@
    "model": "DPH104",
    "category": "splitter",
    "file": "devices/analog-way-dph104.json",
-   "hash": "6701d4d1",
-   "v": 2
+   "hash": "e8bcb0af",
+   "v": 3
   },
   {
    "id": "analog-way-rc400t",
@@ -128,7 +128,7 @@
    "model": "RC400T",
    "category": "misc",
    "file": "devices/analog-way-rc400t.json",
-   "hash": "c3202288",
+   "hash": "85b230ce",
    "v": 2
   },
   {
@@ -137,7 +137,7 @@
    "model": "Aquilon RS4",
    "category": "switcher",
    "file": "devices/analogway-aquilon-rs4.json",
-   "hash": "72139527",
+   "hash": "93ff998d",
    "v": 11
   },
   {
@@ -146,7 +146,7 @@
    "model": "Pulse 4K",
    "category": "switcher",
    "file": "devices/analogway-pulse-4k.json",
-   "hash": "eb1ade2",
+   "hash": "775aa622",
    "v": 4
   },
   {
@@ -155,7 +155,7 @@
    "model": "Zenith 100",
    "category": "switcher",
    "file": "devices/analogway-zenith-100.json",
-   "hash": "f35c8dc1",
+   "hash": "861d1fc1",
    "v": 3
   },
   {
@@ -164,7 +164,7 @@
    "model": "Zenith 200",
    "category": "switcher",
    "file": "devices/analogway-zenith-200.json",
-   "hash": "b6203e2",
+   "hash": "655b7f22",
    "v": 3
   },
   {
@@ -173,7 +173,7 @@
    "model": "PIXERA four Gen.2",
    "category": "media-server",
    "file": "devices/avstumpfl-pixera-four-gen2.json",
-   "hash": "dd98053d",
+   "hash": "c8dd61eb",
    "v": 4
   },
   {
@@ -182,7 +182,7 @@
    "model": "PIXERA one Gen.2",
    "category": "media-server",
    "file": "devices/avstumpfl-pixera-one-gen2.json",
-   "hash": "5e3a173e",
+   "hash": "81fdf570",
    "v": 13
   },
   {
@@ -191,7 +191,7 @@
    "model": "PIXERA two Gen.2",
    "category": "media-server",
    "file": "devices/avstumpfl-pixera-two-gen2.json",
-   "hash": "6d22e13b",
+   "hash": "431b030b",
    "v": 4
   },
   {
@@ -200,7 +200,7 @@
    "model": "E2 Gen 2",
    "category": "switcher",
    "file": "devices/barco-e2-gen2.json",
-   "hash": "dcfeb70d",
+   "hash": "ad8c3b8d",
    "v": 1
   },
   {
@@ -209,7 +209,7 @@
    "model": "Event Master Ex",
    "category": "switcher",
    "file": "devices/barco-ex.json",
-   "hash": "a5081fa8",
+   "hash": "7101dd6e",
    "v": 1
   },
   {
@@ -218,7 +218,7 @@
    "model": "S3-4K",
    "category": "switcher",
    "file": "devices/barco-s3-4k.json",
-   "hash": "13654c50",
+   "hash": "1f5f9182",
    "v": 1
   },
   {
@@ -227,7 +227,7 @@
    "model": "ATEM 2 M/E Constellation HD",
    "category": "switcher",
    "file": "devices/blackmagic-atem-2me-constellation-hd.json",
-   "hash": "b9492099",
+   "hash": "4cfb546b",
    "v": 1
   },
   {
@@ -236,7 +236,7 @@
    "model": "ATEM 4 M/E Constellation 4K",
    "category": "switcher",
    "file": "devices/blackmagic-atem-4me-constellation-4k.json",
-   "hash": "3dfad13e",
+   "hash": "d0d79d0e",
    "v": 1
   },
   {
@@ -245,7 +245,7 @@
    "model": "Micro Converter HDMI to SDI 12G",
    "category": "converter",
    "file": "devices/blackmagic-micro-converter-hdmi-to-sdi-12g.json",
-   "hash": "474397e1",
+   "hash": "3f7ab423",
    "v": 1
   },
   {
@@ -254,7 +254,7 @@
    "model": "Micro Converter SDI to HDMI 12G",
    "category": "converter",
    "file": "devices/blackmagic-micro-converter-sdi-to-hdmi-12g.json",
-   "hash": "c1598e8b",
+   "hash": "dfd4ae0b",
    "v": 1
   },
   {
@@ -263,7 +263,7 @@
    "model": "Teranex Mini SDI to HDMI 12G",
    "category": "converter",
    "file": "devices/blackmagic-teranex-mini-sdi-to-hdmi-12g.json",
-   "hash": "1fbc9e2f",
+   "hash": "d0f737fd",
    "v": 1
   },
   {
@@ -272,7 +272,7 @@
    "model": "Videohub 20x20 12G",
    "category": "matrix",
    "file": "devices/blackmagic-videohub-20x20-12g.json",
-   "hash": "ac2706a6",
+   "hash": "318ebe98",
    "v": 1
   },
   {
@@ -281,7 +281,7 @@
    "model": "Videohub 40x40 12G",
    "category": "matrix",
    "file": "devices/blackmagic-videohub-40x40-12g.json",
-   "hash": "4333631a",
+   "hash": "a579f19a",
    "v": 1
   },
   {
@@ -290,7 +290,7 @@
    "model": "PD-32SH/GE",
    "category": "distro",
    "file": "devices/briteq-pd-32sh.json",
-   "hash": "9984e782",
+   "hash": "b972766e",
    "v": 1
   },
   {
@@ -299,7 +299,7 @@
    "model": "PD-63A Mk2 /GER-NL",
    "category": "distro",
    "file": "devices/briteq-pd-63a-mk2.json",
-   "hash": "bd91f27c",
+   "hash": "1b44fdee",
    "v": 1
   },
   {
@@ -308,7 +308,7 @@
    "model": "PD-63SH/GERMAN",
    "category": "distro",
    "file": "devices/briteq-pd-63sh.json",
-   "hash": "a0752970",
+   "hash": "c46c3c30",
    "v": 1
   },
   {
@@ -317,7 +317,7 @@
    "model": "Tessera S8",
    "category": "led-processor",
    "file": "devices/brompton-tessera-s8.json",
-   "hash": "198beff9",
+   "hash": "d4d38525",
    "v": 1
   },
   {
@@ -326,7 +326,7 @@
    "model": "Tessera SX40",
    "category": "led-processor",
    "file": "devices/brompton-tessera-sx40.json",
-   "hash": "30883590",
+   "hash": "8e116d26",
    "v": 1
   },
   {
@@ -335,7 +335,7 @@
    "model": "Tessera T1",
    "category": "led-processor",
    "file": "devices/brompton-tessera-t1.json",
-   "hash": "42f582f0",
+   "hash": "8e392bd6",
    "v": 1
   },
   {
@@ -344,7 +344,7 @@
    "model": "Tessera XD 10G",
    "category": "converter",
    "file": "devices/brompton-tessera-xd-10g.json",
-   "hash": "4a196957",
+   "hash": "1832966b",
    "v": 1
   },
   {
@@ -353,7 +353,7 @@
    "model": "4x HDMI",
    "category": "card",
    "file": "devices/card-mw2nfg44.json",
-   "hash": "bac6de2",
+   "hash": "cc0c50e8",
    "v": 3
   },
   {
@@ -362,7 +362,7 @@
    "model": "4x DP",
    "category": "card",
    "file": "devices/card-mw2nfg44-g8k6.json",
-   "hash": "1ce0c6b1",
+   "hash": "b382b6e1",
    "v": 3
   },
   {
@@ -371,7 +371,7 @@
    "model": "4x 12G-SDI",
    "category": "card",
    "file": "devices/card-mw2nfg44-g8k6-gmgn.json",
-   "hash": "661cea64",
+   "hash": "bc500508",
    "v": 3
   },
   {
@@ -380,7 +380,7 @@
    "model": "4x DP",
    "category": "card",
    "file": "devices/card-mw3b8tj71cs.json",
-   "hash": "459e4ad",
+   "hash": "7e1385f1",
    "v": 2
   },
   {
@@ -389,7 +389,7 @@
    "model": "4x HDMI",
    "category": "card",
    "file": "devices/card-mw3b8vz60wu.json",
-   "hash": "c79a657b",
+   "hash": "4c55bf1",
    "v": 1
   },
   {
@@ -398,7 +398,7 @@
    "model": "4x HDMI 2.0",
    "category": "card",
    "file": "devices/card-mw3b91bnttp.json",
-   "hash": "e2f4d341",
+   "hash": "a0b52141",
    "v": 2
   },
   {
@@ -407,7 +407,7 @@
    "model": "4x DP1.2",
    "category": "card",
    "file": "devices/card-mw3jfahe.json",
-   "hash": "c15528c9",
+   "hash": "891e285d",
    "v": 2
   },
   {
@@ -416,7 +416,7 @@
    "model": "LINK QSFP+",
    "category": "card",
    "file": "devices/card-mw3jh8we.json",
-   "hash": "59442bd8",
+   "hash": "351d78ac",
    "v": 2
   },
   {
@@ -425,7 +425,7 @@
    "model": "LINK QSFP+",
    "category": "card",
    "file": "devices/card-mw3jh8we-2.json",
-   "hash": "476e723f",
+   "hash": "11809201",
    "v": 1
   },
   {
@@ -434,7 +434,7 @@
    "model": "4x 12G-SDI / 8x 3G-SDI",
    "category": "card",
    "file": "devices/card-mw3m2tcy.json",
-   "hash": "c393788a",
+   "hash": "6c91f586",
    "v": 3
   },
   {
@@ -443,7 +443,7 @@
    "model": "SMPTE 2110",
    "category": "card",
    "file": "devices/card-mw3muhep.json",
-   "hash": "20e9f1b8",
+   "hash": "967af88e",
    "v": 2
   },
   {
@@ -452,7 +452,7 @@
    "model": "8x HDMI 1.4",
    "category": "card",
    "file": "devices/card-mw3n00rf.json",
-   "hash": "1a9ba44b",
+   "hash": "663137b",
    "v": 2
   },
   {
@@ -461,7 +461,7 @@
    "model": "4x DP 1.2 / 2x DP 1.4",
    "category": "card",
    "file": "devices/card-mw3n2rfl.json",
-   "hash": "70e177ae",
+   "hash": "58c720",
    "v": 2
   },
   {
@@ -470,7 +470,7 @@
    "model": "4x HDMI FIBER",
    "category": "card",
    "file": "devices/card-mw3n892b.json",
-   "hash": "71f2441f",
+   "hash": "d1fd4675",
    "v": 2
   },
   {
@@ -479,7 +479,7 @@
    "model": "4x SFP",
    "category": "card",
    "file": "devices/card-mw3na6al.json",
-   "hash": "44c40b62",
+   "hash": "f5783674",
    "v": 2
   },
   {
@@ -488,7 +488,7 @@
    "model": "4x SDVoE",
    "category": "card",
    "file": "devices/card-mw3nchl1.json",
-   "hash": "ae54a5c9",
+   "hash": "4d279109",
    "v": 2
   },
   {
@@ -497,7 +497,7 @@
    "model": "4x 12G-SDI & IP 2.5Gb",
    "category": "card",
    "file": "devices/card-mw3nf9gq.json",
-   "hash": "49b8212",
+   "hash": "7f8cedbc",
    "v": 2
   },
   {
@@ -506,7 +506,7 @@
    "model": "SMPTE 2110",
    "category": "card",
    "file": "devices/card-mw3nk8ay.json",
-   "hash": "c7ba00b8",
+   "hash": "1c256e08",
    "v": 1
   },
   {
@@ -515,7 +515,7 @@
    "model": "4x HDMI FIBER",
    "category": "card",
    "file": "devices/card-mw3nmagv.json",
-   "hash": "c41b502f",
+   "hash": "7d866c1b",
    "v": 2
   },
   {
@@ -524,7 +524,7 @@
    "model": "4x 12G SFP",
    "category": "card",
    "file": "devices/card-mw3no4ca.json",
-   "hash": "ede2145a",
+   "hash": "9261c40a",
    "v": 3
   },
   {
@@ -533,7 +533,7 @@
    "model": "4x 12G-SDI",
    "category": "card",
    "file": "devices/card-mw3npq88.json",
-   "hash": "5736a509",
+   "hash": "2ff5e083",
    "v": 2
   },
   {
@@ -542,7 +542,7 @@
    "model": "4x SDVoE",
    "category": "card",
    "file": "devices/card-mw3nr6ci.json",
-   "hash": "d9e9a2bc",
+   "hash": "e1eb47ea",
    "v": 2
   },
   {
@@ -551,7 +551,7 @@
    "model": "Spyder X80",
    "category": "switcher",
    "file": "devices/christie-spyder-x80.json",
-   "hash": "5ebc79b3",
+   "hash": "7e35c6a3",
    "v": 1
   },
   {
@@ -560,7 +560,7 @@
    "model": "X16",
    "category": "led-processor",
    "file": "devices/colorlight-x16.json",
-   "hash": "85a9c156",
+   "hash": "bc31b8d6",
    "v": 1
   },
   {
@@ -569,7 +569,7 @@
    "model": "X8",
    "category": "led-processor",
    "file": "devices/colorlight-x8.json",
-   "hash": "c8b05656",
+   "hash": "bfe88c82",
    "v": 1
   },
   {
@@ -578,7 +578,7 @@
    "model": "Z6",
    "category": "led-processor",
    "file": "devices/colorlight-z6.json",
-   "hash": "bc9585e7",
+   "hash": "291495ab",
    "v": 1
   },
   {
@@ -587,7 +587,7 @@
    "model": "Z6 PRO-G2",
    "category": "led-processor",
    "file": "devices/colorlight-z6-pro-g2.json",
-   "hash": "c21f6328",
+   "hash": "79987eae",
    "v": 1
   },
   {
@@ -596,7 +596,7 @@
    "model": "gx 3",
    "category": "media-server",
    "file": "devices/disguise-gx-3.json",
-   "hash": "9721e234",
+   "hash": "1362b75e",
    "v": 6
   },
   {
@@ -605,7 +605,7 @@
    "model": "gx 3+",
    "category": "media-server",
    "file": "devices/disguise-gx-3-.json",
-   "hash": "7400f86a",
+   "hash": "48a931fa",
    "v": 5
   },
   {
@@ -614,7 +614,7 @@
    "model": "rx III",
    "category": "media-server",
    "file": "devices/disguise-rx-iii.json",
-   "hash": "ce92e9bb",
+   "hash": "db92f71d",
    "v": 5
   },
   {
@@ -623,8 +623,26 @@
    "model": "vx 4+",
    "category": "media-server",
    "file": "devices/disguise-vx-4plus.json",
-   "hash": "ce9a9b6f",
+   "hash": "a8d2ebef",
    "v": 15
+  },
+  {
+   "id": "generic-mac-mini",
+   "brand": "Générique",
+   "model": "Mac mini",
+   "category": "computer",
+   "file": "devices/generic-mac-mini.json",
+   "hash": "32341dca",
+   "v": 9
+  },
+  {
+   "id": "generic-macbook-pro",
+   "brand": "Générique",
+   "model": "MacBook Pro 16\"",
+   "category": "computer",
+   "file": "devices/generic-macbook-pro.json",
+   "hash": "ef68d581",
+   "v": 6
   },
   {
    "id": "green-hippo-hippotizer-boreal-plus-mk2",
@@ -632,7 +650,7 @@
    "model": "Hippotizer Boreal+ MK2",
    "category": "media-server",
    "file": "devices/green-hippo-hippotizer-boreal-plus-mk2.json",
-   "hash": "2e41a266",
+   "hash": "2be8037a",
    "v": 3
   },
   {
@@ -641,7 +659,7 @@
    "model": "TP-583R",
    "category": "extender",
    "file": "devices/kramer-tp-583r.json",
-   "hash": "2d627df5",
+   "hash": "1048eef1",
    "v": 1
   },
   {
@@ -650,7 +668,7 @@
    "model": "TP-583T",
    "category": "extender",
    "file": "devices/kramer-tp-583t.json",
-   "hash": "4325f3cb",
+   "hash": "95e53c75",
    "v": 1
   },
   {
@@ -659,7 +677,7 @@
    "model": "GigaCore 16Xt",
    "category": "network",
    "file": "devices/luminex-gigacore-16xt.json",
-   "hash": "9de4586f",
+   "hash": "89d3eaff",
    "v": 1
   },
   {
@@ -668,7 +686,7 @@
    "model": "HELIOS",
    "category": "led-processor",
    "file": "devices/megapixel-helios.json",
-   "hash": "97ca9a6",
+   "hash": "eb9b59cc",
    "v": 1
   },
   {
@@ -677,7 +695,7 @@
    "model": "8x RJ45",
    "category": "network",
    "file": "devices/netgear-8x-rj45.json",
-   "hash": "1d436f1b",
+   "hash": "b999bdc1",
    "v": 1
   },
   {
@@ -686,7 +704,7 @@
    "model": "M4250-10G2F-PoE+ (GSM4212P)",
    "category": "network",
    "file": "devices/netgear-m4250-10g2f-poeplus.json",
-   "hash": "9c55d212",
+   "hash": "21fffa58",
    "v": 1
   },
   {
@@ -695,7 +713,7 @@
    "model": "M4250-26G4F-PoE+ (GSM4230P)",
    "category": "network",
    "file": "devices/netgear-m4250-26g4f-poeplus.json",
-   "hash": "976fc8b2",
+   "hash": "3a047748",
    "v": 1
   },
   {
@@ -704,7 +722,7 @@
    "model": "CVT10",
    "category": "converter",
    "file": "devices/novastar-cvt10.json",
-   "hash": "41aa05b1",
+   "hash": "b6832e2b",
    "v": 1
   },
   {
@@ -713,7 +731,7 @@
    "model": "H5",
    "category": "led-processor",
    "file": "devices/novastar-h5.json",
-   "hash": "5101e635",
+   "hash": "aea37351",
    "v": 1
   },
   {
@@ -722,7 +740,7 @@
    "model": "MCTRL R5",
    "category": "led-processor",
    "file": "devices/novastar-mctrl-r5.json",
-   "hash": "b80bb026",
+   "hash": "1ec1dd00",
    "v": 1
   },
   {
@@ -731,7 +749,7 @@
    "model": "MCTRL4K",
    "category": "led-processor",
    "file": "devices/novastar-mctrl4k.json",
-   "hash": "d02d734",
+   "hash": "6d75417e",
    "v": 1
   },
   {
@@ -740,7 +758,7 @@
    "model": "MX20",
    "category": "led-processor",
    "file": "devices/novastar-mx20.json",
-   "hash": "cb65e5c",
+   "hash": "9195129e",
    "v": 1
   },
   {
@@ -749,7 +767,7 @@
    "model": "MX30",
    "category": "led-processor",
    "file": "devices/novastar-mx30.json",
-   "hash": "c39b660c",
+   "hash": "549d647e",
    "v": 1
   },
   {
@@ -758,7 +776,7 @@
    "model": "MX40 Pro",
    "category": "led-processor",
    "file": "devices/novastar-mx40-pro.json",
-   "hash": "eed486bf",
+   "hash": "d928f0cb",
    "v": 1
   },
   {
@@ -767,7 +785,7 @@
    "model": "VX1000",
    "category": "led-processor",
    "file": "devices/novastar-vx1000.json",
-   "hash": "b1fcf54b",
+   "hash": "fb3c7545",
    "v": 1
   },
   {
@@ -776,7 +794,7 @@
    "model": "VX600 Pro",
    "category": "led-processor",
    "file": "devices/novastar-vx600-pro.json",
-   "hash": "a69445f3",
+   "hash": "39f6c6d7",
    "v": 1
   },
   {
@@ -785,7 +803,7 @@
    "model": "P20",
    "category": "switcher",
    "file": "devices/pixelhue-p20.json",
-   "hash": "dbb9d790",
+   "hash": "49a03a2",
    "v": 2
   },
   {
@@ -794,7 +812,7 @@
    "model": "P80",
    "category": "switcher",
    "file": "devices/pixelhue-p80.json",
-   "hash": "999349a7",
+   "hash": "dae07b7d",
    "v": 1
   },
   {
@@ -803,7 +821,7 @@
    "model": "Q8",
    "category": "switcher",
    "file": "devices/pixelhue-q8.json",
-   "hash": "13e1602b",
+   "hash": "4870be11",
    "v": 15
   },
   {
@@ -812,7 +830,7 @@
    "model": "U5",
    "category": "misc",
    "file": "devices/pixelhue-u5.json",
-   "hash": "e9f55e6e",
+   "hash": "fd989982",
    "v": 1
   },
   {
@@ -821,7 +839,7 @@
    "model": "MD125-120RCD",
    "category": "distro",
    "file": "devices/power-distros-md125-120rcd.json",
-   "hash": "8690bd38",
+   "hash": "e8c2bcce",
    "v": 1
   },
   {
@@ -830,7 +848,7 @@
    "model": "MD63-350RCBO",
    "category": "distro",
    "file": "devices/power-distros-md63-350rcbo.json",
-   "hash": "aca1ec73",
+   "hash": "6f68f4a9",
    "v": 1
   },
   {
@@ -839,7 +857,7 @@
    "model": "ST 2110 100G + HDMI 2.1 + DP 1.4",
    "category": "card",
    "file": "devices/q8-in-2110-100g.json",
-   "hash": "dafeb1d5",
+   "hash": "eb0aafd3",
    "v": 1
   },
   {
@@ -848,7 +866,7 @@
    "model": "ST 2110 · 4× SFP 25G",
    "category": "card",
    "file": "devices/q8-in-2110-25g.json",
-   "hash": "b81c90c1",
+   "hash": "ff140a0f",
    "v": 1
   },
   {
@@ -857,7 +875,7 @@
    "model": "8× HDMI 2.0 + 12G-SDI",
    "category": "card",
    "file": "devices/q8-in-8hdmi-sdi.json",
-   "hash": "a2d27165",
+   "hash": "db0cd68b",
    "v": 1
   },
   {
@@ -866,7 +884,7 @@
    "model": "HDMI 2.0 + DP 1.2 + 12G-SDI",
    "category": "card",
    "file": "devices/q8-in-hdmi-dp-sdi.json",
-   "hash": "6b6881a6",
+   "hash": "e2626364",
    "v": 1
   },
   {
@@ -875,7 +893,7 @@
    "model": "4× HDMI 2.0 + 4× DP 1.2 + 8× SFP",
    "category": "card",
    "file": "devices/q8-out-hdmi-dp-sfp.json",
-   "hash": "587821ee",
+   "hash": "a6eda7b8",
    "v": 1
   },
   {
@@ -884,7 +902,7 @@
    "model": "HDMI 2.0 + 12G-SDI + 8x SFP",
    "category": "card",
    "file": "devices/q8-out-hdmi-sdi-opt.json",
-   "hash": "c91738f4",
+   "hash": "48b7eb68",
    "v": 4
   },
   {
@@ -893,7 +911,7 @@
    "model": "V-160HD",
    "category": "switcher",
    "file": "devices/roland-v-160hd.json",
-   "hash": "69b646f5",
+   "hash": "b9f63c99",
    "v": 1
   },
   {
@@ -902,9 +920,9 @@
    "model": "Nexus",
    "category": "media-server",
    "file": "devices/vbs-nexus.json",
-   "hash": "392d5195",
+   "hash": "9d5dc953",
    "v": 5
   }
  ],
- "hash": "866e4e45"
+ "hash": "6cfd7b5b"
 }
