@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 52,
- "date": "2026-12-21T18:44:20.817Z",
- "count": 132,
+ "version": 53,
+ "date": "2026-12-21T18:58:36.114Z",
+ "count": 134,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -227,8 +227,8 @@
    "model": "S3-4K",
    "category": "switcher",
    "file": "devices/barco-s3-4k.json",
-   "hash": "1f5f9182",
-   "v": 1
+   "hash": "dc0b6594",
+   "v": 6
   },
   {
    "id": "blackmagic-atem-2me-constellation-hd",
@@ -722,8 +722,8 @@
    "model": "DP 1.2",
    "category": "card",
    "file": "devices/card-mxxlfvz3dwu-2.json",
-   "hash": "52792687",
-   "v": 1
+   "hash": "e2d9f206",
+   "v": 2
   },
   {
    "id": "card-mxxlg1cu19e",
@@ -787,6 +787,24 @@
    "file": "devices/card-mxxlghzn7ub-2.json",
    "hash": "30893fb7",
    "v": 1
+  },
+  {
+   "id": "card-mxxmu5p5",
+   "brand": "Barco",
+   "model": "2x HDMI 1.4 + 2x DP 1.1",
+   "category": "card",
+   "file": "devices/card-mxxmu5p5.json",
+   "hash": "d549034",
+   "v": 2
+  },
+  {
+   "id": "card-mxxmx1lu",
+   "brand": "Barco",
+   "model": "4x HDMI 1.4",
+   "category": "card",
+   "file": "devices/card-mxxmx1lu.json",
+   "hash": "3d7ae7d7",
+   "v": 2
   },
   {
    "id": "carte-son-extern-scarlett-4-in-xlr-4-out",
@@ -1194,5 +1212,5 @@
    "v": 2
   }
  ],
- "hash": "bd8ddc09"
+ "hash": "f7f871ab"
 }
