@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 99,
- "date": "2026-12-21T22:47:39.896Z",
- "count": 187,
+ "version": 100,
+ "date": "2026-12-21T22:50:08.811Z",
+ "count": 189,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -267,6 +267,15 @@
    "v": 6
   },
   {
+   "id": "blackmagic-atem-1me-pan-10-atem-1m-e-advanced-panel-10-1",
+   "brand": "blackmagic",
+   "model": "ATEM/1ME-PAN-10 ATEM 1M/E Advanced Panel 10 1",
+   "category": "control",
+   "file": "devices/blackmagic-atem-1me-pan-10-atem-1m-e-advanced-panel-10-1.json",
+   "hash": "9a46f319",
+   "v": 1
+  },
+  {
    "id": "blackmagic-atem-2me-constellation-hd",
    "brand": "Blackmagic Design",
    "model": "ATEM 2 M/E Constellation HD",
@@ -300,6 +309,15 @@
    "category": "converter",
    "file": "devices/blackmagic-micro-converter-sdi-to-hdmi-12g.json",
    "hash": "dfd4ae0b",
+   "v": 1
+  },
+  {
+   "id": "blackmagic-smartview-4k-g2-moniteur-rackable-6u-15-6-4k-12g-sdi-1",
+   "brand": "blackmagic",
+   "model": "SMARTVIEW/4K-G2 Moniteur rackable 6U 15.6” 4K 12G-SDI 1",
+   "category": "monitor",
+   "file": "devices/blackmagic-smartview-4k-g2-moniteur-rackable-6u-15-6-4k-12g-sdi-1.json",
+   "hash": "c8a6d3cf",
    "v": 1
   },
   {
@@ -1689,5 +1707,5 @@
    "v": 2
   }
  ],
- "hash": "7277cb56"
+ "hash": "5c94f88b"
 }
