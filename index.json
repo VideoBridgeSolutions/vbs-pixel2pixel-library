@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 74,
- "date": "2026-12-21T21:22:35.358Z",
- "count": 151,
+ "version": 75,
+ "date": "2026-12-21T21:25:47.562Z",
+ "count": 152,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -1356,6 +1356,15 @@
    "v": 2
   },
   {
+   "id": "switch-tp-link-24-ports-ethernet-haut-debit",
+   "brand": "Switch",
+   "model": "TP Link 24 ports Ethernet Haut Débit",
+   "category": "network",
+   "file": "devices/switch-tp-link-24-ports-ethernet-haut-debit.json",
+   "hash": "cbea7cc3",
+   "v": 1
+  },
+  {
    "id": "vbs-nexus-2",
    "brand": "VBS",
    "model": "Nexus",
@@ -1365,5 +1374,5 @@
    "v": 2
   }
  ],
- "hash": "1528ea53"
+ "hash": "6672641a"
 }
