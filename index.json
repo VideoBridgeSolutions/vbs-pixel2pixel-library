@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 26,
- "date": "2026-12-21T15:42:03.864Z",
+ "version": 27,
+ "date": "2026-12-21T15:45:56.415Z",
  "count": 115,
  "items": [
   {
@@ -380,8 +380,8 @@
    "model": "Videohub 40x40 12G",
    "category": "matrix",
    "file": "devices/blackmagic-videohub-40x40-12g.json",
-   "hash": "a579f19a",
-   "v": 1
+   "hash": "bc89f930",
+   "v": 2
   },
   {
    "id": "briteq-pd-32sh",
@@ -1041,5 +1041,5 @@
    "v": 2
   }
  ],
- "hash": "58a5a4f0"
+ "hash": "bd4748ef"
 }
