@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 14,
- "date": "2026-12-21T14:04:58.644Z",
+ "version": 15,
+ "date": "2026-12-21T14:10:59.769Z",
  "count": 105,
  "items": [
   {
@@ -254,8 +254,8 @@
    "model": "Micro Converter HDMI to SDI 12G",
    "category": "converter",
    "file": "devices/blackmagic-micro-converter-hdmi-to-sdi-12g.json",
-   "hash": "3f7ab423",
-   "v": 1
+   "hash": "b7845acb",
+   "v": 2
   },
   {
    "id": "blackmagic-micro-converter-sdi-to-hdmi-12g",
@@ -951,5 +951,5 @@
    "v": 2
   }
  ],
- "hash": "b7c5cbf2"
+ "hash": "bd2df732"
 }

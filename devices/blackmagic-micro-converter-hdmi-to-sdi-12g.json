@@ -4,13 +4,13 @@
  "model": "Micro Converter HDMI to SDI 12G",
  "category": "converter",
  "dims": {
-  "w": null,
-  "h": null,
-  "d": null,
+  "w": 45.7,
+  "h": 24.9,
+  "d": 76.5,
   "u": null,
   "rack": null
  },
- "kg": null,
+ "kg": 0.2,
  "form": null,
  "mounts": [],
  "power": {
@@ -75,17 +75,57 @@
  "cards": [],
  "cardsFrom": null,
  "cardOrder": [],
- "front": null,
- "rear": null,
+ "front": {
+  "items": [
+   {
+    "kind": "port",
+    "ref": "g0:0",
+    "x": 14.5,
+    "y": 12.45,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g2:0",
+    "x": 36,
+    "y": 12.45,
+    "rot": 0
+   }
+  ],
+  "guides": []
+ },
+ "rear": {
+  "items": [
+   {
+    "kind": "port",
+    "ref": "g1:0",
+    "x": 14,
+    "y": 12.45,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g1:1",
+    "x": 33,
+    "y": 12.45,
+    "rot": 0
+   }
+  ],
+  "guides": []
+ },
  "model3d": null,
  "mesh": null,
  "pic": null,
  "picFront": null,
  "src": [
-  "https://www.blackmagicdesign.com/products/microconverters/techspecs"
+  "https://www.blackmagicdesign.com/products/microconverters/techspecs",
+  "https://gzhls.at/blob/ldb/1/7/5/8/a9d9fcdeca6d9e49c843b979f1455ebbc7c3.pdf",
+  "https://www.blackmagicdesign.com/products/microconverters",
+  "https://www.bhphotovideo.com/c/product/1674090-REG/blackmagic_design_convcmic_hs12g_micro_converter_hdmi_to.html",
+  "https://www.visuals.co.uk/convcmic/hs12g.html"
  ],
  "confidence": "partial",
- "notes": "Dimensions/weight only shown as images on maker page (null). 4 W max via USB-C; PSU only in wPSU variant. Print-PDF id W-CONU-17.",
+ "notes": "Dimensions/weight only shown as images on maker page (null). 4 W max via USB-C; PSU only in wPSU variant. Print-PDF id W-CONU-17.\nIA — non confirmé : w_mm/h_mm/d_mm: from reseller (B&H 76.45 x 45.7 x 24.89 mm), not confirmed in manufacturer data; axis mapping assumed; another reseller lists 3.07 in length, kg: 150 g from resellers, not confirmed in manufacturer data, typ_w: not published (only 4 W max), port sides (front/rear): not applicable / not specified, rack: not rack-mountable",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],
@@ -93,6 +133,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": null
+ "v": 2,
+ "updated": "2026-12-21T14:10:55.910Z"
 }
