@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 46,
- "date": "2026-12-21T17:46:00.621Z",
+ "version": 47,
+ "date": "2026-12-21T17:47:57.812Z",
  "count": 116,
  "items": [
   {
@@ -11,8 +11,8 @@
    "model": "FiDO-2R-12G",
    "category": "extender",
    "file": "devices/aja-fido-2r-12g.json",
-   "hash": "26af5fe4",
-   "v": 1
+   "hash": "f76ceee6",
+   "v": 3
   },
   {
    "id": "aja-fido-2t-12g",
@@ -1050,5 +1050,5 @@
    "v": 2
   }
  ],
- "hash": "df754912"
+ "hash": "c223ca06"
 }
