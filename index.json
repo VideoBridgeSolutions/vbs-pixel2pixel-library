@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 49,
- "date": "2026-12-21T18:27:49.253Z",
- "count": 118,
+ "version": 50,
+ "date": "2026-12-21T18:35:56.894Z",
+ "count": 127,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -218,8 +218,8 @@
    "model": "Event Master Ex",
    "category": "switcher",
    "file": "devices/barco-ex.json",
-   "hash": "7101dd6e",
-   "v": 1
+   "hash": "374d836",
+   "v": 4
   },
   {
    "id": "barco-s3-4k",
@@ -663,6 +663,87 @@
    "v": 2
   },
   {
+   "id": "card-mxxl6w47-e2-gen-2",
+   "brand": "Barco",
+   "model": "Tri-Combo",
+   "category": "card",
+   "file": "devices/card-mxxl6w47-e2-gen-2.json",
+   "hash": "a0d155d9",
+   "v": 1
+  },
+  {
+   "id": "card-mxxlezdy97z",
+   "brand": "Barco",
+   "model": "HDMI 2.0",
+   "category": "card",
+   "file": "devices/card-mxxlezdy97z.json",
+   "hash": "2b1a2148",
+   "v": 1
+  },
+  {
+   "id": "card-mxxlezdy97z-2",
+   "brand": "Barco",
+   "model": "HDMI 2.0",
+   "category": "card",
+   "file": "devices/card-mxxlezdy97z-2.json",
+   "hash": "232bb6ac",
+   "v": 1
+  },
+  {
+   "id": "card-mxxlf2u1f8d",
+   "brand": "Barco",
+   "model": "Tri-Combo",
+   "category": "card",
+   "file": "devices/card-mxxlf2u1f8d.json",
+   "hash": "684605b7",
+   "v": 1
+  },
+  {
+   "id": "card-mxxlfvz3dwu",
+   "brand": "Barco",
+   "model": "DP 1.2",
+   "category": "card",
+   "file": "devices/card-mxxlfvz3dwu.json",
+   "hash": "17f77d11",
+   "v": 1
+  },
+  {
+   "id": "card-mxxlg1cu19e",
+   "brand": "Barco",
+   "model": "HDMI 2.0",
+   "category": "card",
+   "file": "devices/card-mxxlg1cu19e.json",
+   "hash": "6654fa0a",
+   "v": 1
+  },
+  {
+   "id": "card-mxxlg5t9mqr",
+   "brand": "Barco",
+   "model": "Tri-Combo",
+   "category": "card",
+   "file": "devices/card-mxxlg5t9mqr.json",
+   "hash": "55bf29d2",
+   "v": 1
+  },
+  {
+   "id": "card-mxxlga0vxkb",
+   "brand": "Barco",
+   "model": "HDMI 2.0",
+   "category": "card",
+   "file": "devices/card-mxxlga0vxkb.json",
+   "hash": "a831fb55",
+   "v": 1
+  },
+  {
+   "id": "card-mxxlghzn7ub",
+   "brand": "Barco",
+   "model": "Link Card",
+   "category": "card",
+   "file": "devices/card-mxxlghzn7ub.json",
+   "hash": "79ecd44d",
+   "v": 1
+  },
+  {
    "id": "carte-son-extern-scarlett-4-in-xlr-4-out",
    "brand": "carte",
    "model": "son extern Scarlett 4 IN-XLR 4 OUT",
@@ -1068,5 +1149,5 @@
    "v": 2
   }
  ],
- "hash": "2bfe14f8"
+ "hash": "134b73b7"
 }
