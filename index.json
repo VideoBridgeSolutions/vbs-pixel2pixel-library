@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 55,
- "date": "2026-12-21T19:36:01.111Z",
+ "version": 56,
+ "date": "2026-12-21T19:40:09.502Z",
  "count": 134,
  "items": [
   {
@@ -956,8 +956,8 @@
    "model": "GigaCore 16Xt",
    "category": "network",
    "file": "devices/luminex-gigacore-16xt.json",
-   "hash": "89d3eaff",
-   "v": 1
+   "hash": "4684427f",
+   "v": 2
   },
   {
    "id": "megapixel-helios",
@@ -1212,5 +1212,5 @@
    "v": 2
   }
  ],
- "hash": "d7719d44"
+ "hash": "aa11177f"
 }
