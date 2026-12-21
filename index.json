@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 38,
- "date": "2026-12-21T16:37:05.996Z",
+ "version": 39,
+ "date": "2026-12-21T16:39:40.246Z",
  "count": 115,
  "items": [
   {
@@ -722,8 +722,8 @@
    "model": "gx 3+",
    "category": "media-server",
    "file": "devices/disguise-gx-3-.json",
-   "hash": "48a931fa",
-   "v": 5
+   "hash": "d6536f61",
+   "v": 6
   },
   {
    "id": "disguise-rx-iii",
@@ -740,8 +740,8 @@
    "model": "vx 4+",
    "category": "media-server",
    "file": "devices/disguise-vx-4plus.json",
-   "hash": "a8d2ebef",
-   "v": 15
+   "hash": "8edb553e",
+   "v": 16
   },
   {
    "id": "generic-mac-mini",
@@ -1041,5 +1041,5 @@
    "v": 2
   }
  ],
- "hash": "7de25609"
+ "hash": "fbcf7969"
 }
