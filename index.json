@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 56,
- "date": "2026-12-21T19:40:09.502Z",
+ "version": 57,
+ "date": "2026-12-21T19:46:23.607Z",
  "count": 134,
  "items": [
   {
@@ -983,8 +983,8 @@
    "model": "M4250-10G2F-PoE+ (GSM4212P)",
    "category": "network",
    "file": "devices/netgear-m4250-10g2f-poeplus.json",
-   "hash": "21fffa58",
-   "v": 1
+   "hash": "9ee55c42",
+   "v": 5
   },
   {
    "id": "netgear-m4250-26g4f-poeplus",
@@ -1212,5 +1212,5 @@
    "v": 2
   }
  ],
- "hash": "aa11177f"
+ "hash": "e5a6738c"
 }
