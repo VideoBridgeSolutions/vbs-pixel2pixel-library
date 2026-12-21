@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 36,
- "date": "2026-12-21T16:23:13.406Z",
+ "version": 37,
+ "date": "2026-12-21T16:33:45.305Z",
  "count": 115,
  "items": [
   {
@@ -686,8 +686,8 @@
    "model": "X8",
    "category": "led-processor",
    "file": "devices/colorlight-x8.json",
-   "hash": "bfe88c82",
-   "v": 1
+   "hash": "d98af330",
+   "v": 2
   },
   {
    "id": "colorlight-z6",
@@ -1041,5 +1041,5 @@
    "v": 2
   }
  ],
- "hash": "e09d5d36"
+ "hash": "8618f904"
 }
