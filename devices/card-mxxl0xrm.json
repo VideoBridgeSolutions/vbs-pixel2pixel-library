@@ -1,0 +1,102 @@
+{
+ "id": "card-mxxl0xrm",
+ "brand": "Barco",
+ "model": "HDMI 2.0",
+ "category": "card",
+ "dims": {
+  "w": 34,
+  "h": 132.5,
+  "d": null,
+  "u": null,
+  "rack": null
+ },
+ "kg": null,
+ "form": null,
+ "mounts": [],
+ "power": {
+  "source": "mains",
+  "typW": null,
+  "maxW": null,
+  "psu": 1,
+  "redundant": false,
+  "connector": null
+ },
+ "ports": [
+  {
+   "group": "",
+   "label": "HDMI",
+   "count": 4,
+   "start": 1,
+   "signal": "hdmi20",
+   "connector": "hdmi",
+   "dir": "in",
+   "side": "rear",
+   "note": "",
+   "pool": "p1",
+   "optional": false,
+   "mirror": null,
+   "ord": null,
+   "shares": null
+  }
+ ],
+ "slots": [],
+ "cards": [],
+ "cardsFrom": null,
+ "cardOrder": [],
+ "front": {
+  "items": [
+   {
+    "kind": "port",
+    "ref": "g0:0",
+    "x": 21,
+    "y": 32.5,
+    "rot": 270
+   },
+   {
+    "kind": "port",
+    "ref": "g0:1",
+    "x": 21,
+    "y": 56.5,
+    "rot": 270
+   },
+   {
+    "kind": "port",
+    "ref": "g0:2",
+    "x": 21,
+    "y": 80.5,
+    "rot": 270
+   },
+   {
+    "kind": "port",
+    "ref": "g0:3",
+    "x": 21,
+    "y": 104.5,
+    "rot": 270
+   }
+  ],
+  "guides": []
+ },
+ "rear": null,
+ "model3d": null,
+ "mesh": null,
+ "pic": null,
+ "picFront": null,
+ "src": [],
+ "confidence": "partial",
+ "notes": "",
+ "defaultCfg": null,
+ "family": "barco-input-hdmi2-0",
+ "alsoFits": [],
+ "pools": [
+  {
+   "id": "p1",
+   "label": "Entrées simultanées",
+   "max": 8
+  }
+ ],
+ "cardDir": null,
+ "cardMode": "auto",
+ "author": "vbs",
+ "v": 2,
+ "updated": "2026-12-21T18:11:29.890Z"
+}
