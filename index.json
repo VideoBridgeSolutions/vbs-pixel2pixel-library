@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 31,
- "date": "2026-12-21T15:57:16.815Z",
+ "version": 32,
+ "date": "2026-12-21T16:01:36.276Z",
  "count": 115,
  "items": [
   {
@@ -434,8 +434,8 @@
    "model": "Tessera T1",
    "category": "led-processor",
    "file": "devices/brompton-tessera-t1.json",
-   "hash": "8e392bd6",
-   "v": 1
+   "hash": "853428b8",
+   "v": 2
   },
   {
    "id": "brompton-tessera-xd-10g",
@@ -1041,5 +1041,5 @@
    "v": 2
   }
  ],
- "hash": "466d1c49"
+ "hash": "fdeee930"
 }
