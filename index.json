@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 76,
- "date": "2026-12-21T21:29:46.690Z",
- "count": 153,
+ "version": 77,
+ "date": "2026-12-21T21:31:03.585Z",
+ "count": 154,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -915,6 +915,15 @@
    "v": 1
   },
   {
+   "id": "carte-son-externe-a-1-live-fohhn-usb-xlr-symetrique",
+   "brand": "carte",
+   "model": "son externe A-1 Live Fohhn USB /XLR Symétrique",
+   "category": "audio",
+   "file": "devices/carte-son-externe-a-1-live-fohhn-usb-xlr-symetrique.json",
+   "hash": "3705b790",
+   "v": 1
+  },
+  {
    "id": "carte-son-fohn-a-1-live",
    "brand": "carte",
    "model": "son fohn A-1 live",
@@ -1383,5 +1392,5 @@
    "v": 2
   }
  ],
- "hash": "16e62700"
+ "hash": "64a53ad9"
 }
