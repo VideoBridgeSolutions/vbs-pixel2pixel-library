@@ -123,7 +123,7 @@
   "https://www.fullcompass.com/prod/268819-blackmagic-design-mini-converter-audio-to-sdi-4k-sd-hd-uhd-4k-and-dci-4k-signals-audio-embedder-and-converter",
   "https://store.jigsaw24.com/products/blackmagic-design-mini-converter-audio-to-x064aak"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : typ_w (only a single 8.4 W figure is published; entered as max_w), power_connector (external 12V DC adapter; the DC barrel jack type is not in the allowed list and not specified), port sides (front/rear not confirmed in any source, so omitted), USB connector type (assumed USB-B family; mini-B not confirmed), dimensions and weight come from retailer listings that match the Blackmagic specs in inches/oz; the Blackmagic product page fetched did not show them, audio jack wiring (TRS) taken from the sister SDI to Audio 4K product, not confirmed for this model",
  "defaultCfg": null,
  "family": "",
@@ -132,6 +132,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-21T21:44:07.173Z"
+ "v": 2,
+ "updated": "2026-12-21T23:24:37.591Z"
 }

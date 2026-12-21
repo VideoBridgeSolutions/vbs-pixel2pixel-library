@@ -91,7 +91,7 @@
  "pic": null,
  "picFront": null,
  "src": [],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "",
  "defaultCfg": null,
  "family": "novastar-control-card",
@@ -106,6 +106,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-21T20:49:32.447Z"
+ "v": 2,
+ "updated": "2026-12-21T23:21:06.944Z"
 }

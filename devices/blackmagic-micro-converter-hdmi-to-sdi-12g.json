@@ -124,7 +124,7 @@
   "https://www.bhphotovideo.com/c/product/1674090-REG/blackmagic_design_convcmic_hs12g_micro_converter_hdmi_to.html",
   "https://www.visuals.co.uk/convcmic/hs12g.html"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "Dimensions/weight only shown as images on maker page (null). 4 W max via USB-C; PSU only in wPSU variant. Print-PDF id W-CONU-17.\nIA — non confirmé : w_mm/h_mm/d_mm: from reseller (B&H 76.45 x 45.7 x 24.89 mm), not confirmed in manufacturer data; axis mapping assumed; another reseller lists 3.07 in length, kg: 150 g from resellers, not confirmed in manufacturer data, typ_w: not published (only 4 W max), port sides (front/rear): not applicable / not specified, rack: not rack-mountable",
  "defaultCfg": null,
  "family": "",
@@ -133,6 +133,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 2,
- "updated": "2026-12-21T14:10:55.910Z"
+ "v": 3,
+ "updated": "2026-12-21T23:24:26.760Z"
 }

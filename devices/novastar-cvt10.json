@@ -259,7 +259,7 @@
   "https://novastar.show/products/fiber-converter/cvt10-m",
   "https://manuals.plus/m/dfc10f0f0726d9c69adb0d4b6fad22874b837043be85744b051adb7601e27eeb"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "NovaStar spec V1.3.0. Half-1U width; pair with a second unit or connecting piece for 1U. Variants CVT10-S (single-mode 9/125, 1310 nm, 10 km) and CVT10-M (multi-mode OM3/OM4, 850 nm, 300 m); factory-fitted hot-swap modules, LC. Mode button switches CVT/DIS (fiber-to-copper or copper-to-fiber). Ethernet connector type not stated. PowerCON variant (blue/TRUE1) not stated. USB is for upgrades only.\nIA — non confirmé : max_w (NovaStar only gives a rated figure, no maximum), typ_w (18 W is the rated consumption; typical is not published), u (datasheet says half-1U in width; height is 50.6 mm; 1U is from retailers), power_connector (V1.3.5 lists PowerCON; older revisions also had a 3-pin socket), port side (front/rear) for the USB-B port, port side for optical and Ethernet ports (taken as rear from the datasheet layout, not stated explicitly), front panel contains only buttons and indicators, with no video connectors confirmed",
  "defaultCfg": null,
  "family": "",
@@ -268,6 +268,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 3,
- "updated": "2026-12-21T19:55:24.496Z"
+ "v": 4,
+ "updated": "2026-12-21T23:24:46.978Z"
 }

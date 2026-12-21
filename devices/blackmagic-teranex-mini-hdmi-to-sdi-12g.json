@@ -212,7 +212,7 @@
   "https://studiocare.com/products/blackmagic-design-convntrm-ab-hsdi-teranex-mini-hdmi-to-sdi-12g",
   "https://www.streamingvalley.nl/product/blackmagic-teranex-mini-hdmi-to-sdi-12g/"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : typ_w (only one power figure is published, no separate typical/max values), max_w (16 W used; some listings say 15 W, so the figure is not fully confirmed), port sides: front/rear placement not confirmed, all ports assumed rear, USB connector type (usb-b assumed, not confirmed), Ethernet speed (eth1g assumed), Front panel connectors (none confirmed; the optional Smart Panel and mini switches are not listed as ports), u (not rack-mount natively; 0 used), weight/dimensions taken from reseller listings because the Blackmagic techspecs page text did not show the physical values, AC input range (90-240V on most listings, 100-240V on Blackmagic page)",
  "defaultCfg": null,
  "family": "",
@@ -221,6 +221,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 2,
- "updated": "2026-12-21T15:19:54.962Z"
+ "v": 3,
+ "updated": "2026-12-21T23:24:01.998Z"
 }

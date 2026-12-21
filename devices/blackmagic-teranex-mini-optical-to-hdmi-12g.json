@@ -242,7 +242,7 @@
   "https://www.solidsignal.com/Blackmagic-Design-Teranex-Mini-Optical-to-HDMI-12G-BMD-CONVNTRM-MA-OPTH",
   "https://videoguys.com.au/products/blackmagic-design-teranex-mini-optical-to-hdmi-12g-converter-optical-fiber-module-not-included"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : typ_w (manufacturer gives a single 15 W consumption figure, stored as max_w; no separate typical/max), USB connector type and its physical location (datasheet says only 'USB'), Front-panel ports (none listed; front is the mini-switch/Smart Panel interface), Exact SDI BNC loop output (only an optical loop output is listed), Exact SFP connector designation (LC 1310nm single-mode via optional module), u (1U is inferred from 44 mm height; unit is 1/3 rack width), Weight rounded: 580 g from specs, 0.6 kg on some listings, Direct blackmagicdesign.com datasheet not retrieved; values from resellers quoting it",
  "defaultCfg": null,
  "family": "",
@@ -251,6 +251,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 2,
- "updated": "2026-12-21T15:33:58.425Z"
+ "v": 3,
+ "updated": "2026-12-21T23:24:14.922Z"
 }

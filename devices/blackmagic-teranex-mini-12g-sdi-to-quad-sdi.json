@@ -219,7 +219,7 @@
   "https://www.thomannmusic.com/blackmagic_design_teranex_mini_12g_sdi_quad_sdi.htm",
   "https://audioeffetti.com/en/category/video/video-signal-management/blackmagic-design-convntrm-db-sdiqd-single-12g-sdi-to-quad-link-sdi-converter-p27122"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : rack (desktop unit; rack-mount/shelf option not confirmed), u (rack units not confirmed), max_w (manufacturer gives only a single 16 W figure; typ_w=16 taken from that), USB connector type (USB-A vs USB-C) and front/rear position, side of BNC/RJ45/IEC connectors (assumed rear, not explicitly stated in sources), official Blackmagic Design datasheet page not retrieved directly; values come from retailer listings reproducing manufacturer specs",
  "defaultCfg": null,
  "family": "",
@@ -228,6 +228,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-21T15:25:28.888Z"
+ "v": 2,
+ "updated": "2026-12-21T23:23:45.313Z"
 }

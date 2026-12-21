@@ -139,7 +139,7 @@
  "pic": null,
  "picFront": null,
  "src": [],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "Générique : dimensions, poids et consommation indicatifs ; choisir les ports présents dans le synoptique. Ports Thunderbolt 5 (puces Pro / Max ; Thunderbolt 4 sur les puces de base) : vidéo par câble USB-C → DisplayPort / HDMI, USB, Ethernet par adaptateur. MacBook Pro 14\" : mêmes ports, 312 × 16 × 221 mm, 1,6 kg.",
  "defaultCfg": null,
  "family": "",
@@ -148,6 +148,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 6,
- "updated": "2026-12-02T00:15:16.999Z"
+ "v": 7,
+ "updated": "2026-12-21T23:22:30.548Z"
 }

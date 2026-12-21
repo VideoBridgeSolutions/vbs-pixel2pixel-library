@@ -242,7 +242,7 @@
   "https://studiocare.com/products/blackmagic-design-convntrm-cb-ausdi-teranex-mini-audio-to-sdi-12g",
   "https://sixstarpsl.com/products/teranex-mini-sdi-to-audio-12g"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : typ_w (only a single power consumption figure is published: 15 W; some listings say 16 W), max_w (15 W used as the single published figure), exact count/connector type of XLR outputs (2 inferred), Ethernet speed, USB connector type, RCA and TOSLINK connectors not representable in the connector enum (described in notes), front-panel ports (none found), official Blackmagic datasheet page was not directly retrieved; data came from retailer pages copying the manufacturer specs. Dimensions (44 x 140 x 170 mm) are from a listing for the sibling Audio to SDI 12G and match the 14 x 4.6 x 17 cm listed for this model.",
  "defaultCfg": null,
  "family": "",
@@ -251,6 +251,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 2,
- "updated": "2026-12-21T14:37:30.274Z"
+ "v": 3,
+ "updated": "2026-12-21T23:24:20.310Z"
 }

@@ -259,7 +259,7 @@
   "https://www.bhphotovideo.com/c/product/1137297-REG/blackmagic_design_convntrm_cb_ausdi_teranex_mini_audio.html",
   "https://bncelectronics.com/product/blackmagic-design-teranex-mini-audio-to-sdi-12g-converter/"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : max_w (no max figure published; 15 W vs 16 W conflict between listings), typ_w (single 'power consumption' figure only, 15 or 16 W), Ethernet link speed, USB connector type, rack units / rack width (standalone desktop unit; 1U only with optional 3-up tray, 'third' inferred), front-panel connectors (none found), official blackmagicdesign.com page not directly retrieved",
  "defaultCfg": null,
  "family": "",
@@ -268,6 +268,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 2,
- "updated": "2026-12-21T15:17:39.533Z"
+ "v": 3,
+ "updated": "2026-12-21T23:23:50.813Z"
 }

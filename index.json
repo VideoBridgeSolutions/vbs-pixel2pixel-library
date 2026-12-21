@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 106,
- "date": "2026-12-21T23:08:41.648Z",
- "count": 198,
+ "version": 107,
+ "date": "2026-12-21T23:25:49.147Z",
+ "count": 204,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -182,8 +182,8 @@
    "model": "GLENSOUND Convertisseur 2in/2Out vers DANTE 1",
    "category": "converter",
    "file": "devices/aoip22-mkii-glensound-convertisseur-2in-2out-vers-dante-1.json",
-   "hash": "78c1de19",
-   "v": 1
+   "hash": "2ea00d",
+   "v": 2
   },
   {
    "id": "atem-blackmagic-4m-e-broadcast-studio-4k-20-in-12gsdi-16-incrust",
@@ -281,8 +281,8 @@
    "model": "ATEM/1ME-PAN-10 ATEM 1M/E Advanced Panel 10 1",
    "category": "control",
    "file": "devices/blackmagic-atem-1me-pan-10-atem-1m-e-advanced-panel-10-1.json",
-   "hash": "9a46f319",
-   "v": 1
+   "hash": "ac18526f",
+   "v": 2
   },
   {
    "id": "blackmagic-atem-2me-constellation-hd",
@@ -308,8 +308,8 @@
    "model": "Micro Converter HDMI to SDI 12G",
    "category": "converter",
    "file": "devices/blackmagic-micro-converter-hdmi-to-sdi-12g.json",
-   "hash": "b7845acb",
-   "v": 2
+   "hash": "ef1cd039",
+   "v": 3
   },
   {
    "id": "blackmagic-micro-converter-sdi-to-hdmi-12g",
@@ -344,8 +344,8 @@
    "model": "teranex mini 12G SDI to Quad SDI",
    "category": "converter",
    "file": "devices/blackmagic-teranex-mini-12g-sdi-to-quad-sdi.json",
-   "hash": "2e5beab6",
-   "v": 1
+   "hash": "c0aa0f13",
+   "v": 2
   },
   {
    "id": "blackmagic-teranex-mini-analog-to-sdi-12g",
@@ -362,8 +362,8 @@
    "model": "teranex mini Audio to SDI 12G",
    "category": "converter",
    "file": "devices/blackmagic-teranex-mini-audio-to-sdi-12g.json",
-   "hash": "a2f8588e",
-   "v": 2
+   "hash": "dae2f300",
+   "v": 3
   },
   {
    "id": "blackmagic-teranex-mini-hdmi-to-optical-12g",
@@ -371,8 +371,8 @@
    "model": "teranex mini HDMI to Optical 12G",
    "category": "converter",
    "file": "devices/blackmagic-teranex-mini-hdmi-to-optical-12g.json",
-   "hash": "f3b7cc99",
-   "v": 1
+   "hash": "19e157f7",
+   "v": 2
   },
   {
    "id": "blackmagic-teranex-mini-hdmi-to-sdi-12g",
@@ -380,8 +380,8 @@
    "model": "teranex mini HDMI to SDI 12G",
    "category": "converter",
    "file": "devices/blackmagic-teranex-mini-hdmi-to-sdi-12g.json",
-   "hash": "22131e2e",
-   "v": 2
+   "hash": "8f0e066e",
+   "v": 3
   },
   {
    "id": "blackmagic-teranex-mini-ip-video-12g",
@@ -389,8 +389,8 @@
    "model": "teranex mini IP Video 12G",
    "category": "converter",
    "file": "devices/blackmagic-teranex-mini-ip-video-12g.json",
-   "hash": "bd32e74a",
-   "v": 1
+   "hash": "c8ee78db",
+   "v": 2
   },
   {
    "id": "blackmagic-teranex-mini-optical-to-hdmi-12g",
@@ -398,8 +398,8 @@
    "model": "teranex mini Optical to HDMI 12G",
    "category": "converter",
    "file": "devices/blackmagic-teranex-mini-optical-to-hdmi-12g.json",
-   "hash": "22fbc772",
-   "v": 2
+   "hash": "682af42f",
+   "v": 3
   },
   {
    "id": "blackmagic-teranex-mini-quad-sdi-to-12g-sdi",
@@ -423,10 +423,10 @@
    "id": "blackmagic-teranex-mini-sdi-ditribution-12g-2",
    "brand": "blackmagic",
    "model": "teranex mini SDI ditribution 12G",
-   "category": "distro",
+   "category": "converter",
    "file": "devices/blackmagic-teranex-mini-sdi-ditribution-12g-2.json",
-   "hash": "ba0b0f1",
-   "v": 1
+   "hash": "6441a222",
+   "v": 2
   },
   {
    "id": "blackmagic-teranex-mini-sdi-to-audio-12g",
@@ -434,8 +434,8 @@
    "model": "teranex mini SDI to Audio 12G",
    "category": "converter",
    "file": "devices/blackmagic-teranex-mini-sdi-to-audio-12g.json",
-   "hash": "39c6bf8",
-   "v": 2
+   "hash": "21e6db66",
+   "v": 3
   },
   {
    "id": "blackmagic-teranex-mini-sdi-to-hdmi-12g",
@@ -479,8 +479,8 @@
    "model": "PD-32SH/GE",
    "category": "distro",
    "file": "devices/briteq-pd-32sh.json",
-   "hash": "74350f21",
-   "v": 2
+   "hash": "1b842901",
+   "v": 3
   },
   {
    "id": "briteq-pd-63a-mk2",
@@ -488,8 +488,8 @@
    "model": "PD-63A Mk2 /GER-NL",
    "category": "distro",
    "file": "devices/briteq-pd-63a-mk2.json",
-   "hash": "42a0b1ec",
-   "v": 2
+   "hash": "446230df",
+   "v": 3
   },
   {
    "id": "briteq-pd-63sh",
@@ -551,8 +551,8 @@
    "model": "4x HDMI",
    "category": "card",
    "file": "devices/card-mw2nfg44.json",
-   "hash": "cc0c50e8",
-   "v": 3
+   "hash": "1c22c26",
+   "v": 4
   },
   {
    "id": "card-mw2nfg44-g8k6",
@@ -560,8 +560,8 @@
    "model": "4x DP",
    "category": "card",
    "file": "devices/card-mw2nfg44-g8k6.json",
-   "hash": "b382b6e1",
-   "v": 3
+   "hash": "c563c8f",
+   "v": 4
   },
   {
    "id": "card-mw2nfg44-g8k6-gmgn",
@@ -569,8 +569,8 @@
    "model": "4x 12G-SDI",
    "category": "card",
    "file": "devices/card-mw2nfg44-g8k6-gmgn.json",
-   "hash": "bc500508",
-   "v": 3
+   "hash": "381beafd",
+   "v": 4
   },
   {
    "id": "card-mw3b8tj71cs",
@@ -578,8 +578,8 @@
    "model": "4x DP",
    "category": "card",
    "file": "devices/card-mw3b8tj71cs.json",
-   "hash": "7e1385f1",
-   "v": 2
+   "hash": "705b2436",
+   "v": 3
   },
   {
    "id": "card-mw3b8vz60wu",
@@ -587,8 +587,8 @@
    "model": "4x HDMI",
    "category": "card",
    "file": "devices/card-mw3b8vz60wu.json",
-   "hash": "4c55bf1",
-   "v": 1
+   "hash": "afd3ea9a",
+   "v": 2
   },
   {
    "id": "card-mw3b91bnttp",
@@ -596,8 +596,8 @@
    "model": "4x HDMI 2.0",
    "category": "card",
    "file": "devices/card-mw3b91bnttp.json",
-   "hash": "a0b52141",
-   "v": 2
+   "hash": "6248caf1",
+   "v": 3
   },
   {
    "id": "card-mw3jfahe",
@@ -605,8 +605,8 @@
    "model": "4x DP1.2",
    "category": "card",
    "file": "devices/card-mw3jfahe.json",
-   "hash": "891e285d",
-   "v": 2
+   "hash": "cf8cdaf0",
+   "v": 3
   },
   {
    "id": "card-mw3jh8we",
@@ -614,8 +614,8 @@
    "model": "LINK QSFP+",
    "category": "card",
    "file": "devices/card-mw3jh8we.json",
-   "hash": "351d78ac",
-   "v": 2
+   "hash": "c699d649",
+   "v": 3
   },
   {
    "id": "card-mw3jh8we-2",
@@ -623,8 +623,8 @@
    "model": "LINK QSFP+",
    "category": "card",
    "file": "devices/card-mw3jh8we-2.json",
-   "hash": "11809201",
-   "v": 1
+   "hash": "eca4a98e",
+   "v": 2
   },
   {
    "id": "card-mw3m2tcy",
@@ -632,8 +632,8 @@
    "model": "4x 12G-SDI / 8x 3G-SDI",
    "category": "card",
    "file": "devices/card-mw3m2tcy.json",
-   "hash": "6c91f586",
-   "v": 3
+   "hash": "b03f2e8d",
+   "v": 4
   },
   {
    "id": "card-mw3muhep",
@@ -641,8 +641,8 @@
    "model": "SMPTE 2110",
    "category": "card",
    "file": "devices/card-mw3muhep.json",
-   "hash": "967af88e",
-   "v": 2
+   "hash": "ae0ededc",
+   "v": 3
   },
   {
    "id": "card-mw3n00rf",
@@ -650,8 +650,8 @@
    "model": "8x HDMI 1.4",
    "category": "card",
    "file": "devices/card-mw3n00rf.json",
-   "hash": "663137b",
-   "v": 2
+   "hash": "65977f2",
+   "v": 3
   },
   {
    "id": "card-mw3n2rfl",
@@ -659,8 +659,8 @@
    "model": "4x DP 1.2 / 2x DP 1.4",
    "category": "card",
    "file": "devices/card-mw3n2rfl.json",
-   "hash": "58c720",
-   "v": 2
+   "hash": "3772612e",
+   "v": 3
   },
   {
    "id": "card-mw3n892b",
@@ -668,8 +668,8 @@
    "model": "4x HDMI FIBER",
    "category": "card",
    "file": "devices/card-mw3n892b.json",
-   "hash": "d1fd4675",
-   "v": 2
+   "hash": "72a29a4f",
+   "v": 3
   },
   {
    "id": "card-mw3na6al",
@@ -677,8 +677,8 @@
    "model": "4x SFP",
    "category": "card",
    "file": "devices/card-mw3na6al.json",
-   "hash": "f5783674",
-   "v": 2
+   "hash": "a13c3faa",
+   "v": 4
   },
   {
    "id": "card-mw3nchl1",
@@ -686,8 +686,8 @@
    "model": "4x SDVoE",
    "category": "card",
    "file": "devices/card-mw3nchl1.json",
-   "hash": "4d279109",
-   "v": 2
+   "hash": "d2bf2e35",
+   "v": 3
   },
   {
    "id": "card-mw3nf9gq",
@@ -695,8 +695,8 @@
    "model": "4x 12G-SDI & IP 2.5Gb",
    "category": "card",
    "file": "devices/card-mw3nf9gq.json",
-   "hash": "7f8cedbc",
-   "v": 2
+   "hash": "12f09fc0",
+   "v": 4
   },
   {
    "id": "card-mw3nk8ay",
@@ -704,8 +704,8 @@
    "model": "SMPTE 2110",
    "category": "card",
    "file": "devices/card-mw3nk8ay.json",
-   "hash": "1c256e08",
-   "v": 1
+   "hash": "9e2b77ca",
+   "v": 2
   },
   {
    "id": "card-mw3nmagv",
@@ -713,8 +713,8 @@
    "model": "4x HDMI FIBER",
    "category": "card",
    "file": "devices/card-mw3nmagv.json",
-   "hash": "7d866c1b",
-   "v": 2
+   "hash": "2a0aa2be",
+   "v": 3
   },
   {
    "id": "card-mw3no4ca",
@@ -722,8 +722,8 @@
    "model": "4x 12G SFP",
    "category": "card",
    "file": "devices/card-mw3no4ca.json",
-   "hash": "9261c40a",
-   "v": 3
+   "hash": "e60c6fa2",
+   "v": 4
   },
   {
    "id": "card-mw3npq88",
@@ -731,8 +731,8 @@
    "model": "4x 12G-SDI",
    "category": "card",
    "file": "devices/card-mw3npq88.json",
-   "hash": "2ff5e083",
-   "v": 2
+   "hash": "d26566f",
+   "v": 3
   },
   {
    "id": "card-mw3nr6ci",
@@ -740,8 +740,8 @@
    "model": "4x SDVoE",
    "category": "card",
    "file": "devices/card-mw3nr6ci.json",
-   "hash": "e1eb47ea",
-   "v": 2
+   "hash": "76f2b35",
+   "v": 3
   },
   {
    "id": "card-mxxkyqpj",
@@ -749,8 +749,8 @@
    "model": "Link Card",
    "category": "card",
    "file": "devices/card-mxxkyqpj.json",
-   "hash": "9b688589",
-   "v": 2
+   "hash": "115246e6",
+   "v": 3
   },
   {
    "id": "card-mxxl0xrm",
@@ -758,8 +758,8 @@
    "model": "HDMI 2.0",
    "category": "card",
    "file": "devices/card-mxxl0xrm.json",
-   "hash": "30e47d25",
-   "v": 2
+   "hash": "6140aac8",
+   "v": 3
   },
   {
    "id": "card-mxxl6w47-e2-gen-2",
@@ -767,8 +767,8 @@
    "model": "Tri-Combo",
    "category": "card",
    "file": "devices/card-mxxl6w47-e2-gen-2.json",
-   "hash": "a0d155d9",
-   "v": 1
+   "hash": "481e50ac",
+   "v": 2
   },
   {
    "id": "card-mxxl6w47-e2-gen-2-2",
@@ -776,8 +776,8 @@
    "model": "Tri-Combo",
    "category": "card",
    "file": "devices/card-mxxl6w47-e2-gen-2-2.json",
-   "hash": "9525bf6e",
-   "v": 1
+   "hash": "4d779ae9",
+   "v": 2
   },
   {
    "id": "card-mxxlezdy97z",
@@ -785,8 +785,8 @@
    "model": "HDMI 2.0",
    "category": "card",
    "file": "devices/card-mxxlezdy97z.json",
-   "hash": "a29238f5",
-   "v": 2
+   "hash": "9d3f800d",
+   "v": 3
   },
   {
    "id": "card-mxxlezdy97z-2",
@@ -794,8 +794,8 @@
    "model": "HDMI 2.0",
    "category": "card",
    "file": "devices/card-mxxlezdy97z-2.json",
-   "hash": "232bb6ac",
-   "v": 1
+   "hash": "bacc2530",
+   "v": 3
   },
   {
    "id": "card-mxxlf2u1f8d",
@@ -803,8 +803,8 @@
    "model": "Tri-Combo",
    "category": "card",
    "file": "devices/card-mxxlf2u1f8d.json",
-   "hash": "684605b7",
-   "v": 1
+   "hash": "49a882e8",
+   "v": 2
   },
   {
    "id": "card-mxxlfvz3dwu",
@@ -812,8 +812,8 @@
    "model": "DP 1.2",
    "category": "card",
    "file": "devices/card-mxxlfvz3dwu.json",
-   "hash": "17f77d11",
-   "v": 1
+   "hash": "1588e3ca",
+   "v": 2
   },
   {
    "id": "card-mxxlfvz3dwu-2",
@@ -821,8 +821,8 @@
    "model": "DP 1.2",
    "category": "card",
    "file": "devices/card-mxxlfvz3dwu-2.json",
-   "hash": "e2d9f206",
-   "v": 2
+   "hash": "b21302c9",
+   "v": 3
   },
   {
    "id": "card-mxxlg1cu19e",
@@ -830,8 +830,8 @@
    "model": "HDMI 2.0",
    "category": "card",
    "file": "devices/card-mxxlg1cu19e.json",
-   "hash": "6654fa0a",
-   "v": 1
+   "hash": "c47381da",
+   "v": 2
   },
   {
    "id": "card-mxxlg1cu19e-2",
@@ -839,8 +839,8 @@
    "model": "HDMI 2.0",
    "category": "card",
    "file": "devices/card-mxxlg1cu19e-2.json",
-   "hash": "2ccd6e11",
-   "v": 1
+   "hash": "a88b902c",
+   "v": 2
   },
   {
    "id": "card-mxxlg5t9mqr",
@@ -848,8 +848,8 @@
    "model": "Tri-Combo",
    "category": "card",
    "file": "devices/card-mxxlg5t9mqr.json",
-   "hash": "55bf29d2",
-   "v": 1
+   "hash": "f1b3ed1b",
+   "v": 2
   },
   {
    "id": "card-mxxlga0vxkb",
@@ -857,8 +857,8 @@
    "model": "HDMI 2.0",
    "category": "card",
    "file": "devices/card-mxxlga0vxkb.json",
-   "hash": "a831fb55",
-   "v": 1
+   "hash": "c9ff1e52",
+   "v": 2
   },
   {
    "id": "card-mxxlga0vxkb-2",
@@ -866,8 +866,8 @@
    "model": "HDMI 2.0",
    "category": "card",
    "file": "devices/card-mxxlga0vxkb-2.json",
-   "hash": "73afad98",
-   "v": 1
+   "hash": "71add13c",
+   "v": 2
   },
   {
    "id": "card-mxxlghzn7ub",
@@ -875,8 +875,8 @@
    "model": "Link Card",
    "category": "card",
    "file": "devices/card-mxxlghzn7ub.json",
-   "hash": "79ecd44d",
-   "v": 1
+   "hash": "9394458",
+   "v": 2
   },
   {
    "id": "card-mxxlghzn7ub-2",
@@ -884,8 +884,8 @@
    "model": "Link Card",
    "category": "card",
    "file": "devices/card-mxxlghzn7ub-2.json",
-   "hash": "30893fb7",
-   "v": 1
+   "hash": "a05a5b1a",
+   "v": 2
   },
   {
    "id": "card-mxxmu5p5",
@@ -893,8 +893,8 @@
    "model": "2x HDMI 1.4 + 2x DP 1.1",
    "category": "card",
    "file": "devices/card-mxxmu5p5.json",
-   "hash": "d549034",
-   "v": 2
+   "hash": "84cf169d",
+   "v": 3
   },
   {
    "id": "card-mxxmx1lu",
@@ -902,8 +902,8 @@
    "model": "4x HDMI 1.4",
    "category": "card",
    "file": "devices/card-mxxmx1lu.json",
-   "hash": "3d7ae7d7",
-   "v": 2
+   "hash": "1c3db5bc",
+   "v": 3
   },
   {
    "id": "card-mxxpaw19",
@@ -911,8 +911,8 @@
    "model": "4x DVI",
    "category": "card",
    "file": "devices/card-mxxpaw19.json",
-   "hash": "4dac39bd",
-   "v": 2
+   "hash": "f0deabf1",
+   "v": 3
   },
   {
    "id": "card-mxxpcnfb",
@@ -920,8 +920,8 @@
    "model": "2x HDMI 1.3 & 2x HDMI 1.4",
    "category": "card",
    "file": "devices/card-mxxpcnfb.json",
-   "hash": "107aea5e",
-   "v": 2
+   "hash": "9da85ea",
+   "v": 3
   },
   {
    "id": "card-mxxpf6wa",
@@ -929,8 +929,8 @@
    "model": "HDMI 2.0 & DP1.2",
    "category": "card",
    "file": "devices/card-mxxpf6wa.json",
-   "hash": "e6a95793",
-   "v": 3
+   "hash": "8fe0331a",
+   "v": 4
   },
   {
    "id": "card-mxxphafd",
@@ -938,8 +938,8 @@
    "model": "2x DP 1.1",
    "category": "card",
    "file": "devices/card-mxxphafd.json",
-   "hash": "7acae51a",
-   "v": 5
+   "hash": "de1a363b",
+   "v": 6
   },
   {
    "id": "card-mxxq2zpt",
@@ -947,8 +947,8 @@
    "model": "4x 3G-SDI",
    "category": "card",
    "file": "devices/card-mxxq2zpt.json",
-   "hash": "4b8f6af3",
-   "v": 2
+   "hash": "7c72e58c",
+   "v": 3
   },
   {
    "id": "card-mxxqopuf",
@@ -956,8 +956,8 @@
    "model": "2x Ethernet",
    "category": "card",
    "file": "devices/card-mxxqopuf.json",
-   "hash": "18df69c",
-   "v": 2
+   "hash": "a9bf3bbb",
+   "v": 3
   },
   {
    "id": "card-mxxqpyw7",
@@ -965,8 +965,8 @@
    "model": "4x VGA",
    "category": "card",
    "file": "devices/card-mxxqpyw7.json",
-   "hash": "5a47a5bc",
-   "v": 2
+   "hash": "57d67df9",
+   "v": 3
   },
   {
    "id": "card-mxxqsy4m",
@@ -974,8 +974,8 @@
    "model": "2x VGA & 2x BNC",
    "category": "card",
    "file": "devices/card-mxxqsy4m.json",
-   "hash": "4f68bd61",
-   "v": 1
+   "hash": "9ea3902e",
+   "v": 2
   },
   {
    "id": "card-mxxqv1dd",
@@ -983,8 +983,8 @@
    "model": "16x OUT + 2x Fibre",
    "category": "card",
    "file": "devices/card-mxxqv1dd.json",
-   "hash": "7a50599f",
-   "v": 3
+   "hash": "3bfea047",
+   "v": 4
   },
   {
    "id": "card-mxxqx7d8",
@@ -992,8 +992,8 @@
    "model": "20x OUT",
    "category": "card",
    "file": "devices/card-mxxqx7d8.json",
-   "hash": "90f0ea04",
-   "v": 2
+   "hash": "27e3f45f",
+   "v": 3
   },
   {
    "id": "card-mxxqz7cg",
@@ -1001,8 +1001,8 @@
    "model": "MVR",
    "category": "card",
    "file": "devices/card-mxxqz7cg.json",
-   "hash": "104f4b5f",
-   "v": 1
+   "hash": "10ede82d",
+   "v": 2
   },
   {
    "id": "carte-son-extern-scarlett-4-in-xlr-4-out",
@@ -1019,8 +1019,8 @@
    "model": "son extern Scarlett 4 IN-XLR 4 OUT-JAC USB-C/+48V/Mac ou PC",
    "category": "audio",
    "file": "devices/carte-son-extern-scarlett-4-in-xlr-4-out-jac-usb-c-48v-mac-ou-pc.json",
-   "hash": "81e21c",
-   "v": 1
+   "hash": "ac08f307",
+   "v": 2
   },
   {
    "id": "carte-son-externe-a-1-live-fohhn-usb-xlr-symetrique",
@@ -1181,8 +1181,8 @@
    "model": "Audio vers SDI - HD BlackMagic 3GSDI",
    "category": "converter",
    "file": "devices/embedder-audio-vers-sdi-hd-blackmagic-3gsdi.json",
-   "hash": "ff93123b",
-   "v": 1
+   "hash": "f11723b5",
+   "v": 2
   },
   {
    "id": "embedder-audio-vers-sdi-ultrahd-blackmagic-6gsdi",
@@ -1190,8 +1190,8 @@
    "model": "Audio vers SDI UltraHD BlackMagic 6GSDI",
    "category": "converter",
    "file": "devices/embedder-audio-vers-sdi-ultrahd-blackmagic-6gsdi.json",
-   "hash": "e88a74eb",
-   "v": 1
+   "hash": "420acd6e",
+   "v": 2
   },
   {
    "id": "generic-hdmi-split-2",
@@ -1212,13 +1212,31 @@
    "v": 7
   },
   {
+   "id": "generic-hdmi-usb-capture",
+   "brand": "Générique",
+   "model": "Capture HDMI → USB",
+   "category": "capture",
+   "file": "devices/generic-hdmi-usb-capture.json",
+   "hash": "8a1edc55",
+   "v": 6
+  },
+  {
+   "id": "generic-laptop",
+   "brand": "Générique",
+   "model": "PC portable",
+   "category": "computer",
+   "file": "devices/generic-laptop.json",
+   "hash": "5a22554b",
+   "v": 6
+  },
+  {
    "id": "generic-mac-mini",
    "brand": "Générique",
    "model": "Mac mini",
    "category": "computer",
    "file": "devices/generic-mac-mini.json",
-   "hash": "32341dca",
-   "v": 9
+   "hash": "f924d888",
+   "v": 10
   },
   {
    "id": "generic-macbook-pro",
@@ -1226,7 +1244,43 @@
    "model": "MacBook Pro 16\"",
    "category": "computer",
    "file": "devices/generic-macbook-pro.json",
-   "hash": "ef68d581",
+   "hash": "3efcfd1",
+   "v": 7
+  },
+  {
+   "id": "generic-pc-tower",
+   "brand": "Générique",
+   "model": "PC fixe (tour)",
+   "category": "computer",
+   "file": "devices/generic-pc-tower.json",
+   "hash": "3f21dff8",
+   "v": 6
+  },
+  {
+   "id": "generic-perfectcue",
+   "brand": "DSAN",
+   "model": "PerfectCue (récepteur)",
+   "category": "control",
+   "file": "devices/generic-perfectcue.json",
+   "hash": "46a7e0bf",
+   "v": 6
+  },
+  {
+   "id": "generic-presenter-usb",
+   "brand": "Générique",
+   "model": "Télécommande de présentation (clé USB)",
+   "category": "control",
+   "file": "devices/generic-presenter-usb.json",
+   "hash": "d200646",
+   "v": 6
+  },
+  {
+   "id": "generic-ptz",
+   "brand": "Générique",
+   "model": "Caméra PTZ",
+   "category": "camera",
+   "file": "devices/generic-ptz.json",
+   "hash": "375cf831",
    "v": 6
   },
   {
@@ -1487,8 +1541,8 @@
    "model": "CVT10",
    "category": "converter",
    "file": "devices/novastar-cvt10.json",
-   "hash": "baddc179",
-   "v": 3
+   "hash": "27e91cf7",
+   "v": 4
   },
   {
    "id": "novastar-h5",
@@ -1685,8 +1739,8 @@
    "model": "ST 2110 100G + HDMI 2.1 + DP 1.4",
    "category": "card",
    "file": "devices/q8-in-2110-100g.json",
-   "hash": "eb0aafd3",
-   "v": 1
+   "hash": "692cbf37",
+   "v": 2
   },
   {
    "id": "q8-in-2110-25g",
@@ -1694,8 +1748,8 @@
    "model": "ST 2110 · 4× SFP 25G",
    "category": "card",
    "file": "devices/q8-in-2110-25g.json",
-   "hash": "ff140a0f",
-   "v": 1
+   "hash": "9e5e821e",
+   "v": 2
   },
   {
    "id": "q8-in-8hdmi-sdi",
@@ -1703,8 +1757,8 @@
    "model": "8× HDMI 2.0 + 12G-SDI",
    "category": "card",
    "file": "devices/q8-in-8hdmi-sdi.json",
-   "hash": "db0cd68b",
-   "v": 1
+   "hash": "d0752df2",
+   "v": 3
   },
   {
    "id": "q8-in-hdmi-dp-sdi",
@@ -1712,8 +1766,8 @@
    "model": "HDMI 2.0 + DP 1.2 + 12G-SDI",
    "category": "card",
    "file": "devices/q8-in-hdmi-dp-sdi.json",
-   "hash": "e2626364",
-   "v": 1
+   "hash": "67d76d27",
+   "v": 2
   },
   {
    "id": "q8-out-hdmi-dp-sfp",
@@ -1721,8 +1775,8 @@
    "model": "4× HDMI 2.0 + 4× DP 1.2 + 8× SFP",
    "category": "card",
    "file": "devices/q8-out-hdmi-dp-sfp.json",
-   "hash": "a6eda7b8",
-   "v": 1
+   "hash": "ba875a13",
+   "v": 2
   },
   {
    "id": "q8-out-hdmi-sdi-opt",
@@ -1730,8 +1784,8 @@
    "model": "HDMI 2.0 + 12G-SDI + 8x SFP",
    "category": "card",
    "file": "devices/q8-out-hdmi-sdi-opt.json",
-   "hash": "48b7eb68",
-   "v": 4
+   "hash": "75d0a469",
+   "v": 5
   },
   {
    "id": "qlab-4k-imac-24-4-5k-m1-16-coeurs-16-go-1-to-ssd",
@@ -1788,5 +1842,5 @@
    "v": 2
   }
  ],
- "hash": "ceb418c5"
+ "hash": "7e56afb9"
 }

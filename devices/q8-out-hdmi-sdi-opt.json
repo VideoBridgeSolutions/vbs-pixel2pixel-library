@@ -82,7 +82,7 @@
  "pic": null,
  "picFront": null,
  "src": [],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "4 sorties 4K par carte (HDMI / SDI). Fibre 10G : répartition à vérifier.",
  "defaultCfg": null,
  "family": "pixelhue-output-slot",
@@ -97,6 +97,6 @@
  "cardDir": null,
  "cardMode": "fixed",
  "author": "vbs",
- "v": 4,
- "updated": "2026-11-02T09:39:09.292Z"
+ "v": 5,
+ "updated": "2026-12-21T23:22:00.241Z"
 }

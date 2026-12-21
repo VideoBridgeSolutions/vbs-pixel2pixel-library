@@ -94,7 +94,7 @@
   "https://shop.diginet.pro/en-us/signal-management/switchers/control-panels/blackmagic-design-atem-1-m-e-advanced-panel-10",
   "https://hdvparts.com/index.php/product/blackmagic-design-atem-1-m-e-advanced-panel/"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : typ_w (only a single 45 W consumption figure is published), rack / u (described as fitting a standard equipment rack for shelf mounting, not rack-mounted; no U value given), h_mm (141.7 mm comes from a retailer listing; the spec sheet gives only 38.9 x 43 cm), exact IEC inlet type (C14 assumed from 'IEC'), front-panel connectors (none listed), official Blackmagic datasheet could not be opened directly; values come from retailer pages that reproduce the manufacturer spec",
  "defaultCfg": null,
  "family": "",
@@ -103,6 +103,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-21T22:48:31.083Z"
+ "v": 2,
+ "updated": "2026-12-21T23:22:49.759Z"
 }

@@ -50,7 +50,7 @@
  "pic": null,
  "picFront": null,
  "src": [],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "",
  "defaultCfg": null,
  "family": "pixelhue-input-slot",
@@ -59,6 +59,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-11-01T18:18:11.927Z"
+ "v": 2,
+ "updated": "2026-12-21T23:22:12.095Z"
 }

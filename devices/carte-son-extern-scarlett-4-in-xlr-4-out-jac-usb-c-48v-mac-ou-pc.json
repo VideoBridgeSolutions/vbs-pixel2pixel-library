@@ -283,7 +283,7 @@
   "https://www.bhphotovideo.com/c/product/1779668-REG/focusrite_scarlett_4i4_4g_scarlett_4i4_4th.html",
   "https://djtechreviews.com/reviews/audio-interfaces/focusrite-scarlett-4i4"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : typ_w (typical power consumption not published), max_w (7.5 W comes from the 5V/1.5A bus-power spec as reported by a third-party review, not a manufacturer wattage figure), psu (no internal PSU; bus powered; number of power supplies not specified by manufacturer; an optional external USB-C 5V adapter is possible), front/rear placement of ports (taken from a third-party review; headphone out on front is assumed), exact product variant (listing says '4 IN-XLR', actual 4i4 has 2 combo XLR + 2 TRS line inputs; generation assumed to be 4th Gen), power inlet is USB-C, not an IEC mains inlet",
  "defaultCfg": null,
  "family": "",
@@ -292,6 +292,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-21T22:22:33.113Z"
+ "v": 2,
+ "updated": "2026-12-21T23:08:54.039Z"
 }

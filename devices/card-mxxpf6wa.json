@@ -84,7 +84,7 @@
  "pic": null,
  "picFront": null,
  "src": [],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "",
  "defaultCfg": null,
  "family": "novastar-hseries",
@@ -99,6 +99,6 @@
  "cardDir": null,
  "cardMode": "quota",
  "author": "vbs",
- "v": 3,
- "updated": "2026-12-21T20:12:51.558Z"
+ "v": 4,
+ "updated": "2026-12-21T23:21:01.344Z"
 }

@@ -106,7 +106,7 @@
   "https://www.canford.co.uk/GLENSOUND-AUDIO-INTERFACES-Dante-Ravenna",
   "https://cvp.com/product/glensound-aoip-22-two-channel-bi-audio-interface"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : max_w (no maximum power figure published; only 2.6 W consumption), rack/u (not a rack unit; 0 U / no rack value), power supply count and inlet (two alternative inputs: PoE via the RJ45 and USB-C 5 V 3 A; no internal PSU; set to 1 / USB-C as an assumption), physical position (front/rear/side) of the Ethercon and USB-C connectors (Canford mentions the Ethercon and link LED on the right side panel; XLRs on the front-facing panel), whether the 2 XLR inputs and 2 outputs are both on the front (manual layout lists both under front panel; Canford says front panel has the outputs)",
  "defaultCfg": null,
  "family": "",
@@ -115,6 +115,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-21T22:29:35.048Z"
+ "v": 2,
+ "updated": "2026-12-21T23:23:39.634Z"
 }

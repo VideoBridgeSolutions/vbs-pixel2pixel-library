@@ -64,7 +64,7 @@
    "dir": "out",
    "side": "rear",
    "note": "",
-   "pool": "",
+   "pool": "out",
    "optional": false,
    "mirror": null,
    "ord": null,
@@ -82,7 +82,7 @@
  "pic": null,
  "picFront": null,
  "src": [],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "4 sorties 4K par carte (HDMI / DP). Fibre 10G : répartition à vérifier.",
  "defaultCfg": null,
  "family": "q8-out-hdmi-dp-sfp",
@@ -97,6 +97,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-11-01T18:19:48.117Z"
+ "v": 2,
+ "updated": "2026-12-21T23:21:17.507Z"
 }

@@ -68,7 +68,7 @@
  "pic": null,
  "picFront": null,
  "src": [],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "copiée de catalogue",
  "defaultCfg": null,
  "family": "barco",
@@ -83,6 +83,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-21T18:40:07.740Z"
+ "v": 2,
+ "updated": "2026-12-21T23:19:25.341Z"
 }

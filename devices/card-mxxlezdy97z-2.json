@@ -82,7 +82,7 @@
  "pic": null,
  "picFront": null,
  "src": [],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "copiée de catalogue",
  "defaultCfg": null,
  "family": "barco-input-tricombo",
@@ -97,6 +97,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-21T18:35:05.781Z"
+ "v": 3,
+ "updated": "2026-12-21T23:18:53.317Z"
 }

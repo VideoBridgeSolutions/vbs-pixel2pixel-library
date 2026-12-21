@@ -171,7 +171,7 @@
  "pic": null,
  "picFront": null,
  "src": [],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "Générique : dimensions, poids et consommation indicatifs ; choisir les ports présents dans le synoptique. Thunderbolt 4 (Thunderbolt 5 avec la puce Pro) : vidéo par câble USB-C → DisplayPort / HDMI, USB. Ethernet 1 G ou 10 G selon la configuration.",
  "defaultCfg": null,
  "family": "",
@@ -180,6 +180,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 9,
- "updated": "2026-12-02T00:14:01.216Z"
+ "v": 10,
+ "updated": "2026-12-21T23:22:25.054Z"
 }

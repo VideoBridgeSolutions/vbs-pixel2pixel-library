@@ -82,7 +82,7 @@
  "pic": null,
  "picFront": null,
  "src": [],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "",
  "defaultCfg": null,
  "family": "barco-input-hdmi2-0",
@@ -97,6 +97,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 2,
- "updated": "2026-12-21T18:11:29.890Z"
+ "v": 3,
+ "updated": "2026-12-21T23:17:59.852Z"
 }

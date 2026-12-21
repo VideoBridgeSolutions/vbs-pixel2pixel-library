@@ -82,7 +82,7 @@
  "pic": null,
  "picFront": null,
  "src": [],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "copiée de catalogue",
  "defaultCfg": null,
  "family": "analog-way-input-connector-cards",
@@ -97,6 +97,6 @@
  "cardDir": null,
  "cardMode": "fixed",
  "author": "vbs",
- "v": 2,
- "updated": "2026-11-05T09:17:01.687Z"
+ "v": 3,
+ "updated": "2026-12-21T23:10:56.644Z"
 }

@@ -32,7 +32,7 @@
    "dir": "in",
    "side": "rear",
    "note": "",
-   "pool": "",
+   "pool": "p1",
    "optional": false,
    "mirror": null,
    "ord": 0,
@@ -48,7 +48,7 @@
    "dir": "out",
    "side": "rear",
    "note": "",
-   "pool": "",
+   "pool": "p1",
    "optional": false,
    "mirror": null,
    "ord": 1,
@@ -66,7 +66,7 @@
  "pic": null,
  "picFront": null,
  "src": [],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "",
  "defaultCfg": null,
  "family": "analog-way-output-connector-cards",
@@ -81,6 +81,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-11-05T14:41:36.961Z"
+ "v": 2,
+ "updated": "2026-12-21T23:16:52.745Z"
 }

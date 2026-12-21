@@ -133,7 +133,7 @@
   "https://www.prolighting.de/en/accessories/powerdistributor-splittboxes/with-63a-cee-input/rackmiount-63a-cee-distributor/briteq-pd-63a-mk2-stromverteiler.html",
   "https://www.musicstore.com/en_OT/EUR/Briteq-PD-63A-MK2-Power-Distribution/art-LIG0012925-000"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "Input CEE 63A 5p on 1.5 m H07RN-F 5G10. Width/height not in text (19\"/3U nominal). RCD type not stated; English spec says 2x C16 (other languages 3x). Source: Briteq manual hosted by reseller.\nIA — non confirmé : typ_w (only one 160 W 'power consumption' figure; typical vs max not given), max_w (160 W meaning unclear), kg (11.74 kg on manufacturer site vs 9.7 kg in manual data quoted by retailers), psu (not applicable / not stated), port sides (front/rear location of outlets and input cable not confirmed)",
  "defaultCfg": null,
  "family": "",
@@ -142,6 +142,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 2,
- "updated": "2026-12-21T15:50:29.185Z"
+ "v": 3,
+ "updated": "2026-12-21T23:25:15.111Z"
 }

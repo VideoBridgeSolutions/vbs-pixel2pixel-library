@@ -2,7 +2,7 @@
  "id": "blackmagic-teranex-mini-sdi-ditribution-12g-2",
  "brand": "blackmagic",
  "model": "teranex mini SDI ditribution 12G",
- "category": "distro",
+ "category": "converter",
  "dims": {
   "w": 140,
   "h": 44,
@@ -224,7 +224,7 @@
   "https://studiocare.com/products/blackmagic-design-convntrm-ea-da-teranex-mini-sdi-distribution-12g",
   "https://www.ldlc.com/en/product/PB00718885.html"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : typ_w (Blackmagic gives only one power figure, 16 W, with no typical/max split), max_w (16 W is the rated consumption, not explicitly a maximum; one reseller lists 18 W), u / rack (desktop unit; optional rack shelf not confirmed in the sources found), side of each port group (front vs rear not stated in the text sources I found), Ethernet speed and USB connector type (taken from retailer listing, not the manufacturer PDF), dimensions and weight (from retailer listings that mirror the manufacturer's figures; the official PDF's physical-spec section was not visible in the excerpt)",
  "defaultCfg": null,
  "family": "",
@@ -233,6 +233,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-21T15:13:11.489Z"
+ "v": 2,
+ "updated": "2026-12-21T23:25:00.294Z"
 }

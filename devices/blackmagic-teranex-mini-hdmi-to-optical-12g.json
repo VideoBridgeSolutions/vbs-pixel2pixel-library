@@ -229,7 +229,7 @@
   "https://www.bhphotovideo.com/c/product/1137298-REG/blackmagic_design_convntrm_mb_hopt_teranex_mini_hdmi.html",
   "https://www.lunchboxaudio.com/blackmagic-design-teranex-mini-hdmi-to-optical-12g/"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : max_w (no maximum power figure published; only a single 'power consumption' value), typ_w (15 W in most listings vs 16 W in some; 15 W used), kg (0.6 kg from one reseller only), h_mm/w_mm/d_mm (44.5 x 140 x 170 mm from a reseller; another lists 44 mm height), Front connectors (none documented; only mini switches / optional LCD panel), USB connector type, Ethernet link speed, u/rack (no native rack ears; 1RU only with optional 3-unit shelf), Manufacturer datasheet not directly accessed",
  "defaultCfg": null,
  "family": "",
@@ -238,6 +238,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-21T22:27:57.010Z"
+ "v": 2,
+ "updated": "2026-12-21T23:23:56.696Z"
 }
