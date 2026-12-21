@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 92,
- "date": "2026-12-21T22:28:00.889Z",
- "count": 177,
+ "version": 93,
+ "date": "2026-12-21T22:29:38.899Z",
+ "count": 179,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -175,6 +175,15 @@
    "file": "devices/analogway-zenith-200.json",
    "hash": "655b7f22",
    "v": 3
+  },
+  {
+   "id": "aoip22-mkii-glensound-convertisseur-2in-2out-vers-dante-1",
+   "brand": "AOIP22-MKII",
+   "model": "GLENSOUND Convertisseur 2in/2Out vers DANTE 1",
+   "category": "converter",
+   "file": "devices/aoip22-mkii-glensound-convertisseur-2in-2out-vers-dante-1.json",
+   "hash": "78c1de19",
+   "v": 1
   },
   {
    "id": "atem-blackmagic-4m-e-broadcast-studio-4k-20-in-12gsdi-16-incrust",
@@ -1356,6 +1365,15 @@
    "v": 2
   },
   {
+   "id": "novastar-mctrl4k-led-display-sending-card-4k-2",
+   "brand": "NovaStar",
+   "model": "MCTRL4K Led display sending card 4K 2",
+   "category": "misc",
+   "file": "devices/novastar-mctrl4k-led-display-sending-card-4k-2.json",
+   "hash": "17071f1",
+   "v": 1
+  },
+  {
    "id": "novastar-mx20",
    "brand": "NovaStar",
    "model": "MX20",
@@ -1599,5 +1617,5 @@
    "v": 2
   }
  ],
- "hash": "b2506016"
+ "hash": "9ac03bf7"
 }
