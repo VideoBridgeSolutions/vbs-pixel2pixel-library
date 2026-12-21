@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 66,
- "date": "2026-12-21T21:04:46.305Z",
+ "version": 67,
+ "date": "2026-12-21T21:07:44.807Z",
  "count": 145,
  "items": [
   {
@@ -1172,8 +1172,8 @@
    "model": "VX600 Pro",
    "category": "led-processor",
    "file": "devices/novastar-vx600-pro.json",
-   "hash": "39f6c6d7",
-   "v": 1
+   "hash": "46f5706b",
+   "v": 2
   },
   {
    "id": "pixelhue-p20",
@@ -1311,5 +1311,5 @@
    "v": 2
   }
  ],
- "hash": "d84645e0"
+ "hash": "1c4ee3b4"
 }
