@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 73,
- "date": "2026-12-21T21:19:45.482Z",
- "count": 150,
+ "version": 74,
+ "date": "2026-12-21T21:22:35.358Z",
+ "count": 151,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -1212,6 +1212,15 @@
    "v": 2
   },
   {
+   "id": "onduleur-eaton-1100-w-1550va-6-output",
+   "brand": "Onduleur",
+   "model": "EATON 1100 W (1550VA) 6 output",
+   "category": "distro",
+   "file": "devices/onduleur-eaton-1100-w-1550va-6-output.json",
+   "hash": "c0ac99ae",
+   "v": 1
+  },
+  {
    "id": "pav-lof-hf-perfectcue-usb-2-telecommande",
    "brand": "Pav",
    "model": "lof HF - PerfectCue USB / 2 Telecommande",
@@ -1356,5 +1365,5 @@
    "v": 2
   }
  ],
- "hash": "da7b9530"
+ "hash": "1528ea53"
 }
