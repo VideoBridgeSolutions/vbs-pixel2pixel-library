@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 68,
- "date": "2026-12-21T21:09:50.544Z",
+ "version": 69,
+ "date": "2026-12-21T21:10:57.163Z",
  "count": 145,
  "items": [
   {
@@ -146,8 +146,8 @@
    "model": "Aquilon RS4",
    "category": "switcher",
    "file": "devices/analogway-aquilon-rs4.json",
-   "hash": "93ff998d",
-   "v": 11
+   "hash": "c726e274",
+   "v": 12
   },
   {
    "id": "analogway-pulse-4k",
@@ -155,8 +155,8 @@
    "model": "Pulse 4K",
    "category": "switcher",
    "file": "devices/analogway-pulse-4k.json",
-   "hash": "775aa622",
-   "v": 4
+   "hash": "3c1e3191",
+   "v": 5
   },
   {
    "id": "analogway-zenith-100",
@@ -164,8 +164,8 @@
    "model": "Zenith 100",
    "category": "switcher",
    "file": "devices/analogway-zenith-100.json",
-   "hash": "861d1fc1",
-   "v": 3
+   "hash": "a952f811",
+   "v": 4
   },
   {
    "id": "analogway-zenith-200",
@@ -1311,5 +1311,5 @@
    "v": 2
   }
  ],
- "hash": "612371a8"
+ "hash": "fd04b4f6"
 }

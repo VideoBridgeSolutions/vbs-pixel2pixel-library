@@ -19,7 +19,7 @@
   "maxW": 80,
   "psu": 1,
   "redundant": false,
-  "connector": null
+  "connector": "iec-c14"
  },
  "ports": [
   {
@@ -472,10 +472,15 @@
  "pic": null,
  "picFront": null,
  "src": [
-  "https://www.rentex.com/wp-content/uploads/2023/09/pulse-4k-datasheet-en.pdf"
+  "https://www.rentex.com/wp-content/uploads/2023/09/pulse-4k-datasheet-en.pdf",
+  "https://s3.eu-west-3.amazonaws.com/aw.store01/Site+Internet/Series/Midra+4k/Products/Pulse+4k/Technical+Datasheet/AW_Midra4K_Pulse4K_Datasheet_20240705.pdf",
+  "https://www.maeser.co.at/sites/default/files/produktfiles/Datasheet_Pulse4K.pdf",
+  "https://www.analogway.com/products/pulse-4k",
+  "https://impact-even.com/wp-content/uploads/2023/12/analogway_pls4k_guiderapide.pdf",
+  "https://www.bhphotovideo.com/c/product/1693303-REG/analog_way_pls_4k_pulse_4k_10_input_multi_layer.html"
  ],
  "confidence": "verified",
- "notes": "Midra 4K series (Pulse 4K chosen; Eikos 4K not researched). 10 inputs: 4x HDMI 2.0, 2x DP 1.2, 2x 12G-SDI, 2x multi-plug HDMI 1.4 / 3G-SDI (one active each). 2 PGM outputs HDMI 2.0 with mirrored 12G-SDI. MVR HDMI 1.4 + mirrored 3G-SDI. USB host type A (panel side not stated, rear assumed). Max 80 W (fuse F4A); PSU count/redundancy/inlet not stated. Dims with handles (440 x 88 x 434 without).",
+ "notes": "Midra 4K series (Pulse 4K chosen; Eikos 4K not researched). 10 inputs: 4x HDMI 2.0, 2x DP 1.2, 2x 12G-SDI, 2x multi-plug HDMI 1.4 / 3G-SDI (one active each). 2 PGM outputs HDMI 2.0 with mirrored 12G-SDI. MVR HDMI 1.4 + mirrored 3G-SDI. USB host type A (panel side not stated, rear assumed). Max 80 W (fuse F4A); PSU count/redundancy/inlet not stated. Dims with handles (440 x 88 x 434 without).\nIA — non confirmé : typ_w (typical power consumption not published; only max 80 W), psu count (single supply inferred from one mains cord/one IEC C14 inlet listed by retailer, not stated explicitly in datasheet text I could read), power_connector (IEC C14 from B&H retailer listing, not from the manufacturer text), USB-A panel side (front vs rear not confirmed), Exact Ethernet port count (one Neutrik EtherCON per manufacturer web page; not confirmed in the datasheet table), Which two HDMI 2.0 inputs have loop outputs (inputs 5-8 mapping not confirmed), Optional-card connectors (analog mini jack, Dante RJ45) side/exact placement",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],
@@ -483,6 +488,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 4,
- "updated": "2026-11-05T07:59:23.055Z"
+ "v": 5,
+ "updated": "2026-12-21T21:10:39.784Z"
 }

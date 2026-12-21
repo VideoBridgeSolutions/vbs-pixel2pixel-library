@@ -494,10 +494,15 @@
  "picFront": null,
  "src": [
   "https://www.rentex.com/wp-content/uploads/2019/11/Analog-Way-Aquilon-RS4-Data-Sheet.pdf",
-  "https://dwn01.analogway.com/Site+Internet/Series/LivePremier/Products/Aquilon+RS2/Technical+Datasheet/Aquilon-RS2-datasheet-en-20260703.pdf"
+  "https://dwn01.analogway.com/Site+Internet/Series/LivePremier/Products/Aquilon+RS2/Technical+Datasheet/Aquilon-RS2-datasheet-en-20260703.pdf",
+  "https://s3.eu-west-3.amazonaws.com/aw.store01/Site+Internet/Series/LivePremier/Products/Aquilon+RS4/Technical+Datasheet/Aquilon-RS4-datasheet-en.pdf",
+  "https://evolvetechnology.live/wp-content/uploads/aquilon-rs4-datasheet-en.pdf",
+  "https://cdn-docs.av-iq.com/dataSheet/Aquilon%20RS4.pdf",
+  "http://giochidiluce.it/pdf/Analogway-aquilon-rs4-quick-start-guide.pdf",
+  "https://www.analogway.com/products/aquilon-rs4"
  ],
  "confidence": "verified",
- "notes": "Ports = standard card set from datasheet (24 in: 12 HDMI 2.0 + 8 DP 1.2 + 4 12G-SDI; 16 HDMI 2.0 out). Datasheet says 'dual redundancy Ethernet ports with AES67' + native Dante 64x64: split between control and Dante ports not stated, modelled as 2 RJ45. Tally/GPI-O present, count not stated; connector assumed Phoenix (MCO 5-pin plugs supplied with RS2). USB/LTC not listed. Dimensions without rack ears. Max 1010 W, PSU 2+1 hot-swap, inlet type not stated. Card options list taken from RS2 2026 datasheet (same LivePremier platform).",
+ "notes": "Ports = standard card set from datasheet (24 in: 12 HDMI 2.0 + 8 DP 1.2 + 4 12G-SDI; 16 HDMI 2.0 out). Datasheet says 'dual redundancy Ethernet ports with AES67' + native Dante 64x64: split between control and Dante ports not stated, modelled as 2 RJ45. Tally/GPI-O present, count not stated; connector assumed Phoenix (MCO 5-pin plugs supplied with RS2). USB/LTC not listed. Dimensions without rack ears. Max 1010 W, PSU 2+1 hot-swap, inlet type not stated. Card options list taken from RS2 2026 datasheet (same LivePremier platform).\nIA — non confirmé : typ_w (typical power consumption not published; only max 1010 W), power_connector (power inlet type not stated; datasheet only says 3 power cords supplied), Tally/GPI-O connector type and pin count, Device Sync connector type, Frame Lock connector type (BNC assumed; one retailer lists 2x BNC genlock plus 2x sync in/out for the C+ variant), USB connector type and front/rear location, Front panel contents beyond an OLED display (not detailed), Whether port 'side' is front or rear for each group (rear assumed for I/O cards)",
  "defaultCfg": {
   "cards": {
    "input-slot": [
@@ -523,6 +528,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 11,
- "updated": "2026-11-10T08:10:52.926Z"
+ "v": 12,
+ "updated": "2026-12-21T21:10:21.130Z"
 }
