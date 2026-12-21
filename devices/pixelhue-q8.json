@@ -514,7 +514,7 @@
   "https://ribalto.com/en/pixelhue-q8-mainframe-m04030080",
   "https://bkwinc.net/products/video-switchers/pixelhue/pixelhue-q8"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "Cartes : 6 slots d'entrée, 4 slots de sortie (cartes et règles d'activation dans la fiche). 1400 W max chargé, alimentation 2+1 redondante. Prise secteur non indiquée. 3,5 mm audio in/out sur la carte de contrôle. Écran tactile 7\" en face avant.\nIA — non confirmé : typ_w (typical power consumption not published; only max 1400 W), power_connector (inlet connector type not stated in the datasheet, only ratings 100–240 V~ 10A-5A 50/60 Hz), psu count: 3 inlets (2 primary + 1 backup) from the Quick Start Guide; the datasheet doesn't state the number of PSU modules, OPT output count/connector (8x 10G OPT per output card per Pixelhue page vs 'OPT ports: 8' on reseller pages; SFP+ connector type assumed), Ethernet port count on the control card (2 per reseller; the manual also mentions Link In/Out), Audio 3.5 mm jack counts (1 in + 1 out assumed from 'analog audio input and output'), Genlock connector type (BNC assumed) and LTC input (mentioned only by one reseller), Multiviewer, Dante and control port exact rear-panel layout (taken from manuals and resellers, not the datasheet spec table), Output card connector totals vary by source (48 vs 64 max output connectors), Weight with flight case differs between datasheet versions (87 kg vs 99.7 kg)",
  "defaultCfg": null,
  "family": "",
@@ -523,6 +523,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 16,
- "updated": "2026-12-21T21:09:46.706Z"
+ "v": 17,
+ "updated": "2026-12-21T22:51:04.645Z"
 }

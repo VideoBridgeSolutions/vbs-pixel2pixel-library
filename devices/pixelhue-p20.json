@@ -484,7 +484,7 @@
   "https://manuals.plus/m/afa121da26b33b77718c742c3a4d7567639230ef32f673321c632ab1a5cb7345",
   "https://manuals.plus/m/d2dc6fb4e976a55d48b62aa08fa44efcf3f6030e10aafb40c77fcfd622930028_optim.pdf"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "Inputs 1-8 each have DP 1.2 + HDMI 2.0 (one active per input). MVR and AUX are HDMI 1.3 (mapped to hdmi14). U not stated: 139 mm height implies 3U. OPT cage type assumed 10G SFP+ (as Q8/P80). Ethernet connector type not stated (RJ45 assumed), primary/backup. Single AC inlet with rocker switch; max 140 W, no typical. 2x 3.5mm line in/out (future update) not modelled. P20-DS variant adds 4x 12G-SDI outputs (copy HDMI) + 2x Dante RJ45, 160 W max, 10.7 kg.\nIA — non confirmé : typ_w (the manufacturer lists only max power, 140 W; no typical figure found), power_connector (the datasheet says one power connector with a rocker switch but doesn't name the type, so it is left blank), rack units (3U comes from the Full Compass and Procom listings; the 139 mm height is consistent with it, but the datasheet text I retrieved doesn't state it), HDMI 2.0 output count (8 per datasheet-derived listings; one manual snippet says 4), BNC connector type for 12G-SDI and Genlock (assumed, not stated in the retrieved text), OPT port connector type (the sheet says 10G optical ports; SFP+ is assumed), front vs rear placement of the USB port (from the quick start guide table, whose rear-panel table repeats the same rows), rack ears / 19-inch mounting (482.6 mm width implies 19-inch, not explicitly confirmed)",
  "defaultCfg": null,
  "family": "",
@@ -534,6 +534,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 6,
- "updated": "2026-12-21T17:36:36.957Z"
+ "v": 7,
+ "updated": "2026-12-21T22:51:31.361Z"
 }

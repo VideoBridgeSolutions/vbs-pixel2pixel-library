@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 100,
- "date": "2026-12-21T22:50:08.811Z",
- "count": 189,
+ "version": 101,
+ "date": "2026-12-21T22:53:43.615Z",
+ "count": 191,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -173,8 +173,8 @@
    "model": "Zenith 200",
    "category": "switcher",
    "file": "devices/analogway-zenith-200.json",
-   "hash": "655b7f22",
-   "v": 3
+   "hash": "e52d5c5f",
+   "v": 4
   },
   {
    "id": "aoip22-mkii-glensound-convertisseur-2in-2out-vers-dante-1",
@@ -191,8 +191,8 @@
    "model": "BlackMagic 4M/E Broadcast Studio 4K 20 in 12GSDI/16 Incrust",
    "category": "switcher",
    "file": "devices/atem-blackmagic-4m-e-broadcast-studio-4k-20-in-12gsdi-16-incrust.json",
-   "hash": "fc191a03",
-   "v": 1
+   "hash": "e7043e39",
+   "v": 2
   },
   {
    "id": "avstumpfl-pixera-four-gen2",
@@ -240,13 +240,22 @@
    "v": 1
   },
   {
+   "id": "aw-ue50k-panasonic-camera-tourelle-ptz-hd",
+   "brand": "AW-UE50K",
+   "model": "PANASONIC Caméra tourelle PTZ HD",
+   "category": "camera",
+   "file": "devices/aw-ue50k-panasonic-camera-tourelle-ptz-hd.json",
+   "hash": "3d14f0cc",
+   "v": 1
+  },
+  {
    "id": "barco-e2-gen2",
    "brand": "Barco",
    "model": "E2 Gen 2",
    "category": "switcher",
    "file": "devices/barco-e2-gen2.json",
-   "hash": "c4c309ad",
-   "v": 15
+   "hash": "5af9d11d",
+   "v": 17
   },
   {
    "id": "barco-ex",
@@ -254,8 +263,8 @@
    "model": "Event Master Ex",
    "category": "switcher",
    "file": "devices/barco-ex.json",
-   "hash": "dcb9ebd4",
-   "v": 7
+   "hash": "1af5fcaa",
+   "v": 8
   },
   {
    "id": "barco-s3-4k",
@@ -263,8 +272,8 @@
    "model": "S3-4K",
    "category": "switcher",
    "file": "devices/barco-s3-4k.json",
-   "hash": "dc0b6594",
-   "v": 6
+   "hash": "26162765",
+   "v": 7
   },
   {
    "id": "blackmagic-atem-1me-pan-10-atem-1m-e-advanced-panel-10-1",
@@ -281,8 +290,8 @@
    "model": "ATEM 2 M/E Constellation HD",
    "category": "switcher",
    "file": "devices/blackmagic-atem-2me-constellation-hd.json",
-   "hash": "9a3ed2af",
-   "v": 2
+   "hash": "aa0debe",
+   "v": 3
   },
   {
    "id": "blackmagic-atem-4me-constellation-4k",
@@ -1185,6 +1194,15 @@
    "v": 1
   },
   {
+   "id": "generic-hdmi-split-4",
+   "brand": "Générique",
+   "model": "Splitter HDMI 1 × 4",
+   "category": "splitter",
+   "file": "devices/generic-hdmi-split-4.json",
+   "hash": "aaac1a24",
+   "v": 6
+  },
+  {
    "id": "generic-mac-mini",
    "brand": "Générique",
    "model": "Mac mini",
@@ -1532,8 +1550,8 @@
    "model": "P20",
    "category": "switcher",
    "file": "devices/pixelhue-p20.json",
-   "hash": "72665b11",
-   "v": 6
+   "hash": "47f7c8ea",
+   "v": 7
   },
   {
    "id": "pixelhue-p20-ds",
@@ -1541,8 +1559,8 @@
    "model": "P20-DS",
    "category": "switcher",
    "file": "devices/pixelhue-p20-ds.json",
-   "hash": "522fa72c",
-   "v": 2
+   "hash": "203c5947",
+   "v": 3
   },
   {
    "id": "pixelhue-p80",
@@ -1559,8 +1577,8 @@
    "model": "Q8",
    "category": "switcher",
    "file": "devices/pixelhue-q8.json",
-   "hash": "fce0a49",
-   "v": 16
+   "hash": "269f4391",
+   "v": 17
   },
   {
    "id": "pixelhue-u5",
@@ -1707,5 +1725,5 @@
    "v": 2
   }
  ],
- "hash": "5c94f88b"
+ "hash": "936857fd"
 }

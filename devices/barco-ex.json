@@ -262,7 +262,7 @@
   "https://audiovisualevents.com.au/video-equipment-hire/vision-switcher-hire/barco-ex-event-master-expander-unit",
   "https://rental-document.takenaka-co.co.jp/catalog-doc/rental-manager/2562/202302202272i9jay0ro/EM_R5905948_10_UserGuide.pdf"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "Expansion unit for E2 (up to 8 Ex) / S3-4K (up to 4). Ports = 'Ex Tri-Combo' config (1 Tri-Combo input + 1 Tri-Combo output card), 6.44 kg; bare Ex 5.53 kg. Tri-Combo SDI: 4 BNC per card, 2 usable at 12G (4K60) or 4x 3G-SDI. No multiviewer. Genlock output is regenerated sync (internal generator) - port count not stated, only input modelled. Proprietary link ports not modelled (count not stated). 125 W rating; PSU count/inlet not stated.\nIA — non confirmé : typ_w (the datasheet gives only 125 W, which is the max/rated figure), psu (number of power supplies not stated; the Ex does not appear to have the dual redundant supplies of the E2/S3), power_connector (inlet type not stated in the datasheet), Genlock In/Out, Ethernet and Expansion Link port counts and exact link connector type (not itemised in the datasheet), Front-panel ports (the user guide mentions a front panel with a power button; no front connectors confirmed), USB port presence/location, Whether the 40.41 cm depth and 48.41 cm width include rack ears/handles (the datasheet says 'incl. rack mount' for width)",
  "defaultCfg": null,
  "family": "",
@@ -271,6 +271,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 7,
- "updated": "2026-12-21T18:44:18.124Z"
+ "v": 8,
+ "updated": "2026-12-21T22:52:05.515Z"
 }

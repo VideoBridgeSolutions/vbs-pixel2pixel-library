@@ -669,7 +669,7 @@
   "https://www.visuals.co.uk/swatemrrw4me4k.html",
   "https://videoguys.com.au/products/blackmagic-atem-4-m-e-broadcast-studio-4k"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : typ_w (no typical power figure published), max_w (300 W is the only figure; not labelled typical or max), kg (2.72 kg in spec copies vs 5.5-5.78 kg at other retailers), d_mm/h_mm/w_mm (from spec copies, converted from inches; the 3.5 in height is rounded to 90 mm; one retailer gives other values), power_connector (IEC inlet; C14 assumed, not stated), RS-422 DE-9 port (from one reseller listing only), RCA connector mapping (jack35 placeholder), front connectors (none found), SDI Monitor vs Multi View are probably the same 2 outputs, Whether the down-converted HD program is a separate BNC or one of the 3 program outputs, Direction and signal of Ethernet/USB/RS-422 are assumed io",
  "defaultCfg": null,
  "family": "",
@@ -678,6 +678,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-21T22:16:53.152Z"
+ "v": 2,
+ "updated": "2026-12-21T22:52:37.398Z"
 }

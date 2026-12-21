@@ -492,7 +492,7 @@
   "https://www.bhphotovideo.com/c/product/1702435-REG/blackmagic_design_swatemscn2_1me2_hd_atem_2_m_e_constellation.html",
   "https://forum.blackmagicdesign.com/viewtopic.php?f=4&t=91276"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "Fixed I/O, 3G-SDI (1080p max). 12 SDI outputs assignable as aux/PGM/PVW plus 2x 3G-SDI multiview (BMD lists them separately; verify against rear panel). No remote RS-422 port listed. Audio not modelled: 2x 1/4in jack in, 5-pin XLR talkback, RJ45 talkback. 52 W 'power usage' (stored as maxW), 1 internal PSU, inlet type not stated. Dimensions/weight only as image on BMD site - null.\nIA — non confirmé : max_w (only one 52 W figure published; treated as typical), dimensions/weight taken from reseller listings (482 x 44.2 x 181.8 mm, 2.97 kg; B&H says 2.98 kg), not seen directly on the manufacturer page, power inlet type IEC C14 from B&H; manufacturer only says internal 100-240 V AC, USB-C port side (front/rear) and USB version (USB 2.0 vs USB 3.1 Gen 1, sources disagree), talkback rear connector: tech specs say RJ45, marketing text says RJ12, whether multiview outputs are separate connectors or shared with the 12 aux outputs, side of analog audio jack inputs (rear, based on PLSN)",
  "defaultCfg": null,
  "family": "",
@@ -501,6 +501,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 2,
- "updated": "2026-12-21T13:52:36.738Z"
+ "v": 3,
+ "updated": "2026-12-21T22:51:38.978Z"
 }
