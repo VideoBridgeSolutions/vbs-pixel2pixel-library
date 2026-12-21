@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 104,
- "date": "2026-12-21T23:05:07.844Z",
- "count": 196,
+ "version": 105,
+ "date": "2026-12-21T23:07:14.150Z",
+ "count": 197,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -1266,6 +1266,15 @@
    "v": 6
   },
   {
+   "id": "generic-switch-poe-8",
+   "brand": "Générique",
+   "model": "Switch PoE 8 × Gigabit",
+   "category": "network",
+   "file": "devices/generic-switch-poe-8.json",
+   "hash": "56ff9c3c",
+   "v": 7
+  },
+  {
    "id": "green-hippo-hippotizer-boreal-plus-mk2",
    "brand": "Green Hippo",
    "model": "Hippotizer Boreal+ MK2",
@@ -1770,5 +1779,5 @@
    "v": 2
   }
  ],
- "hash": "d2557eff"
+ "hash": "53adc6e6"
 }
