@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 90,
- "date": "2026-12-21T22:24:00.873Z",
- "count": 171,
+ "version": 91,
+ "date": "2026-12-21T22:25:14.746Z",
+ "count": 174,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -1194,12 +1194,30 @@
    "v": 1
   },
   {
+   "id": "moniteur-32-led-samsung-qm32c-16-9-hd-81-cm-dalle-mate-3-x-hdmi-2-0",
+   "brand": "Moniteur",
+   "model": "32\" Led Samsung QM32C 16:9 HD 81 cm Dalle Mate / 3 x HDMI 2.0",
+   "category": "monitor",
+   "file": "devices/moniteur-32-led-samsung-qm32c-16-9-hd-81-cm-dalle-mate-3-x-hdmi-2-0.json",
+   "hash": "d9442712",
+   "v": 1
+  },
+  {
    "id": "moniteur-43-led-samsung-4k-3xhdmi-usb",
    "brand": "Moniteur",
    "model": "43\" Led Samsung 4K/ 3xHDMI / USB",
    "category": "monitor",
    "file": "devices/moniteur-43-led-samsung-4k-3xhdmi-usb.json",
    "hash": "123889aa",
+   "v": 1
+  },
+  {
+   "id": "moniteur-65-qled-samsung-16-9-4k-3840x2160-hdmi-usb",
+   "brand": "Moniteur",
+   "model": "65\" QLED Samsung 16:9 4K 3840x2160 HDMI, USB",
+   "category": "monitor",
+   "file": "devices/moniteur-65-qled-samsung-16-9-4k-3840x2160-hdmi-usb.json",
+   "hash": "cd92c1ce",
    "v": 1
   },
   {
@@ -1218,6 +1236,15 @@
    "category": "monitor",
    "file": "devices/moniteur-75-led-panasonic-16-9-4k-190-cm-1-x-hdmi-4k-3-x-hdmi-usb.json",
    "hash": "4cc86c91",
+   "v": 1
+  },
+  {
+   "id": "moniteur-85-led-samsung-qm85c-16-9-4k-214-cm-dalle-mate-3-x-hdmi",
+   "brand": "Moniteur",
+   "model": "85\" Led Samsung QM85C 16:9 4K 214 cm Dalle Mate / 3 x HDMI",
+   "category": "monitor",
+   "file": "devices/moniteur-85-led-samsung-qm85c-16-9-4k-214-cm-dalle-mate-3-x-hdmi.json",
+   "hash": "d0ae8a54",
    "v": 1
   },
   {
@@ -1545,5 +1572,5 @@
    "v": 2
   }
  ],
- "hash": "65af087c"
+ "hash": "e08a2cb3"
 }
