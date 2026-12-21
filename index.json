@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 64,
- "date": "2026-12-21T20:56:02.528Z",
+ "version": 65,
+ "date": "2026-12-21T21:00:43.730Z",
  "count": 145,
  "items": [
   {
@@ -1154,8 +1154,8 @@
    "model": "MX40 Pro",
    "category": "led-processor",
    "file": "devices/novastar-mx40-pro.json",
-   "hash": "d928f0cb",
-   "v": 1
+   "hash": "e5da539b",
+   "v": 3
   },
   {
    "id": "novastar-vx1000",
@@ -1311,5 +1311,5 @@
    "v": 2
   }
  ],
- "hash": "88e09aa7"
+ "hash": "948152eb"
 }
