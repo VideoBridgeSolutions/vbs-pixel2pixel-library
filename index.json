@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 103,
- "date": "2026-12-21T23:00:47.748Z",
- "count": 195,
+ "version": 104,
+ "date": "2026-12-21T23:05:07.844Z",
+ "count": 196,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -1230,6 +1230,15 @@
    "v": 6
   },
   {
+   "id": "generic-switch-16",
+   "brand": "Générique",
+   "model": "Switch RJ45 16 × Gigabit",
+   "category": "network",
+   "file": "devices/generic-switch-16.json",
+   "hash": "2dc7f11b",
+   "v": 7
+  },
+  {
    "id": "generic-switch-24",
    "brand": "Générique",
    "model": "Switch RJ45 24 × Gigabit (rack 1U)",
@@ -1761,5 +1770,5 @@
    "v": 2
   }
  ],
- "hash": "f9b5b8a9"
+ "hash": "d2557eff"
 }
