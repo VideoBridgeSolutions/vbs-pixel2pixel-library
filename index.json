@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 51,
- "date": "2026-12-21T18:42:07.417Z",
+ "version": 52,
+ "date": "2026-12-21T18:44:20.817Z",
  "count": 132,
  "items": [
   {
@@ -218,8 +218,8 @@
    "model": "Event Master Ex",
    "category": "switcher",
    "file": "devices/barco-ex.json",
-   "hash": "374d836",
-   "v": 4
+   "hash": "dcb9ebd4",
+   "v": 7
   },
   {
    "id": "barco-s3-4k",
@@ -1194,5 +1194,5 @@
    "v": 2
   }
  ],
- "hash": "dbb78b61"
+ "hash": "bd8ddc09"
 }

@@ -138,7 +138,7 @@
  "slots": [
   {
    "id": "i-o-slot",
-   "type": "barco-input-hdmi2-0",
+   "type": "barco-input-tricombo",
    "label": "I/O slot",
    "count": 2,
    "def": null,
@@ -239,7 +239,16 @@
   ],
   "guides": []
  },
- "model3d": null,
+ "model3d": {
+  "body": "#2B2F36",
+  "panel": "#23262C",
+  "ears": true,
+  "earColor": "#3A3E46",
+  "handles": "front",
+  "handleColor": "#B8BEC8",
+  "feet": false,
+  "bodyW": null
+ },
  "mesh": null,
  "pic": null,
  "picFront": null,
@@ -262,6 +271,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 4,
- "updated": "2026-12-21T18:33:55.652Z"
+ "v": 7,
+ "updated": "2026-12-21T18:44:18.124Z"
 }
