@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 94,
- "date": "2026-12-21T22:33:21.437Z",
- "count": 181,
+ "version": 95,
+ "date": "2026-12-21T22:36:29.965Z",
+ "count": 182,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -1437,6 +1437,15 @@
    "v": 2
   },
   {
+   "id": "ond-ev-0650-eaton-mge-onduleur-650-va-rackable-1u-1",
+   "brand": "OND-EV-0650",
+   "model": "EATON-MGE Onduleur 650 VA rackable 1U 1",
+   "category": "distro",
+   "file": "devices/ond-ev-0650-eaton-mge-onduleur-650-va-rackable-1u-1.json",
+   "hash": "6b337e83",
+   "v": 3
+  },
+  {
    "id": "onduleur-eaton-1100-w-1550va-6-output",
    "brand": "Onduleur",
    "model": "EATON 1100 W (1550VA) 6 output",
@@ -1635,5 +1644,5 @@
    "v": 2
   }
  ],
- "hash": "342db0b7"
+ "hash": "d2c9a91e"
 }
