@@ -93,12 +93,12 @@
   {
    "id": "p1",
    "label": "Entrées simultanées",
-   "max": 8
+   "max": 1
   }
  ],
  "cardDir": null,
- "cardMode": "auto",
+ "cardMode": "quota",
  "author": "vbs",
- "v": 2,
- "updated": "2026-12-21T20:07:32.230Z"
+ "v": 3,
+ "updated": "2026-12-21T20:12:51.558Z"
 }
