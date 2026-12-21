@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 29,
- "date": "2026-12-21T15:50:32.532Z",
+ "version": 30,
+ "date": "2026-12-21T15:53:17.604Z",
  "count": 115,
  "items": [
   {
@@ -407,8 +407,8 @@
    "model": "PD-63SH/GERMAN",
    "category": "distro",
    "file": "devices/briteq-pd-63sh.json",
-   "hash": "c46c3c30",
-   "v": 1
+   "hash": "b83c058b",
+   "v": 2
   },
   {
    "id": "brompton-tessera-s8",
@@ -1041,5 +1041,5 @@
    "v": 2
   }
  ],
- "hash": "260b60ba"
+ "hash": "686aad32"
 }
