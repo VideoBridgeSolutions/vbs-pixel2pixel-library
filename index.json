@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 101,
- "date": "2026-12-21T22:53:43.615Z",
- "count": 191,
+ "version": 102,
+ "date": "2026-12-21T22:58:16.948Z",
+ "count": 194,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -119,8 +119,8 @@
    "model": "DPH104",
    "category": "splitter",
    "file": "devices/analog-way-dph104.json",
-   "hash": "e8bcb0af",
-   "v": 3
+   "hash": "b4fdeb25",
+   "v": 4
   },
   {
    "id": "analog-way-pulse-3g",
@@ -1136,8 +1136,8 @@
    "model": "HDMI 1 x 4 / 4K Ultra HD",
    "category": "splitter",
    "file": "devices/distributeur-hdmi-1-x-4-4k-ultra-hd.json",
-   "hash": "d87ba212",
-   "v": 1
+   "hash": "b31c0d77",
+   "v": 2
   },
   {
    "id": "distributeur-hdmi-1-x-8-4k-ultra-hd",
@@ -1154,8 +1154,8 @@
    "model": "HDMI 4K 2.0 1x4 HDCP HDVB14IH Gestion EDID",
    "category": "splitter",
    "file": "devices/distributeur-hdmi-4k-2-0-1x4-hdcp-hdvb14ih-gestion-edid.json",
-   "hash": "325cb33",
-   "v": 2
+   "hash": "f0c13956",
+   "v": 3
   },
   {
    "id": "dsan-kit-limit-timer",
@@ -1194,13 +1194,22 @@
    "v": 1
   },
   {
+   "id": "generic-hdmi-split-2",
+   "brand": "Générique",
+   "model": "Splitter HDMI 1 × 2",
+   "category": "splitter",
+   "file": "devices/generic-hdmi-split-2.json",
+   "hash": "e6292822",
+   "v": 6
+  },
+  {
    "id": "generic-hdmi-split-4",
    "brand": "Générique",
    "model": "Splitter HDMI 1 × 4",
    "category": "splitter",
    "file": "devices/generic-hdmi-split-4.json",
-   "hash": "aaac1a24",
-   "v": 6
+   "hash": "c851908",
+   "v": 7
   },
   {
    "id": "generic-mac-mini",
@@ -1218,6 +1227,24 @@
    "category": "computer",
    "file": "devices/generic-macbook-pro.json",
    "hash": "ef68d581",
+   "v": 6
+  },
+  {
+   "id": "generic-switch-8",
+   "brand": "Générique",
+   "model": "Switch RJ45 8 × Gigabit",
+   "category": "network",
+   "file": "devices/generic-switch-8.json",
+   "hash": "50f01ea9",
+   "v": 7
+  },
+  {
+   "id": "generic-switch-8-2g5",
+   "brand": "Générique",
+   "model": "Switch RJ45 8 × 2,5G",
+   "category": "network",
+   "file": "devices/generic-switch-8-2g5.json",
+   "hash": "ecffdfe1",
    "v": 6
   },
   {
@@ -1262,8 +1289,8 @@
    "model": "GIGA-20T Giga switch 16ports + 4 x 10Gb 1",
    "category": "network",
    "file": "devices/luminex-giga-20t-giga-switch-16ports-4-x-10gb-1.json",
-   "hash": "136a4831",
-   "v": 1
+   "hash": "34c4170c",
+   "v": 2
   },
   {
    "id": "luminex-gigacore-16xt",
@@ -1271,8 +1298,8 @@
    "model": "GigaCore 16Xt",
    "category": "network",
    "file": "devices/luminex-gigacore-16xt.json",
-   "hash": "4684427f",
-   "v": 2
+   "hash": "5c1317c9",
+   "v": 3
   },
   {
    "id": "megapixel-helios",
@@ -1397,8 +1424,8 @@
    "model": "M4250-10G2F-PoE+ (GSM4212P)",
    "category": "network",
    "file": "devices/netgear-m4250-10g2f-poeplus.json",
-   "hash": "9ee55c42",
-   "v": 5
+   "hash": "b3ae4f76",
+   "v": 6
   },
   {
    "id": "netgear-m4250-26g4f-poeplus",
@@ -1406,8 +1433,8 @@
    "model": "M4250-26G4F-PoE+ (GSM4230P)",
    "category": "network",
    "file": "devices/netgear-m4250-26g4f-poeplus.json",
-   "hash": "76e06ff7",
-   "v": 3
+   "hash": "bfc0b921",
+   "v": 4
   },
   {
    "id": "netgear-switch-8-ports-ethernet-gigabit",
@@ -1415,8 +1442,8 @@
    "model": "Switch 8 ports Ethernet Gigabit",
    "category": "network",
    "file": "devices/netgear-switch-8-ports-ethernet-gigabit.json",
-   "hash": "7728de",
-   "v": 1
+   "hash": "cfb4e272",
+   "v": 2
   },
   {
    "id": "novastar-cvt10",
@@ -1725,5 +1752,5 @@
    "v": 2
   }
  ],
- "hash": "936857fd"
+ "hash": "e287e44a"
 }

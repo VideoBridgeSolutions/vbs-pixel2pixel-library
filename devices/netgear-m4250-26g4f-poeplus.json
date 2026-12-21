@@ -443,7 +443,7 @@
   "https://www.broadbandbuyer.com/products/42119-netgear-gsm4230p-100eus/specifications/",
   "https://netguardstore.com/GSM4230P.asp"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "AV Line. PoE budget 300 W. Power consumption (35.8 W no PoE / 401 W full PoE) from a reseller page (Aurora), not in the NETGEAR datasheet. Internal fixed PSU, C14. Ports on rear (reversible mount). Port numbering order assumed.\nIA — non confirmé : typ_w (NETGEAR gives no 'typical' figure; 35.8W is the no-PoE consumption and is only a stand-in), Exact side (front/rear) of the console and USB ports: sources list the console and OOB ports as rear, USB-A storage placement inferred from 'all ports on the back', Front-panel connectors: none confirmed, since ports can be mounted facing front by reversing the switch",
  "defaultCfg": null,
  "family": "",
@@ -452,6 +452,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 3,
- "updated": "2026-12-21T19:50:53.838Z"
+ "v": 4,
+ "updated": "2026-12-21T22:54:45.558Z"
 }

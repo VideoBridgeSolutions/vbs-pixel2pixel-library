@@ -86,7 +86,7 @@
  },
  "picFront": null,
  "src": [],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "Générique : dimensions, poids et consommation indicatifs ; choisir les ports présents dans le synoptique. Distributeur HDMI 2.0 (4K60), bloc secteur 5 V.",
  "defaultCfg": null,
  "family": "",
@@ -95,6 +95,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 6,
- "updated": "2026-12-21T22:53:40.489Z"
+ "v": 7,
+ "updated": "2026-12-21T22:54:08.967Z"
 }

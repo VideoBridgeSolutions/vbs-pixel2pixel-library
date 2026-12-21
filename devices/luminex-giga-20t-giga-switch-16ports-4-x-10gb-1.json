@@ -309,7 +309,7 @@
   "https://impact-even.com/userfiles/files/telechargement/informatique_reseau/luminex_gigacore20t_fiche.pdf",
   "https://manuals.plus/m/4c18edfc6408f89e7378ae936e8ee41b72a5376b1b00395eb01dc69472174c97"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : typ_w (no typical power consumption published), psu (single internal AC supply assumed; datasheet doesn't state a count; redundant input is PoE models only), exact panel location of the powerCON TRUE1 inlet (assumed rear), rack units (1U inferred from 44 mm height; the manufacturer doesn't state 'U' explicitly), depth: official page 204.1 mm vs preliminary sheet 216.95 mm",
  "defaultCfg": null,
  "family": "",
@@ -318,6 +318,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-21T22:33:17.181Z"
+ "v": 2,
+ "updated": "2026-12-21T22:55:09.608Z"
 }

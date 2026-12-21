@@ -212,7 +212,7 @@
   "https://acamericas.com/products/gigacore-16xt/",
   "https://www.ips.co.uk/trade-hire/lighting/control/luminex-gigacore-16xt-gigaswitch/"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "DISCONTINUED. 30 W max (non-PoE). Pre-Rev A units had 15 V DC backup + 48 V PoE backup inputs (Molex). Weight 3 kg (page also states 2.5 kg). 1U derived from 44 mm height. Port side front assumed from 'PoE on front ports'.\nIA — non confirmé : typ_w (Luminex only gives maximums: 30 W non-PoE, 180 W with PoE; no typical figure), IEC inlet type (C14 assumed; datasheet only says IEC inlet with fuse holder), Side (front or rear) of the serial RJ45 console port, Serial console signal type (RS232 assumed; datasheet says only serial RJ45 console), SFP cage side (rear per IPS reseller and manual layout; the Luminex spec table is ambiguous), RJ45 expansion port (appears in the spec sheet text but could not be assigned to the 16Xt, so left out), Backup DC inputs (Molex Micro-Fit 6-pin) are not available in the connector list, so they appear only in notes",
  "defaultCfg": null,
  "family": "",
@@ -221,6 +221,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 2,
- "updated": "2026-12-21T19:40:06.417Z"
+ "v": 3,
+ "updated": "2026-12-21T22:55:00.246Z"
 }

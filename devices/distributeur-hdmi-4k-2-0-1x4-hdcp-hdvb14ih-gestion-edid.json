@@ -114,7 +114,7 @@
   "https://www.firstshop.co.za/products/hdcvt-2-0-hdmi-splitter-hdv-b14ih-173020",
   "https://impact-even.com/produits/hdv-b14ih/"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : max_w (manual lists only 'Power Consumption 2W', not split into typical/max; 2W entered as typ_w), power_connector (external 5V/1A DC adapter jack; barrel connector type not stated and not in the allowed list; no AC inlet on the unit), port side (front/rear not confirmed in text of the manual), rack/u (desktop unit, not rack-mounted; no rack ears in datasheet, u set to 0)",
  "defaultCfg": null,
  "family": "",
@@ -123,6 +123,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 2,
- "updated": "2026-12-21T21:19:42.839Z"
+ "v": 3,
+ "updated": "2026-12-21T22:54:18.547Z"
 }

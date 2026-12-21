@@ -91,7 +91,7 @@
   "https://www.fullcompass.com/common/files/27776-KramerVM4UHDDatasheet.pdf",
   "https://www.spectratech.gr/Web/Kramer/pdf/VM-4UHD.pdf"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : Exact product identity (generic name 'Distributeur HDMI 1 x 4 / 4K Ultra HD'; Kramer VM-4UHD assumed), typ_w (typical power consumption not published), max_w (calculated from 5V DC 1.1A, not a stated wattage), Dimensions and weight (Kramer revisions conflict: 120x71.5x24.4 mm / 0.17 kg vs 187.5x115x25.4 mm / 0.3-0.4 kg), power_connector (DC barrel jack on external supply; not specified and not in the allowed list), Port side (front/rear) for HDMI in, HDMI out and USB, USB connector type, rack units (not rack-mounted; 0 used, optional RK-T2B adapter for 1U side-by-side)",
  "defaultCfg": null,
  "family": "",
@@ -100,6 +100,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-21T21:46:22.316Z"
+ "v": 2,
+ "updated": "2026-12-21T22:54:23.417Z"
 }
