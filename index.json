@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 50,
- "date": "2026-12-21T18:35:56.894Z",
- "count": 127,
+ "version": 51,
+ "date": "2026-12-21T18:42:07.417Z",
+ "count": 132,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -209,8 +209,8 @@
    "model": "E2 Gen 2",
    "category": "switcher",
    "file": "devices/barco-e2-gen2.json",
-   "hash": "6098c381",
-   "v": 13
+   "hash": "c4c309ad",
+   "v": 15
   },
   {
    "id": "barco-ex",
@@ -672,13 +672,22 @@
    "v": 1
   },
   {
+   "id": "card-mxxl6w47-e2-gen-2-2",
+   "brand": "Barco",
+   "model": "Tri-Combo",
+   "category": "card",
+   "file": "devices/card-mxxl6w47-e2-gen-2-2.json",
+   "hash": "9525bf6e",
+   "v": 1
+  },
+  {
    "id": "card-mxxlezdy97z",
    "brand": "Barco",
    "model": "HDMI 2.0",
    "category": "card",
    "file": "devices/card-mxxlezdy97z.json",
-   "hash": "2b1a2148",
-   "v": 1
+   "hash": "a29238f5",
+   "v": 2
   },
   {
    "id": "card-mxxlezdy97z-2",
@@ -708,12 +717,30 @@
    "v": 1
   },
   {
+   "id": "card-mxxlfvz3dwu-2",
+   "brand": "Barco",
+   "model": "DP 1.2",
+   "category": "card",
+   "file": "devices/card-mxxlfvz3dwu-2.json",
+   "hash": "52792687",
+   "v": 1
+  },
+  {
    "id": "card-mxxlg1cu19e",
    "brand": "Barco",
    "model": "HDMI 2.0",
    "category": "card",
    "file": "devices/card-mxxlg1cu19e.json",
    "hash": "6654fa0a",
+   "v": 1
+  },
+  {
+   "id": "card-mxxlg1cu19e-2",
+   "brand": "Barco",
+   "model": "HDMI 2.0",
+   "category": "card",
+   "file": "devices/card-mxxlg1cu19e-2.json",
+   "hash": "2ccd6e11",
    "v": 1
   },
   {
@@ -735,12 +762,30 @@
    "v": 1
   },
   {
+   "id": "card-mxxlga0vxkb-2",
+   "brand": "Barco",
+   "model": "HDMI 2.0",
+   "category": "card",
+   "file": "devices/card-mxxlga0vxkb-2.json",
+   "hash": "73afad98",
+   "v": 1
+  },
+  {
    "id": "card-mxxlghzn7ub",
    "brand": "Barco",
    "model": "Link Card",
    "category": "card",
    "file": "devices/card-mxxlghzn7ub.json",
    "hash": "79ecd44d",
+   "v": 1
+  },
+  {
+   "id": "card-mxxlghzn7ub-2",
+   "brand": "Barco",
+   "model": "Link Card",
+   "category": "card",
+   "file": "devices/card-mxxlghzn7ub-2.json",
+   "hash": "30893fb7",
    "v": 1
   },
   {
@@ -1149,5 +1194,5 @@
    "v": 2
   }
  ],
- "hash": "134b73b7"
+ "hash": "dbb78b61"
 }

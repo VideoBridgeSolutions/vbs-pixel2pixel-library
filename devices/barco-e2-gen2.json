@@ -90,7 +90,7 @@
  "slots": [
   {
    "id": "input-slot",
-   "type": "barco-input-dp",
+   "type": "barco",
    "label": "Link Slot",
    "count": 2,
    "def": null,
@@ -99,7 +99,7 @@
   },
   {
    "id": "output-slot",
-   "type": "barco-input-tricombo",
+   "type": "barco",
    "label": "Input slot",
    "count": 8,
    "def": null,
@@ -108,7 +108,7 @@
   },
   {
    "id": "output-mvr-slot",
-   "type": "barco-output-card",
+   "type": "barco",
    "label": "Output slot",
    "count": 3,
    "def": null,
@@ -117,7 +117,7 @@
   },
   {
    "id": "slot-4",
-   "type": "output-mvr-slot",
+   "type": "barco",
    "label": "Output/MVR slot",
    "count": 1,
    "def": null,
@@ -301,134 +301,6 @@
    "mode": "auto"
   },
   {
-   "id": "card-mxxlfvz3dwu",
-   "name": "DP 1.2",
-   "slot": "barco-input-tricombo",
-   "pools": [],
-   "ports": [
-    {
-     "group": "",
-     "label": "DP",
-     "count": 4,
-     "start": 1,
-     "signal": "dp12",
-     "connector": "dp",
-     "dir": "in",
-     "side": "rear",
-     "note": "",
-     "pool": "",
-     "optional": false,
-     "mirror": null,
-     "ord": null,
-     "shares": null
-    }
-   ],
-   "note": "copiée de catalogue",
-   "face": {
-    "items": [
-     {
-      "kind": "port",
-      "ref": "g0:0",
-      "x": 22.5,
-      "y": 29,
-      "rot": 270
-     },
-     {
-      "kind": "port",
-      "ref": "g0:1",
-      "x": 22.5,
-      "y": 54.5,
-      "rot": 270
-     },
-     {
-      "kind": "port",
-      "ref": "g0:2",
-      "x": 22.5,
-      "y": 80,
-      "rot": 270
-     },
-     {
-      "kind": "port",
-      "ref": "g0:3",
-      "x": 22.5,
-      "y": 105.5,
-      "rot": 270
-     }
-    ],
-    "guides": [],
-    "w": 34,
-    "h": 132.5
-   },
-   "mode": "auto"
-  },
-  {
-   "id": "card-mxxlg1cu19e",
-   "name": "HDMI 2.0",
-   "slot": "barco-output-card",
-   "pools": [
-    {
-     "id": "p1",
-     "label": "Entrées simultanées",
-     "max": 8
-    }
-   ],
-   "ports": [
-    {
-     "group": "",
-     "label": "HDMI",
-     "count": 4,
-     "start": 1,
-     "signal": "hdmi20",
-     "connector": "hdmi",
-     "dir": "in",
-     "side": "rear",
-     "note": "",
-     "pool": "p1",
-     "optional": false,
-     "mirror": null,
-     "ord": null,
-     "shares": null
-    }
-   ],
-   "note": "copiée de catalogue",
-   "face": {
-    "items": [
-     {
-      "kind": "port",
-      "ref": "g0:0",
-      "x": 21,
-      "y": 32.5,
-      "rot": 270
-     },
-     {
-      "kind": "port",
-      "ref": "g0:1",
-      "x": 21,
-      "y": 56.5,
-      "rot": 270
-     },
-     {
-      "kind": "port",
-      "ref": "g0:2",
-      "x": 21,
-      "y": 80.5,
-      "rot": 270
-     },
-     {
-      "kind": "port",
-      "ref": "g0:3",
-      "x": 21,
-      "y": 104.5,
-      "rot": 270
-     }
-    ],
-    "guides": [],
-    "w": 32,
-    "h": 132.5
-   },
-   "mode": "fixed"
-  },
-  {
    "id": "card-mxxlg5t9mqr",
    "name": "Tri-Combo",
    "slot": "barco-output-card",
@@ -531,233 +403,6 @@
     ],
     "guides": [],
     "w": 32,
-    "h": 132.5
-   },
-   "mode": "auto"
-  },
-  {
-   "id": "card-mxxlga0vxkb",
-   "name": "HDMI 2.0",
-   "slot": "output-mvr-slot",
-   "pools": [
-    {
-     "id": "p1",
-     "label": "Entrées simultanées",
-     "max": 8
-    }
-   ],
-   "ports": [
-    {
-     "group": "",
-     "label": "HDMI",
-     "count": 4,
-     "start": 1,
-     "signal": "hdmi20",
-     "connector": "hdmi",
-     "dir": "in",
-     "side": "rear",
-     "note": "",
-     "pool": "p1",
-     "optional": false,
-     "mirror": null,
-     "ord": null,
-     "shares": null
-    }
-   ],
-   "note": "copiée de catalogue",
-   "face": {
-    "items": [
-     {
-      "kind": "port",
-      "ref": "g0:0",
-      "x": 21,
-      "y": 32.5,
-      "rot": 270
-     },
-     {
-      "kind": "port",
-      "ref": "g0:1",
-      "x": 21,
-      "y": 56.5,
-      "rot": 270
-     },
-     {
-      "kind": "port",
-      "ref": "g0:2",
-      "x": 21,
-      "y": 80.5,
-      "rot": 270
-     },
-     {
-      "kind": "port",
-      "ref": "g0:3",
-      "x": 21,
-      "y": 104.5,
-      "rot": 270
-     }
-    ],
-    "guides": [],
-    "w": 32,
-    "h": 132.5
-   },
-   "mode": "fixed"
-  },
-  {
-   "id": "card-mxxlghzn7ub",
-   "name": "Link Card",
-   "slot": "barco-input-dp",
-   "pools": [
-    {
-     "id": "p1",
-     "label": "Entrées simultanées",
-     "max": 8
-    }
-   ],
-   "ports": [
-    {
-     "group": "",
-     "label": "CXP",
-     "count": 2,
-     "start": 1,
-     "signal": "fiber-video",
-     "connector": "qsfp-plus",
-     "dir": "io",
-     "side": "rear",
-     "note": "",
-     "pool": "p1",
-     "optional": false,
-     "mirror": null,
-     "ord": null,
-     "shares": null
-    }
-   ],
-   "note": "copiée de catalogue",
-   "face": {
-    "items": [
-     {
-      "kind": "port",
-      "ref": "g0:0",
-      "x": 19,
-      "y": 35.5,
-      "rot": 90
-     },
-     {
-      "kind": "port",
-      "ref": "g0:1",
-      "x": 19,
-      "y": 99,
-      "rot": 90
-     }
-    ],
-    "guides": [],
-    "w": 34,
-    "h": 132.5
-   },
-   "mode": "fixed"
-  },
-  {
-   "id": "card-mxxl6w47-e2-gen-2",
-   "name": "Tri-Combo",
-   "slot": "barco-input-tricombo",
-   "pools": [],
-   "ports": [
-    {
-     "group": "",
-     "label": "HDMI",
-     "count": 1,
-     "start": 1,
-     "signal": "hdmi20",
-     "connector": "hdmi",
-     "dir": "in",
-     "side": "rear",
-     "note": "",
-     "pool": "",
-     "optional": false,
-     "mirror": null,
-     "ord": null,
-     "shares": null
-    },
-    {
-     "group": "",
-     "label": "DP",
-     "count": 1,
-     "start": 1,
-     "signal": "dp12",
-     "connector": "dp",
-     "dir": "in",
-     "side": "rear",
-     "note": "",
-     "pool": "",
-     "optional": false,
-     "mirror": null,
-     "ord": null,
-     "shares": null
-    },
-    {
-     "group": "",
-     "label": "SDI",
-     "count": 4,
-     "start": 1,
-     "signal": "sdi3g",
-     "connector": "bnc",
-     "dir": "in",
-     "side": "rear",
-     "note": "",
-     "pool": "",
-     "optional": false,
-     "mirror": null,
-     "ord": null,
-     "shares": null
-    }
-   ],
-   "note": "",
-   "face": {
-    "items": [
-     {
-      "kind": "port",
-      "ref": "g1:0",
-      "x": 24,
-      "y": 25.5,
-      "rot": 270
-     },
-     {
-      "kind": "port",
-      "ref": "g0:0",
-      "x": 24,
-      "y": 51,
-      "rot": 270
-     },
-     {
-      "kind": "port",
-      "ref": "g2:0",
-      "x": 12,
-      "y": 72.5,
-      "rot": 0
-     },
-     {
-      "kind": "port",
-      "ref": "g2:1",
-      "x": 22,
-      "y": 87,
-      "rot": 0
-     },
-     {
-      "kind": "port",
-      "ref": "g2:2",
-      "x": 12,
-      "y": 101,
-      "rot": 0
-     },
-     {
-      "kind": "port",
-      "ref": "g2:3",
-      "x": 22,
-      "y": 116,
-      "rot": 0
-     }
-    ],
-    "guides": [],
-    "w": 34,
     "h": 132.5
    },
    "mode": "auto"
@@ -976,8 +621,8 @@
  "defaultCfg": {
   "cards": {
    "input-slot": [
-    "card-mxxlghzn7ub",
-    "card-mxxlghzn7ub"
+    "card-mxxlghzn7ub-2",
+    "card-mxxlghzn7ub-2"
    ],
    "output-slot": [
     "card-mxxlezdy97z",
@@ -990,12 +635,12 @@
     "card-mxxlf2u1f8d"
    ],
    "output-mvr-slot": [
-    "card-mxxlg1cu19e",
-    "card-mxxlg1cu19e",
-    "card-mxxlg5t9mqr"
+    "card-mxxlg1cu19e-2",
+    "card-mxxlg1cu19e-2",
+    "card-mxxl6w47-e2-gen-2-2"
    ],
    "slot-4": [
-    "card-mxxlga0vxkb"
+    "card-mxxlg1cu19e-2"
    ]
   },
   "act": {},
@@ -1007,6 +652,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 13,
- "updated": "2026-12-21T18:27:05.365Z"
+ "v": 15,
+ "updated": "2026-12-21T18:42:03.330Z"
 }

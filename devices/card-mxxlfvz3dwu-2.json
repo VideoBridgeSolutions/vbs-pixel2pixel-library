@@ -1,0 +1,96 @@
+{
+ "id": "card-mxxlfvz3dwu-2",
+ "brand": "Barco",
+ "model": "DP 1.2",
+ "category": "card",
+ "dims": {
+  "w": 34,
+  "h": 132.5,
+  "d": null,
+  "u": null,
+  "rack": null
+ },
+ "kg": null,
+ "form": null,
+ "mounts": [],
+ "power": {
+  "source": "mains",
+  "typW": null,
+  "maxW": null,
+  "psu": 1,
+  "redundant": false,
+  "connector": null
+ },
+ "ports": [
+  {
+   "group": "",
+   "label": "DP",
+   "count": 4,
+   "start": 1,
+   "signal": "dp12",
+   "connector": "dp",
+   "dir": "in",
+   "side": "rear",
+   "note": "",
+   "pool": "",
+   "optional": false,
+   "mirror": null,
+   "ord": null,
+   "shares": null
+  }
+ ],
+ "slots": [],
+ "cards": [],
+ "cardsFrom": null,
+ "cardOrder": [],
+ "front": {
+  "items": [
+   {
+    "kind": "port",
+    "ref": "g0:0",
+    "x": 22.5,
+    "y": 29,
+    "rot": 270
+   },
+   {
+    "kind": "port",
+    "ref": "g0:1",
+    "x": 22.5,
+    "y": 54.5,
+    "rot": 270
+   },
+   {
+    "kind": "port",
+    "ref": "g0:2",
+    "x": 22.5,
+    "y": 80,
+    "rot": 270
+   },
+   {
+    "kind": "port",
+    "ref": "g0:3",
+    "x": 22.5,
+    "y": 105.5,
+    "rot": 270
+   }
+  ],
+  "guides": []
+ },
+ "rear": null,
+ "model3d": null,
+ "mesh": null,
+ "pic": null,
+ "picFront": null,
+ "src": [],
+ "confidence": "partial",
+ "notes": "copiée de catalogue",
+ "defaultCfg": null,
+ "family": "barco",
+ "alsoFits": [],
+ "pools": [],
+ "cardDir": null,
+ "cardMode": "auto",
+ "author": "vbs",
+ "v": 1,
+ "updated": "2026-12-21T18:41:35.070Z"
+}
