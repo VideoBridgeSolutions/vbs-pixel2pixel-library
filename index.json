@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 95,
- "date": "2026-12-21T22:36:29.965Z",
- "count": 182,
+ "version": 96,
+ "date": "2026-12-21T22:39:06.970Z",
+ "count": 183,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -282,6 +282,15 @@
    "category": "converter",
    "file": "devices/blackmagic-micro-converter-sdi-to-hdmi-12g.json",
    "hash": "dfd4ae0b",
+   "v": 1
+  },
+  {
+   "id": "blackmagic-smartview-4k-g3-moniteur-rackable-6u-15-6-4k-12g-sdi-1",
+   "brand": "blackmagic",
+   "model": "SMARTVIEW/4K-G3 Moniteur rackable 6U 15.6” 4K 12G-SDI 1",
+   "category": "monitor",
+   "file": "devices/blackmagic-smartview-4k-g3-moniteur-rackable-6u-15-6-4k-12g-sdi-1.json",
+   "hash": "8f9df3eb",
    "v": 1
   },
   {
@@ -1644,5 +1653,5 @@
    "v": 2
   }
  ],
- "hash": "d2c9a91e"
+ "hash": "579c2ef9"
 }
