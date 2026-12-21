@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 105,
- "date": "2026-12-21T23:07:14.150Z",
- "count": 197,
+ "version": 106,
+ "date": "2026-12-21T23:08:41.648Z",
+ "count": 198,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -1275,6 +1275,15 @@
    "v": 7
   },
   {
+   "id": "generic-wifi-router",
+   "brand": "Générique",
+   "model": "Routeur / point d'accès Wi-Fi 6",
+   "category": "network",
+   "file": "devices/generic-wifi-router.json",
+   "hash": "27024e52",
+   "v": 7
+  },
+  {
    "id": "green-hippo-hippotizer-boreal-plus-mk2",
    "brand": "Green Hippo",
    "model": "Hippotizer Boreal+ MK2",
@@ -1779,5 +1788,5 @@
    "v": 2
   }
  ],
- "hash": "53adc6e6"
+ "hash": "ceb418c5"
 }
