@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 22,
- "date": "2026-12-21T15:25:33.067Z",
- "count": 113,
+ "version": 23,
+ "date": "2026-12-21T15:29:13.434Z",
+ "count": 114,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -309,6 +309,15 @@
    "category": "converter",
    "file": "devices/blackmagic-teranex-mini-ip-video-12g.json",
    "hash": "bd32e74a",
+   "v": 1
+  },
+  {
+   "id": "blackmagic-teranex-mini-quad-sdi-to-12g-sdi",
+   "brand": "blackmagic",
+   "model": "teranex mini Quad SDI to 12G SDI",
+   "category": "converter",
+   "file": "devices/blackmagic-teranex-mini-quad-sdi-to-12g-sdi.json",
+   "hash": "1a144836",
    "v": 1
   },
   {
@@ -1023,5 +1032,5 @@
    "v": 2
   }
  ],
- "hash": "c729b00b"
+ "hash": "2a53978f"
 }
