@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 28,
- "date": "2026-12-21T15:48:39.974Z",
+ "version": 29,
+ "date": "2026-12-21T15:50:32.532Z",
  "count": 115,
  "items": [
   {
@@ -398,8 +398,8 @@
    "model": "PD-63A Mk2 /GER-NL",
    "category": "distro",
    "file": "devices/briteq-pd-63a-mk2.json",
-   "hash": "1b44fdee",
-   "v": 1
+   "hash": "42a0b1ec",
+   "v": 2
   },
   {
    "id": "briteq-pd-63sh",
@@ -1041,5 +1041,5 @@
    "v": 2
   }
  ],
- "hash": "eb36155f"
+ "hash": "260b60ba"
 }
