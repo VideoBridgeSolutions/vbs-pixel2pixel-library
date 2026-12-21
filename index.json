@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 39,
- "date": "2026-12-21T16:39:40.246Z",
+ "version": 40,
+ "date": "2026-12-21T16:48:53.043Z",
  "count": 115,
  "items": [
   {
@@ -803,8 +803,8 @@
    "model": "HELIOS",
    "category": "led-processor",
    "file": "devices/megapixel-helios.json",
-   "hash": "eb9b59cc",
-   "v": 1
+   "hash": "2fcfdfed",
+   "v": 3
   },
   {
    "id": "netgear-8x-rj45",
@@ -875,8 +875,8 @@
    "model": "MX20",
    "category": "led-processor",
    "file": "devices/novastar-mx20.json",
-   "hash": "9195129e",
-   "v": 1
+   "hash": "84c9f038",
+   "v": 2
   },
   {
    "id": "novastar-mx30",
@@ -1041,5 +1041,5 @@
    "v": 2
   }
  ],
- "hash": "fbcf7969"
+ "hash": "c1da2813"
 }
