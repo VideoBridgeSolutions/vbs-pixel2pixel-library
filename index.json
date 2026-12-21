@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 24,
- "date": "2026-12-21T15:34:03.446Z",
- "count": 115,
+ "version": 25,
+ "date": "2026-12-21T15:37:01.142Z",
+ "count": 116,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -292,6 +292,15 @@
    "file": "devices/blackmagic-teranex-mini-audio-to-sdi-12g.json",
    "hash": "a2f8588e",
    "v": 2
+  },
+  {
+   "id": "blackmagic-teranex-mini-hdmi-to-optical-12g",
+   "brand": "blackmagic",
+   "model": "teranex mini HDMI to Optical 12G",
+   "category": "converter",
+   "file": "devices/blackmagic-teranex-mini-hdmi-to-optical-12g.json",
+   "hash": "f00b4026",
+   "v": 3
   },
   {
    "id": "blackmagic-teranex-mini-hdmi-to-sdi-12g",
@@ -1041,5 +1050,5 @@
    "v": 2
   }
  ],
- "hash": "9cb55014"
+ "hash": "d348b4"
 }
