@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 41,
- "date": "2026-12-21T17:09:42.592Z",
+ "version": 42,
+ "date": "2026-12-21T17:13:00.511Z",
  "count": 115,
  "items": [
   {
@@ -1028,8 +1028,8 @@
    "model": "V-160HD",
    "category": "switcher",
    "file": "devices/roland-v-160hd.json",
-   "hash": "b9f63c99",
-   "v": 1
+   "hash": "106f1246",
+   "v": 2
   },
   {
    "id": "vbs-nexus-2",
@@ -1041,5 +1041,5 @@
    "v": 2
   }
  ],
- "hash": "103d2a72"
+ "hash": "e9b41585"
 }
