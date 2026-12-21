@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 12,
- "date": "2026-12-21T13:31:24.913Z",
+ "version": 13,
+ "date": "2026-12-21T13:52:39.972Z",
  "count": 105,
  "items": [
   {
@@ -236,8 +236,8 @@
    "model": "ATEM 2 M/E Constellation HD",
    "category": "switcher",
    "file": "devices/blackmagic-atem-2me-constellation-hd.json",
-   "hash": "4cfb546b",
-   "v": 1
+   "hash": "9a3ed2af",
+   "v": 2
   },
   {
    "id": "blackmagic-atem-4me-constellation-4k",
@@ -951,5 +951,5 @@
    "v": 2
   }
  ],
- "hash": "ae6c2c91"
+ "hash": "f5f656c2"
 }
