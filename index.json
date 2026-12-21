@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 61,
- "date": "2026-12-21T20:34:18.303Z",
+ "version": 62,
+ "date": "2026-12-21T20:38:58.011Z",
  "count": 138,
  "items": [
   {
@@ -1064,8 +1064,8 @@
    "model": "MCTRL4K",
    "category": "led-processor",
    "file": "devices/novastar-mctrl4k.json",
-   "hash": "6d75417e",
-   "v": 1
+   "hash": "91e24e1",
+   "v": 2
   },
   {
    "id": "novastar-mx20",
@@ -1248,5 +1248,5 @@
    "v": 2
   }
  ],
- "hash": "833ba486"
+ "hash": "187337a"
 }
