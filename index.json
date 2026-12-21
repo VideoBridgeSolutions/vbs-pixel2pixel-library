@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 82,
- "date": "2026-12-21T21:44:11.140Z",
- "count": 160,
+ "version": 83,
+ "date": "2026-12-21T21:46:28.333Z",
+ "count": 161,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -1023,6 +1023,15 @@
    "v": 16
   },
   {
+   "id": "distributeur-hdmi-1-x-4-4k-ultra-hd",
+   "brand": "Distributeur",
+   "model": "HDMI 1 x 4 / 4K Ultra HD",
+   "category": "splitter",
+   "file": "devices/distributeur-hdmi-1-x-4-4k-ultra-hd.json",
+   "hash": "d87ba212",
+   "v": 1
+  },
+  {
    "id": "distributeur-hdmi-1-x-8-4k-ultra-hd",
    "brand": "Distributeur",
    "model": "HDMI 1 x 8 / 4K Ultra HD",
@@ -1446,5 +1455,5 @@
    "v": 2
   }
  ],
- "hash": "12ddc155"
+ "hash": "59726932"
 }
