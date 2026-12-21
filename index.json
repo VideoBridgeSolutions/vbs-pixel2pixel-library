@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 93,
- "date": "2026-12-21T22:29:38.899Z",
- "count": 179,
+ "version": 94,
+ "date": "2026-12-21T22:33:21.437Z",
+ "count": 181,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -1176,6 +1176,24 @@
    "v": 2
   },
   {
+   "id": "kvm-hdmi-ext-ip-avaccess-kvm-extender-hdmi-4k-ip-1-5",
+   "brand": "KVM-HDMI/EXT-IP",
+   "model": "AVACCESS KVM Extender HDMI 4K - IP 1.5",
+   "category": "extender",
+   "file": "devices/kvm-hdmi-ext-ip-avaccess-kvm-extender-hdmi-4k-ip-1-5.json",
+   "hash": "ae739851",
+   "v": 1
+  },
+  {
+   "id": "luminex-giga-20t-giga-switch-16ports-4-x-10gb-1",
+   "brand": "Luminex",
+   "model": "GIGA-20T Giga switch 16ports + 4 x 10Gb 1",
+   "category": "network",
+   "file": "devices/luminex-giga-20t-giga-switch-16ports-4-x-10gb-1.json",
+   "hash": "136a4831",
+   "v": 1
+  },
+  {
    "id": "luminex-gigacore-16xt",
    "brand": "Luminex",
    "model": "GigaCore 16Xt",
@@ -1617,5 +1635,5 @@
    "v": 2
   }
  ],
- "hash": "9ac03bf7"
+ "hash": "342db0b7"
 }
