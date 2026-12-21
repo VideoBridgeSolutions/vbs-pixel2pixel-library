@@ -2,7 +2,7 @@
  "format": "p2p-gear",
  "schema": 1,
  "version": 41,
- "date": "2026-12-21T17:08:24.999Z",
+ "date": "2026-12-21T17:09:42.592Z",
  "count": 115,
  "items": [
   {
@@ -947,8 +947,8 @@
    "model": "U5",
    "category": "misc",
    "file": "devices/pixelhue-u5.json",
-   "hash": "fd989982",
-   "v": 1
+   "hash": "47383ab0",
+   "v": 3
   },
   {
    "id": "power-distros-md125-120rcd",
@@ -1041,5 +1041,5 @@
    "v": 2
   }
  ],
- "hash": "f02aa445"
+ "hash": "103d2a72"
 }
