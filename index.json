@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 43,
- "date": "2026-12-21T17:27:13.861Z",
+ "version": 44,
+ "date": "2026-12-21T17:29:03.616Z",
  "count": 115,
  "items": [
   {
@@ -929,8 +929,8 @@
    "model": "P80",
    "category": "switcher",
    "file": "devices/pixelhue-p80.json",
-   "hash": "e2c9fcbe",
-   "v": 18
+   "hash": "80b1821",
+   "v": 20
   },
   {
    "id": "pixelhue-q8",
@@ -1041,5 +1041,5 @@
    "v": 2
   }
  ],
- "hash": "522fd7eb"
+ "hash": "30ed56ae"
 }
