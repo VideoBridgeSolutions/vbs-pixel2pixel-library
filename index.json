@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 42,
- "date": "2026-12-21T17:13:00.511Z",
+ "version": 43,
+ "date": "2026-12-21T17:27:13.861Z",
  "count": 115,
  "items": [
   {
@@ -200,8 +200,8 @@
    "model": "PIXERA two Gen.2",
    "category": "media-server",
    "file": "devices/avstumpfl-pixera-two-gen2.json",
-   "hash": "431b030b",
-   "v": 4
+   "hash": "cb5bb2c9",
+   "v": 5
   },
   {
    "id": "barco-e2-gen2",
@@ -929,8 +929,8 @@
    "model": "P80",
    "category": "switcher",
    "file": "devices/pixelhue-p80.json",
-   "hash": "8eaf45ed",
-   "v": 8
+   "hash": "e2c9fcbe",
+   "v": 18
   },
   {
    "id": "pixelhue-q8",
@@ -1041,5 +1041,5 @@
    "v": 2
   }
  ],
- "hash": "e9b41585"
+ "hash": "522fd7eb"
 }

@@ -25,7 +25,7 @@
   {
    "group": "Inputs",
    "label": "In HDMI",
-   "count": 8,
+   "count": 2,
    "start": 1,
    "signal": "hdmi20",
    "connector": "hdmi",
@@ -35,30 +35,14 @@
    "pool": "",
    "optional": false,
    "mirror": null,
-   "ord": null,
-   "shares": null
-  },
-  {
-   "group": "Inputs",
-   "label": "In DP",
-   "count": 4,
-   "start": 1,
-   "signal": "dp12",
-   "connector": "dp",
-   "dir": "in",
-   "side": "rear",
-   "note": "",
-   "pool": "",
-   "optional": false,
-   "mirror": null,
-   "ord": null,
+   "ord": 0,
    "shares": null
   },
   {
    "group": "Inputs",
    "label": "In SDI",
-   "count": 4,
-   "start": 1,
+   "count": 2,
+   "start": 5,
    "signal": "sdi12g",
    "connector": "bnc",
    "dir": "in",
@@ -67,7 +51,7 @@
    "pool": "",
    "optional": false,
    "mirror": null,
-   "ord": null,
+   "ord": 3,
    "shares": null
   },
   {
@@ -83,7 +67,7 @@
    "pool": "",
    "optional": false,
    "mirror": null,
-   "ord": null,
+   "ord": 8,
    "shares": null
   },
   {
@@ -99,7 +83,7 @@
    "pool": "",
    "optional": false,
    "mirror": null,
-   "ord": null,
+   "ord": 9,
    "shares": null
   },
   {
@@ -115,7 +99,7 @@
    "pool": "",
    "optional": false,
    "mirror": null,
-   "ord": null,
+   "ord": 10,
    "shares": null
   },
   {
@@ -131,7 +115,7 @@
    "pool": "",
    "optional": false,
    "mirror": null,
-   "ord": null,
+   "ord": 11,
    "shares": null
   },
   {
@@ -147,7 +131,7 @@
    "pool": "",
    "optional": false,
    "mirror": null,
-   "ord": null,
+   "ord": 12,
    "shares": null
   },
   {
@@ -163,7 +147,7 @@
    "pool": "",
    "optional": false,
    "mirror": null,
-   "ord": null,
+   "ord": 13,
    "shares": null
   },
   {
@@ -179,7 +163,7 @@
    "pool": "",
    "optional": false,
    "mirror": null,
-   "ord": null,
+   "ord": 14,
    "shares": null
   },
   {
@@ -195,7 +179,7 @@
    "pool": "",
    "optional": false,
    "mirror": null,
-   "ord": null,
+   "ord": 15,
    "shares": null
   },
   {
@@ -211,7 +195,7 @@
    "pool": "",
    "optional": false,
    "mirror": null,
-   "ord": null,
+   "ord": 16,
    "shares": null
   },
   {
@@ -227,7 +211,7 @@
    "pool": "",
    "optional": false,
    "mirror": null,
-   "ord": null,
+   "ord": 17,
    "shares": null
   },
   {
@@ -243,7 +227,7 @@
    "pool": "",
    "optional": false,
    "mirror": null,
-   "ord": null,
+   "ord": 18,
    "shares": null
   },
   {
@@ -259,7 +243,7 @@
    "pool": "",
    "optional": false,
    "mirror": null,
-   "ord": null,
+   "ord": 19,
    "shares": null
   },
   {
@@ -275,7 +259,103 @@
    "pool": "",
    "optional": false,
    "mirror": null,
-   "ord": null,
+   "ord": 20,
+   "shares": null
+  },
+  {
+   "group": "Inputs",
+   "label": "Combo HDMI",
+   "count": 1,
+   "start": 3,
+   "signal": "hdmi20",
+   "connector": "hdmi",
+   "dir": "in",
+   "side": "rear",
+   "note": "",
+   "pool": "p1",
+   "optional": false,
+   "mirror": null,
+   "ord": 1,
+   "shares": null
+  },
+  {
+   "group": "Inputs",
+   "label": "Combo DP 1.4",
+   "count": 1,
+   "start": 4,
+   "signal": "dp14",
+   "connector": "dp",
+   "dir": "io",
+   "side": "rear",
+   "note": "",
+   "pool": "p1",
+   "optional": false,
+   "mirror": null,
+   "ord": 2,
+   "shares": null
+  },
+  {
+   "group": "Inputs",
+   "label": "In HDMI",
+   "count": 2,
+   "start": 1,
+   "signal": "hdmi20",
+   "connector": "hdmi",
+   "dir": "in",
+   "side": "rear",
+   "note": "",
+   "pool": "",
+   "optional": false,
+   "mirror": null,
+   "ord": 4,
+   "shares": null
+  },
+  {
+   "group": "Inputs",
+   "label": "Combo HDMI",
+   "count": 1,
+   "start": 3,
+   "signal": "hdmi20",
+   "connector": "hdmi",
+   "dir": "in",
+   "side": "rear",
+   "note": "",
+   "pool": "p2",
+   "optional": false,
+   "mirror": null,
+   "ord": 5,
+   "shares": null
+  },
+  {
+   "group": "Inputs",
+   "label": "Combo DP 1.4",
+   "count": 1,
+   "start": 4,
+   "signal": "dp14",
+   "connector": "dp",
+   "dir": "io",
+   "side": "rear",
+   "note": "",
+   "pool": "p2",
+   "optional": false,
+   "mirror": null,
+   "ord": 6,
+   "shares": null
+  },
+  {
+   "group": "Inputs",
+   "label": "In SDI",
+   "count": 2,
+   "start": 5,
+   "signal": "sdi12g",
+   "connector": "bnc",
+   "dir": "in",
+   "side": "rear",
+   "note": "",
+   "pool": "",
+   "optional": false,
+   "mirror": null,
+   "ord": 7,
    "shares": null
   }
  ],
@@ -308,8 +388,13 @@
     },
     {
      "id": "p3",
-     "label": "Combo 3-4",
-     "max": 2
+     "label": "Combo 3",
+     "max": 1
+    },
+    {
+     "id": "p4",
+     "label": "Combo 4",
+     "max": 1
     }
    ],
    "ports": [
@@ -331,8 +416,8 @@
     },
     {
      "group": "",
-     "label": "HDMI 3-4",
-     "count": 2,
+     "label": "HDMI 3",
+     "count": 1,
      "start": 2,
      "signal": "hdmi20",
      "connector": "hdmi",
@@ -347,8 +432,8 @@
     },
     {
      "group": "",
-     "label": "DP 3-4",
-     "count": 2,
+     "label": "DP 3",
+     "count": 1,
      "start": 3,
      "signal": "dp14",
      "connector": "dp",
@@ -374,7 +459,39 @@
      "pool": "",
      "optional": false,
      "mirror": null,
+     "ord": 5,
+     "shares": null
+    },
+    {
+     "group": "",
+     "label": "HDMI 4",
+     "count": 1,
+     "start": 3,
+     "signal": "hdmi20",
+     "connector": "hdmi",
+     "dir": "in",
+     "side": "rear",
+     "note": "",
+     "pool": "p4",
+     "optional": false,
+     "mirror": null,
      "ord": 3,
+     "shares": null
+    },
+    {
+     "group": "",
+     "label": "DP 4",
+     "count": 1,
+     "start": 4,
+     "signal": "dp14",
+     "connector": "dp",
+     "dir": "in",
+     "side": "rear",
+     "note": "",
+     "pool": "p4",
+     "optional": false,
+     "mirror": null,
+     "ord": 4,
      "shares": null
     }
    ],
@@ -884,10 +1001,21 @@
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],
- "pools": [],
+ "pools": [
+  {
+   "id": "p1",
+   "label": "Combo A",
+   "max": 1
+  },
+  {
+   "id": "p2",
+   "label": "Combo B",
+   "max": 1
+  }
+ ],
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 8,
- "updated": "2026-12-21T17:08:21.859Z"
+ "v": 18,
+ "updated": "2026-12-21T17:27:10.442Z"
 }

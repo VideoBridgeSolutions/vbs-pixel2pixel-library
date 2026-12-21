@@ -311,7 +311,7 @@
   "https://pixera.one/en/hardware/media-servers-1/pixera-two-gen2/"
  ],
  "confidence": "verified",
- "notes": "Art. PX2-2-G2 / PX2-4-G2. Rack U derived from 88.9 mm height. Max with handles 484x493 mm. PSU count/connector/typical power not stated (peak 800 W). Slot count not stated.\nIA — non confirmé : typ_w (no typical power given; only 800 W peak), power_connector (inlet type not stated in the datasheet), psu count (sheet says 'redundant power supply'; 2 modules is inferred, not stated as a number), rear/front location of the DP video outputs, network, IPMI and optional ports (only USB locations are stated), connector type for 2x 10Gbps network and IPMI LAN (RJ45/SFP+ not specified), optional ports not listed as fixed: GUI mDP outputs, Genlock, HDMI 2.0 input, SDI input (counts and connectors not specified), RS232 (listed on Gen.1 sheet, absent on Gen.2 sheet)",
+ "notes": "Art. PX2-2-G2 / PX2-4-G2. Rack U derived from 88.9 mm height. Max with handles 484x493 mm. PSU count/connector/typical power not stated (peak 800 W). Slot count not stated.\nIA — non confirmé : typ_w (no typical power given; only 800 W peak), power_connector (inlet type not stated in the datasheet), psu count (sheet says 'redundant power supply'; 2 modules is inferred, not stated as a number), rear/front location of the DP video outputs, network, IPMI and optional ports (only USB locations are stated), connector type for 2x 10Gbps network and IPMI LAN (RJ45/SFP+ not specified), optional ports not listed as fixed: GUI mDP outputs, Genlock, HDMI 2.0 input, SDI input (counts and connectors not specified), RS232 (listed on Gen.1 sheet, absent on Gen.2 sheet)\nIA — non confirmé : typ_w (no typical power consumption published; only peak 800 W and heat dissipation figures), power_connector (inlet connector type not stated in the datasheet), psu (datasheet says 'redundant power supply'; I set 2, but the exact module count is not stated), port sides for DP outputs, network and IPMI (front/rear not specified), connector types for USB (assumed USB-A), 10G network (RJ45 vs SFP+ not stated) and IPMI LAN (assumed RJ45), IPMI LAN speed (not stated), optional ports not listed: HDMI 2.0 in, 3G/12G-SDI in/out, GUI mDP outputs, genlock/framelock connectors (counts and connectors depend on configuration), RS232 (listed on the 2018 first-generation datasheet only, not on the Gen.2 sheet)",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],
@@ -319,6 +319,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 4,
- "updated": "2026-11-05T07:58:44.128Z"
+ "v": 5,
+ "updated": "2026-12-21T17:14:23.060Z"
 }
