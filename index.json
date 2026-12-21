@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 98,
- "date": "2026-12-21T22:46:20.829Z",
- "count": 185,
+ "version": 99,
+ "date": "2026-12-21T22:47:39.896Z",
+ "count": 187,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -220,6 +220,24 @@
    "file": "devices/avstumpfl-pixera-two-gen2.json",
    "hash": "cb5bb2c9",
    "v": 5
+  },
+  {
+   "id": "aw-rp150-panasonic-remote-panel-pour-ptz-panasonic-1",
+   "brand": "AW-RP150",
+   "model": "PANASONIC Remote Panel pour PTZ Panasonic 1",
+   "category": "control",
+   "file": "devices/aw-rp150-panasonic-remote-panel-pour-ptz-panasonic-1.json",
+   "hash": "d9644f68",
+   "v": 1
+  },
+  {
+   "id": "aw-ue160-panasonic-camera-tourelle-ptz-4k-3",
+   "brand": "AW-UE160",
+   "model": "PANASONIC Caméra tourelle PTZ 4K 3",
+   "category": "camera",
+   "file": "devices/aw-ue160-panasonic-camera-tourelle-ptz-4k-3.json",
+   "hash": "b9a357c0",
+   "v": 1
   },
   {
    "id": "barco-e2-gen2",
@@ -1671,5 +1689,5 @@
    "v": 2
   }
  ],
- "hash": "fb7889db"
+ "hash": "7277cb56"
 }
