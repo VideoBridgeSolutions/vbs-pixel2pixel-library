@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 25,
- "date": "2026-12-21T15:37:01.142Z",
- "count": 116,
+ "version": 26,
+ "date": "2026-12-21T15:42:03.864Z",
+ "count": 115,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -294,15 +294,6 @@
    "v": 2
   },
   {
-   "id": "blackmagic-teranex-mini-hdmi-to-optical-12g",
-   "brand": "blackmagic",
-   "model": "teranex mini HDMI to Optical 12G",
-   "category": "converter",
-   "file": "devices/blackmagic-teranex-mini-hdmi-to-optical-12g.json",
-   "hash": "f00b4026",
-   "v": 3
-  },
-  {
    "id": "blackmagic-teranex-mini-hdmi-to-sdi-12g",
    "brand": "blackmagic",
    "model": "teranex mini HDMI to SDI 12G",
@@ -380,8 +371,8 @@
    "model": "Videohub 20x20 12G",
    "category": "matrix",
    "file": "devices/blackmagic-videohub-20x20-12g.json",
-   "hash": "318ebe98",
-   "v": 1
+   "hash": "61e76c3",
+   "v": 2
   },
   {
    "id": "blackmagic-videohub-40x40-12g",
@@ -1050,5 +1041,5 @@
    "v": 2
   }
  ],
- "hash": "d348b4"
+ "hash": "58a5a4f0"
 }
