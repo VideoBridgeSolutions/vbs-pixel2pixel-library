@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 10,
- "date": "2026-12-21T13:15:30.649Z",
- "count": 103,
+ "version": 11,
+ "date": "2026-12-21T13:26:10.328Z",
+ "count": 104,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -555,6 +555,15 @@
    "v": 2
   },
   {
+   "id": "carte-son-fohn-a-1-live",
+   "brand": "carte",
+   "model": "son fohn A-1 live",
+   "category": "audio",
+   "file": "devices/carte-son-fohn-a-1-live.json",
+   "hash": "88e11233",
+   "v": 1
+  },
+  {
    "id": "christie-spyder-x80",
    "brand": "Christie",
    "model": "Spyder X80",
@@ -933,5 +942,5 @@
    "v": 2
   }
  ],
- "hash": "55c8936"
+ "hash": "b59f3453"
 }
