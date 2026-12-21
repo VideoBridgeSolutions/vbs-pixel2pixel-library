@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 16,
- "date": "2026-12-21T14:33:36.567Z",
+ "version": 17,
+ "date": "2026-12-21T14:37:33.493Z",
  "count": 107,
  "items": [
   {
@@ -281,8 +281,8 @@
    "model": "teranex mini SDI to Audio 12G",
    "category": "converter",
    "file": "devices/blackmagic-teranex-mini-sdi-to-audio-12g.json",
-   "hash": "9a5be7b1",
-   "v": 1
+   "hash": "39c6bf8",
+   "v": 2
   },
   {
    "id": "blackmagic-teranex-mini-sdi-to-hdmi-12g",
@@ -969,5 +969,5 @@
    "v": 2
   }
  ],
- "hash": "31a72a4c"
+ "hash": "70b60c69"
 }
