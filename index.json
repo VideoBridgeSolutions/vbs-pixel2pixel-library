@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 30,
- "date": "2026-12-21T15:53:17.604Z",
+ "version": 31,
+ "date": "2026-12-21T15:57:16.815Z",
  "count": 115,
  "items": [
   {
@@ -416,8 +416,8 @@
    "model": "Tessera S8",
    "category": "led-processor",
    "file": "devices/brompton-tessera-s8.json",
-   "hash": "d4d38525",
-   "v": 1
+   "hash": "7dd4dd8a",
+   "v": 2
   },
   {
    "id": "brompton-tessera-sx40",
@@ -1041,5 +1041,5 @@
    "v": 2
   }
  ],
- "hash": "686aad32"
+ "hash": "466d1c49"
 }
