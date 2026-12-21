@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 11,
- "date": "2026-12-21T13:26:10.328Z",
- "count": 104,
+ "version": 12,
+ "date": "2026-12-21T13:31:24.913Z",
+ "count": 105,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -555,6 +555,15 @@
    "v": 2
   },
   {
+   "id": "carte-son-extern-scarlett-4-in-xlr-4-out",
+   "brand": "carte",
+   "model": "son extern Scarlett 4 IN-XLR 4 OUT",
+   "category": "audio",
+   "file": "devices/carte-son-extern-scarlett-4-in-xlr-4-out.json",
+   "hash": "931e76f9",
+   "v": 1
+  },
+  {
    "id": "carte-son-fohn-a-1-live",
    "brand": "carte",
    "model": "son fohn A-1 live",
@@ -942,5 +951,5 @@
    "v": 2
   }
  ],
- "hash": "b59f3453"
+ "hash": "ae6c2c91"
 }
