@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 45,
- "date": "2026-12-21T17:36:40.694Z",
- "count": 115,
+ "version": 46,
+ "date": "2026-12-21T17:46:00.621Z",
+ "count": 116,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -924,6 +924,15 @@
    "v": 6
   },
   {
+   "id": "pixelhue-p20-ds",
+   "brand": "Pixelhue",
+   "model": "P20-DS",
+   "category": "switcher",
+   "file": "devices/pixelhue-p20-ds.json",
+   "hash": "522fa72c",
+   "v": 2
+  },
+  {
    "id": "pixelhue-p80",
    "brand": "Pixelhue",
    "model": "P80",
@@ -1041,5 +1050,5 @@
    "v": 2
   }
  ],
- "hash": "61502be4"
+ "hash": "df754912"
 }
