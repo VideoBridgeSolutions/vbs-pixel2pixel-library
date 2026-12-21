@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 53,
- "date": "2026-12-21T18:58:36.114Z",
+ "version": 54,
+ "date": "2026-12-21T19:11:14.432Z",
  "count": 134,
  "items": [
   {
@@ -425,8 +425,8 @@
    "model": "Tessera SX40",
    "category": "led-processor",
    "file": "devices/brompton-tessera-sx40.json",
-   "hash": "8e116d26",
-   "v": 1
+   "hash": "1b95259c",
+   "v": 3
   },
   {
    "id": "brompton-tessera-t1",
@@ -1212,5 +1212,5 @@
    "v": 2
   }
  ],
- "hash": "f7f871ab"
+ "hash": "b291d52a"
 }
