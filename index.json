@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 88,
- "date": "2026-12-21T22:19:36.221Z",
- "count": 168,
+ "version": 89,
+ "date": "2026-12-21T22:22:36.442Z",
+ "count": 169,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -933,6 +933,15 @@
    "v": 1
   },
   {
+   "id": "carte-son-extern-scarlett-4-in-xlr-4-out-jac-usb-c-48v-mac-ou-pc",
+   "brand": "carte",
+   "model": "son extern Scarlett 4 IN-XLR 4 OUT-JAC USB-C/+48V/Mac ou PC",
+   "category": "audio",
+   "file": "devices/carte-son-extern-scarlett-4-in-xlr-4-out-jac-usb-c-48v-mac-ou-pc.json",
+   "hash": "81e21c",
+   "v": 1
+  },
+  {
    "id": "carte-son-externe-a-1-live-fohhn-usb-xlr-symetrique",
    "brand": "carte",
    "model": "son externe A-1 Live Fohhn USB /XLR Symétrique",
@@ -1518,5 +1527,5 @@
    "v": 2
   }
  ],
- "hash": "24395c73"
+ "hash": "d11ca3d1"
 }
