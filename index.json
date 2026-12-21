@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 69,
- "date": "2026-12-21T21:10:57.163Z",
+ "version": 70,
+ "date": "2026-12-21T21:12:41.432Z",
  "count": 145,
  "items": [
   {
@@ -992,8 +992,8 @@
    "model": "rx III",
    "category": "media-server",
    "file": "devices/disguise-rx-iii.json",
-   "hash": "db92f71d",
-   "v": 5
+   "hash": "ae2d4838",
+   "v": 6
   },
   {
    "id": "disguise-vx-4plus",
@@ -1311,5 +1311,5 @@
    "v": 2
   }
  ],
- "hash": "fd04b4f6"
+ "hash": "d0c9d912"
 }

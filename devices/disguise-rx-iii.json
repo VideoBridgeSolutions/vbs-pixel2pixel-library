@@ -17,9 +17,9 @@
   "source": "mains",
   "typW": null,
   "maxW": 539,
-  "psu": 2,
+  "psu": 1,
   "redundant": false,
-  "connector": "iec-c14"
+  "connector": "powercon-true1"
  },
  "ports": [
   {
@@ -122,58 +122,65 @@
    {
     "kind": "port",
     "ref": "g2:0",
-    "x": 184,
-    "y": 72.5,
+    "x": 170.5,
+    "y": 67,
     "rot": 0
    },
    {
     "kind": "port",
     "ref": "g2:1",
-    "x": 213.5,
-    "y": 72.5,
+    "x": 196,
+    "y": 67,
     "rot": 0
    },
    {
     "kind": "port",
     "ref": "g1:0",
-    "x": 243,
-    "y": 72.5,
+    "x": 222.5,
+    "y": 67,
     "rot": 0
    },
    {
     "kind": "port",
     "ref": "g3:0",
-    "x": 277,
-    "y": 72.5,
+    "x": 255.5,
+    "y": 67,
     "rot": 0
    },
    {
     "kind": "port",
     "ref": "g3:1",
-    "x": 297.5,
-    "y": 72.5,
+    "x": 273.5,
+    "y": 67,
     "rot": 0
    },
    {
     "kind": "port",
     "ref": "g4:0",
-    "x": 401.5,
-    "y": 61.5,
+    "x": 369.5,
+    "y": 59,
     "rot": 0
    },
    {
     "kind": "port",
     "ref": "g4:1",
-    "x": 401.5,
-    "y": 72.5,
+    "x": 369.5,
+    "y": 73.5,
     "rot": 0
    },
    {
     "kind": "port",
     "ref": "g0:0",
-    "x": 424,
+    "x": 396,
     "y": 67,
-    "rot": 90
+    "rot": 270
+   },
+   {
+    "kind": "port",
+    "ref": "pw:0",
+    "x": 44,
+    "y": 67,
+    "rot": 0
    }
   ],
   "guides": []
@@ -193,10 +200,14 @@
  "picFront": null,
  "src": [
   "https://www.disguise.one/sites/default/files/2023-11/Product_Disguise%20RX%20II%20Spec%20Sheet.pdf",
-  "https://disguise.one/media/6956/rx_ii_specsheet_q3_2021.pdf"
+  "https://disguise.one/media/6956/rx_ii_specsheet_q3_2021.pdf",
+  "https://www.disguise.one/sites/default/files/2024-05/RX%20III%20spec%20sheet.pdf",
+  "https://www.disguise.one/en/products/rx-iii",
+  "https://www.disguise.one/sites/default/files/2024-05/RX%20III%20architectural%20spec.pdf",
+  "https://www.bhphotovideo.com/c/product/1829037-REG/disguise_d_610003_rx_iii.html"
  ],
  "confidence": "verified",
- "notes": "2023 sheet: 539 W consumption, 20.5 kg, 'IEC' inlet with two cables bundled; 2021 sheet: 2000 W CRPS PSU rating, 32 kg, two IEC inlets in rear diagram (psu=2, redundancy not stated; C14 assumed). No genlock listed. Rack depth with slides 914.6 mm. GPU RTX A6000.",
+ "notes": "2023 sheet: 539 W consumption, 20.5 kg, 'IEC' inlet with two cables bundled; 2021 sheet: 2000 W CRPS PSU rating, 32 kg, two IEC inlets in rear diagram (psu=2, redundancy not stated; C14 assumed). No genlock listed. Rack depth with slides 914.6 mm. GPU RTX A6000.\nIA — non confirmé : typ_w (no typical power figure published; only 537W peak), psu (number of power supplies not stated in the sources found), port side (front/rear) for every port group, RJ45 connector type for the 10GbE ports (assumed), USB-A port count and USB version (from retailer B&H, not the manufacturer), weight (disguise documents conflict: 11.5 kg vs 10.5 kg; 11.5 kg used from the spec sheet), number of power inlets (only the connector type, powerCON True1, is stated)",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],
@@ -204,6 +215,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 5,
- "updated": "2026-11-04T21:04:37.768Z"
+ "v": 6,
+ "updated": "2026-12-21T21:12:38.041Z"
 }
