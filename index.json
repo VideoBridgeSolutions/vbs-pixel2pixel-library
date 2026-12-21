@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 17,
- "date": "2026-12-21T14:37:33.493Z",
- "count": 107,
+ "version": 18,
+ "date": "2026-12-21T15:13:16.591Z",
+ "count": 108,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -273,6 +273,15 @@
    "category": "misc",
    "file": "devices/blackmagic-teranex-mini-sdi-ditribution-12g.json",
    "hash": "bf93e893",
+   "v": 1
+  },
+  {
+   "id": "blackmagic-teranex-mini-sdi-ditribution-12g-2",
+   "brand": "blackmagic",
+   "model": "teranex mini SDI ditribution 12G",
+   "category": "distro",
+   "file": "devices/blackmagic-teranex-mini-sdi-ditribution-12g-2.json",
+   "hash": "ba0b0f1",
    "v": 1
   },
   {
@@ -969,5 +978,5 @@
    "v": 2
   }
  ],
- "hash": "70b60c69"
+ "hash": "95429995"
 }
