@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 32,
- "date": "2026-12-21T16:01:36.276Z",
+ "version": 33,
+ "date": "2026-12-21T16:05:33.169Z",
  "count": 115,
  "items": [
   {
@@ -443,8 +443,8 @@
    "model": "Tessera XD 10G",
    "category": "converter",
    "file": "devices/brompton-tessera-xd-10g.json",
-   "hash": "1832966b",
-   "v": 1
+   "hash": "a8f2379e",
+   "v": 3
   },
   {
    "id": "card-mw2nfg44",
@@ -1041,5 +1041,5 @@
    "v": 2
   }
  ],
- "hash": "fdeee930"
+ "hash": "325bc04a"
 }
