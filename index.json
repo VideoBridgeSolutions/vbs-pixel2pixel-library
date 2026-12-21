@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 91,
- "date": "2026-12-21T22:25:14.746Z",
- "count": 174,
+ "version": 92,
+ "date": "2026-12-21T22:28:00.889Z",
+ "count": 177,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -301,6 +301,15 @@
    "file": "devices/blackmagic-teranex-mini-audio-to-sdi-12g.json",
    "hash": "a2f8588e",
    "v": 2
+  },
+  {
+   "id": "blackmagic-teranex-mini-hdmi-to-optical-12g",
+   "brand": "blackmagic",
+   "model": "teranex mini HDMI to Optical 12G",
+   "category": "converter",
+   "file": "devices/blackmagic-teranex-mini-hdmi-to-optical-12g.json",
+   "hash": "f3b7cc99",
+   "v": 1
   },
   {
    "id": "blackmagic-teranex-mini-hdmi-to-sdi-12g",
@@ -1212,6 +1221,24 @@
    "v": 1
   },
   {
+   "id": "moniteur-55-led-samsung-qm55c-16-9-4k-138-cm-dalle-mate-3-x-hdmi",
+   "brand": "Moniteur",
+   "model": "55\" Led Samsung QM55C 16:9 4K 138 cm Dalle Mate / 3 x HDMI",
+   "category": "monitor",
+   "file": "devices/moniteur-55-led-samsung-qm55c-16-9-4k-138-cm-dalle-mate-3-x-hdmi.json",
+   "hash": "895954d2",
+   "v": 1
+  },
+  {
+   "id": "moniteur-55-sans-bord",
+   "brand": "Moniteur",
+   "model": "55'' sans bord",
+   "category": "monitor",
+   "file": "devices/moniteur-55-sans-bord.json",
+   "hash": "591e5fae",
+   "v": 1
+  },
+  {
    "id": "moniteur-65-qled-samsung-16-9-4k-3840x2160-hdmi-usb",
    "brand": "Moniteur",
    "model": "65\" QLED Samsung 16:9 4K 3840x2160 HDMI, USB",
@@ -1572,5 +1599,5 @@
    "v": 2
   }
  ],
- "hash": "e08a2cb3"
+ "hash": "b2506016"
 }
