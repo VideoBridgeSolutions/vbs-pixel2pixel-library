@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 75,
- "date": "2026-12-21T21:25:47.562Z",
- "count": 152,
+ "version": 76,
+ "date": "2026-12-21T21:29:46.690Z",
+ "count": 153,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -1347,6 +1347,15 @@
    "v": 4
   },
   {
+   "id": "qlab-4k-imac-24-4-5k-m1-16-coeurs-16-go-1-to-ssd",
+   "brand": "QLAB",
+   "model": "4K - IMAC 24\" 4,5K/M1/16 Coeurs 16 Go - 1 To SSD",
+   "category": "computer",
+   "file": "devices/qlab-4k-imac-24-4-5k-m1-16-coeurs-16-go-1-to-ssd.json",
+   "hash": "940b0436",
+   "v": 1
+  },
+  {
    "id": "roland-v-160hd",
    "brand": "Roland",
    "model": "V-160HD",
@@ -1374,5 +1383,5 @@
    "v": 2
   }
  ],
- "hash": "6672641a"
+ "hash": "16e62700"
 }
