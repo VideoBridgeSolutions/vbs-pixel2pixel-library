@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 33,
- "date": "2026-12-21T16:05:33.169Z",
+ "version": 34,
+ "date": "2026-12-21T16:11:49.213Z",
  "count": 115,
  "items": [
   {
@@ -668,8 +668,8 @@
    "model": "Spyder X80",
    "category": "switcher",
    "file": "devices/christie-spyder-x80.json",
-   "hash": "7e35c6a3",
-   "v": 1
+   "hash": "a2e8a261",
+   "v": 2
   },
   {
    "id": "colorlight-x16",
@@ -1041,5 +1041,5 @@
    "v": 2
   }
  ],
- "hash": "325bc04a"
+ "hash": "f0f97683"
 }
