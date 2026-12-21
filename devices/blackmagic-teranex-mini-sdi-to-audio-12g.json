@@ -1,0 +1,191 @@
+{
+ "id": "blackmagic-teranex-mini-sdi-to-audio-12g",
+ "brand": "blackmagic",
+ "model": "teranex mini SDI to Audio 12G",
+ "category": "converter",
+ "dims": {
+  "w": 140,
+  "h": 44,
+  "d": 170,
+  "u": 1,
+  "rack": "third"
+ },
+ "kg": 0.6,
+ "form": null,
+ "mounts": [],
+ "power": {
+  "source": "mains",
+  "typW": null,
+  "maxW": 15,
+  "psu": 1,
+  "redundant": false,
+  "connector": "iec-c14"
+ },
+ "ports": [
+  {
+   "group": "Video",
+   "label": "SDI In",
+   "count": 1,
+   "start": 1,
+   "signal": "sdi12g",
+   "connector": "bnc",
+   "dir": "in",
+   "side": "rear",
+   "note": "12G-SDI, SD/HD/2K/4K auto switching",
+   "pool": "",
+   "optional": false,
+   "mirror": null,
+   "ord": null,
+   "shares": null
+  },
+  {
+   "group": "Video",
+   "label": "SDI Out (loop)",
+   "count": 1,
+   "start": 1,
+   "signal": "sdi12g",
+   "connector": "bnc",
+   "dir": "out",
+   "side": "rear",
+   "note": "12G-SDI loop output",
+   "pool": "",
+   "optional": false,
+   "mirror": null,
+   "ord": null,
+   "shares": null
+  },
+  {
+   "group": "Audio",
+   "label": "Audio Out XLR",
+   "count": 2,
+   "start": 1,
+   "signal": "aes",
+   "connector": "xlr3",
+   "dir": "out",
+   "side": "rear",
+   "note": "Switchable balanced analog (2 ch) or AES/EBU 110 ohm (4 ch); right XLR can be configured for timecode output. Count of 2 XLR connectors is inferred from the 2-channel analog / 4-channel AES spec, not confirmed in the retailer text",
+   "pool": "",
+   "optional": false,
+   "mirror": null,
+   "ord": null,
+   "shares": null
+  },
+  {
+   "group": "Control",
+   "label": "Ethernet / PoE",
+   "count": 1,
+   "start": 1,
+   "signal": "eth1g",
+   "connector": "rj45",
+   "dir": "io",
+   "side": "rear",
+   "note": "Remote control and 48 VDC PoE power input; speed not confirmed (BMD lists 10/100 on similar Teranex Mini)",
+   "pool": "",
+   "optional": false,
+   "mirror": null,
+   "ord": null,
+   "shares": null
+  },
+  {
+   "group": "Control",
+   "label": "USB (config/update)",
+   "count": 1,
+   "start": 1,
+   "signal": "usb",
+   "connector": "usb-b",
+   "dir": "in",
+   "side": "rear",
+   "note": "Connector type not confirmed (mini-USB on sibling Teranex Mini models)",
+   "pool": "",
+   "optional": false,
+   "mirror": null,
+   "ord": null,
+   "shares": null
+  }
+ ],
+ "slots": [],
+ "cards": [],
+ "cardsFrom": null,
+ "cardOrder": [],
+ "front": {
+  "items": [
+   {
+    "kind": "port",
+    "ref": "g4:0",
+    "x": 12.5,
+    "y": 31,
+    "rot": 0
+   }
+  ],
+  "guides": []
+ },
+ "rear": {
+  "items": [
+   {
+    "kind": "port",
+    "ref": "g0:0",
+    "x": 62,
+    "y": 32,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g1:0",
+    "x": 79.5,
+    "y": 32,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g2:0",
+    "x": 100.5,
+    "y": 22,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g2:1",
+    "x": 126,
+    "y": 22,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g3:0",
+    "x": 44.5,
+    "y": 32,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "pw:0",
+    "x": 17.5,
+    "y": 15.5,
+    "rot": 0
+   }
+  ],
+  "guides": []
+ },
+ "model3d": null,
+ "mesh": null,
+ "pic": null,
+ "picFront": null,
+ "src": [
+  "https://www.nlfxpro.com/teranex-mini-sdi-to-audio-12g/",
+  "https://www.bhphotovideo.com/c/product/1137307-REG/blackmagic_design_convntrm_ca_sdiau_teranex_mini_sdi.html",
+  "https://www.streamingvalley.nl/product/blackmagic-design-teranex-mini-sdi-to-audio-12g-converter/",
+  "https://studiocare.com/products/blackmagic-design-convntrm-cb-ausdi-teranex-mini-audio-to-sdi-12g",
+  "https://sixstarpsl.com/products/teranex-mini-sdi-to-audio-12g"
+ ],
+ "confidence": "partial",
+ "notes": "IA — non confirmé : typ_w (only a single power consumption figure is published: 15 W; some listings say 16 W), max_w (15 W used as the single published figure), exact count/connector type of XLR outputs (2 inferred), Ethernet speed, USB connector type, RCA and TOSLINK connectors not representable in the connector enum (described in notes), front-panel ports (none found), official Blackmagic datasheet page was not directly retrieved; data came from retailer pages copying the manufacturer specs. Dimensions (44 x 140 x 170 mm) are from a listing for the sibling Audio to SDI 12G and match the 14 x 4.6 x 17 cm listed for this model.",
+ "defaultCfg": null,
+ "family": "",
+ "alsoFits": [],
+ "pools": [],
+ "cardDir": null,
+ "cardMode": "auto",
+ "author": "vbs",
+ "v": 1,
+ "updated": "2026-12-21T14:26:12.107Z"
+}
