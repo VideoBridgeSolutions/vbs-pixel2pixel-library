@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 48,
- "date": "2026-12-21T18:25:12.020Z",
+ "version": 49,
+ "date": "2026-12-21T18:27:49.253Z",
  "count": 118,
  "items": [
   {
@@ -209,8 +209,8 @@
    "model": "E2 Gen 2",
    "category": "switcher",
    "file": "devices/barco-e2-gen2.json",
-   "hash": "48fff099",
-   "v": 12
+   "hash": "6098c381",
+   "v": 13
   },
   {
    "id": "barco-ex",
@@ -1068,5 +1068,5 @@
    "v": 2
   }
  ],
- "hash": "99fb5eda"
+ "hash": "2bfe14f8"
 }
