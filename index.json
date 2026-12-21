@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 96,
- "date": "2026-12-21T22:39:06.970Z",
- "count": 183,
+ "version": 97,
+ "date": "2026-12-21T22:42:36.529Z",
+ "count": 184,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -400,6 +400,15 @@
    "file": "devices/blackmagic-teranex-mini-sdi-to-hdmi-12g.json",
    "hash": "ef9291df",
    "v": 3
+  },
+  {
+   "id": "blackmagic-videohub-12g-10-grille-12g-sdi-10x10-1",
+   "brand": "blackmagic",
+   "model": "VIDEOHUB/12G-10 Grille 12G-SDI - 10x10 1",
+   "category": "matrix",
+   "file": "devices/blackmagic-videohub-12g-10-grille-12g-sdi-10x10-1.json",
+   "hash": "5a80646f",
+   "v": 1
   },
   {
    "id": "blackmagic-videohub-20x20-12g",
@@ -1653,5 +1662,5 @@
    "v": 2
   }
  ],
- "hash": "579c2ef9"
+ "hash": "329c37f9"
 }
