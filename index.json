@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 78,
- "date": "2026-12-21T21:32:06.207Z",
- "count": 156,
+ "version": 79,
+ "date": "2026-12-21T21:35:24.156Z",
+ "count": 157,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -1122,6 +1122,15 @@
    "v": 1
   },
   {
+   "id": "moniteur-98-qled-samsung-16-9-4k-3840x2160-hdmi-2-1-hdmi-2-0",
+   "brand": "Moniteur",
+   "model": "98\" QLED Samsung 16:9 4K 3840x2160 HDMI 2.1/HDMI 2.0",
+   "category": "monitor",
+   "file": "devices/moniteur-98-qled-samsung-16-9-4k-3840x2160-hdmi-2-1-hdmi-2-0.json",
+   "hash": "ea30c979",
+   "v": 1
+  },
+  {
    "id": "netgear-8x-rj45",
    "brand": "NETGEAR",
    "model": "8x RJ45",
@@ -1410,5 +1419,5 @@
    "v": 2
   }
  ],
- "hash": "5b83befa"
+ "hash": "1cbcbb1"
 }
