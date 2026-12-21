@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 80,
- "date": "2026-12-21T21:40:28.410Z",
- "count": 158,
+ "version": 81,
+ "date": "2026-12-21T21:42:06.804Z",
+ "count": 159,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -445,6 +445,15 @@
    "file": "devices/brompton-tessera-xd-10g.json",
    "hash": "a8f2379e",
    "v": 3
+  },
+  {
+   "id": "camera-full-hd-hxc100-hd",
+   "brand": "caméra",
+   "model": "Full HD HXC100 HD",
+   "category": "camera",
+   "file": "devices/camera-full-hd-hxc100-hd.json",
+   "hash": "bf67b964",
+   "v": 1
   },
   {
    "id": "card-mw2nfg44",
@@ -1428,5 +1437,5 @@
    "v": 2
   }
  ],
- "hash": "151411f5"
+ "hash": "d6966881"
 }
