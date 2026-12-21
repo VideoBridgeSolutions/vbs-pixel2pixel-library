@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 71,
- "date": "2026-12-21T21:14:38.482Z",
- "count": 147,
+ "version": 72,
+ "date": "2026-12-21T21:16:35.394Z",
+ "count": 148,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -1113,6 +1113,15 @@
    "v": 3
   },
   {
+   "id": "netgear-switch-8-ports-ethernet-gigabit",
+   "brand": "NETGEAR",
+   "model": "Switch 8 ports Ethernet Gigabit",
+   "category": "network",
+   "file": "devices/netgear-switch-8-ports-ethernet-gigabit.json",
+   "hash": "7728de",
+   "v": 1
+  },
+  {
    "id": "novastar-cvt10",
    "brand": "NovaStar",
    "model": "CVT10",
@@ -1329,5 +1338,5 @@
    "v": 2
   }
  ],
- "hash": "d775e909"
+ "hash": "bce5d79a"
 }
