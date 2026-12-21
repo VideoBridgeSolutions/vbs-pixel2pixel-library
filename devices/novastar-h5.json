@@ -285,40 +285,15 @@
   "https://oss.novastar.tech/uploads/2024/09/H5-Video-Wall-Splicer-Specifications-V1.14.0.pdf",
   "https://dynamo-led-displays.com/novastar-h-series-h5-main-frame-video-wall-splicer-for-39-megapixels/"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "No NovaStar H5 spec sheet found; chassis figures from reseller pages (17 kg net chassis, 400 W, 100-240 V). One PSU, backup PSU optional. LED outputs depend on fitted sending cards (not listed as ports). Control-card ports from H-series manual; RS232 connector type unknown (omitted), genlock port not described.\nIA — non confirmé : typ_w (NovaStar gives only a single 400 W power figure, so no typical value), max_w (400 W comes from older NovaStar spec versions V1.6 and V1.13 and from resellers; I did not see it in the V1.17.0 snippet), power_connector (the manufacturer lists only 100–240V~, 50/60Hz, 10A–5A; the IEC C14 inlet is inferred from a reseller listing of 'IEC C13 female'), psu (the datasheet says one PSU is standard and a redundant PSU is optional, so the count is 1 as shipped), Genlock connector type (BNC is assumed; not confirmed in the snippets), USB connector type (USB-A is assumed for the 2x USB 2.0 ports), Front panel ports (the front panel has a status screen and buttons; no connectors were confirmed), Per-card ports (input and output card ports depend on the installed cards, so they are described in slots and not as fixed ports), Dimensions axis order (482.6 × 532.8 × 228.2 mm is W×D×H as stated by a reseller; the datasheet snippet gives no axis labels), Weight (17 kg is the chassis net weight; gross weight is 21.3 kg; older V1.6 versions listed 25 kg)",
- "defaultCfg": {
-  "cards": {
-   "input-card-slot": [
-    "card-mxxpaw19",
-    "card-mxxpaw19",
-    "card-mxxpcnfb",
-    "card-mxxpcnfb",
-    "card-mxxpf6wa",
-    "card-mxxphafd",
-    "card-mxxpj4xo",
-    "",
-    "",
-    ""
-   ],
-   "output-card-slot": [
-    "",
-    "",
-    ""
-   ],
-   "control-card": [
-    ""
-   ]
-  },
-  "act": {},
-  "off": []
- },
+ "defaultCfg": null,
  "family": "",
  "alsoFits": [],
  "pools": [],
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 19,
- "updated": "2026-12-21T20:52:51.553Z"
+ "v": 21,
+ "updated": "2026-12-21T23:30:13.305Z"
 }

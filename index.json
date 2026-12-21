@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 107,
- "date": "2026-12-21T23:25:49.147Z",
- "count": 204,
+ "version": 108,
+ "date": "2026-12-21T23:30:18.214Z",
+ "count": 207,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -11,8 +11,8 @@
    "model": "FiDO-2R-12G",
    "category": "extender",
    "file": "devices/aja-fido-2r-12g.json",
-   "hash": "f76ceee6",
-   "v": 3
+   "hash": "963204fe",
+   "v": 4
   },
   {
    "id": "aja-fido-2t-12g",
@@ -20,8 +20,8 @@
    "model": "FiDO-2T-12G",
    "category": "extender",
    "file": "devices/aja-fido-2t-12g.json",
-   "hash": "ecfd0e08",
-   "v": 1
+   "hash": "a734bbea",
+   "v": 2
   },
   {
    "id": "analog-way-aquilon-c",
@@ -515,8 +515,8 @@
    "model": "Tessera SX40",
    "category": "led-processor",
    "file": "devices/brompton-tessera-sx40.json",
-   "hash": "1b95259c",
-   "v": 3
+   "hash": "a03fd771",
+   "v": 4
   },
   {
    "id": "brompton-tessera-t1",
@@ -1064,8 +1064,8 @@
    "model": "X8",
    "category": "led-processor",
    "file": "devices/colorlight-x8.json",
-   "hash": "d98af330",
-   "v": 2
+   "hash": "ec6da79d",
+   "v": 3
   },
   {
    "id": "colorlight-z6",
@@ -1073,8 +1073,8 @@
    "model": "Z6",
    "category": "led-processor",
    "file": "devices/colorlight-z6.json",
-   "hash": "c8a69c64",
-   "v": 2
+   "hash": "9c6b5aeb",
+   "v": 3
   },
   {
    "id": "colorlight-z6-pro-g2",
@@ -1082,8 +1082,8 @@
    "model": "Z6 PRO-G2",
    "category": "led-processor",
    "file": "devices/colorlight-z6-pro-g2.json",
-   "hash": "407b8f",
-   "v": 3
+   "hash": "abf3458c",
+   "v": 4
   },
   {
    "id": "desembedder-sdi-ultrahd-vers-audio-blackmagic-6gsdi",
@@ -1192,6 +1192,24 @@
    "file": "devices/embedder-audio-vers-sdi-ultrahd-blackmagic-6gsdi.json",
    "hash": "420acd6e",
    "v": 2
+  },
+  {
+   "id": "generic-hdbt-rx",
+   "brand": "Générique",
+   "model": "Extender HDBaseT — récepteur",
+   "category": "extender",
+   "file": "devices/generic-hdbt-rx.json",
+   "hash": "ccf29754",
+   "v": 6
+  },
+  {
+   "id": "generic-hdbt-tx",
+   "brand": "Générique",
+   "model": "Extender HDBaseT — émetteur",
+   "category": "extender",
+   "file": "devices/generic-hdbt-tx.json",
+   "hash": "25003d7d",
+   "v": 6
   },
   {
    "id": "generic-hdmi-split-2",
@@ -1329,6 +1347,15 @@
    "v": 7
   },
   {
+   "id": "generic-ups-1500",
+   "brand": "Générique",
+   "model": "Onduleur 1500 VA (rack 2U)",
+   "category": "distro",
+   "file": "devices/generic-ups-1500.json",
+   "hash": "1ba76f1b",
+   "v": 7
+  },
+  {
    "id": "generic-wifi-router",
    "brand": "Générique",
    "model": "Routeur / point d'accès Wi-Fi 6",
@@ -1352,8 +1379,8 @@
    "model": "TP-583R",
    "category": "extender",
    "file": "devices/kramer-tp-583r.json",
-   "hash": "2eefac71",
-   "v": 3
+   "hash": "1870f5ec",
+   "v": 4
   },
   {
    "id": "kramer-tp-583t",
@@ -1361,8 +1388,8 @@
    "model": "TP-583T",
    "category": "extender",
    "file": "devices/kramer-tp-583t.json",
-   "hash": "b33b4a8c",
-   "v": 2
+   "hash": "5cae3564",
+   "v": 3
   },
   {
    "id": "kvm-hdmi-ext-ip-avaccess-kvm-extender-hdmi-4k-ip-1-5",
@@ -1397,8 +1424,8 @@
    "model": "HELIOS",
    "category": "led-processor",
    "file": "devices/megapixel-helios.json",
-   "hash": "2fcfdfed",
-   "v": 3
+   "hash": "b0ebdf79",
+   "v": 4
   },
   {
    "id": "moniteur-28-iiyama-4k-3840x2160-usb-hdmi-displayport",
@@ -1550,8 +1577,8 @@
    "model": "H5",
    "category": "led-processor",
    "file": "devices/novastar-h5.json",
-   "hash": "f461fbcb",
-   "v": 19
+   "hash": "6c2ee5ef",
+   "v": 21
   },
   {
    "id": "novastar-mctrl-r5",
@@ -1631,8 +1658,8 @@
    "model": "EATON-MGE Onduleur 650 VA rackable 1U 1",
    "category": "distro",
    "file": "devices/ond-ev-0650-eaton-mge-onduleur-650-va-rackable-1u-1.json",
-   "hash": "6b337e83",
-   "v": 3
+   "hash": "e94c0c31",
+   "v": 4
   },
   {
    "id": "ond-ev-1550-1u-eaton-mge-onduleur-1500va-980w-rackable-1u-2",
@@ -1640,8 +1667,8 @@
    "model": "EATON-MGE Onduleur 1500VA /980W rackable 1U 2",
    "category": "distro",
    "file": "devices/ond-ev-1550-1u-eaton-mge-onduleur-1500va-980w-rackable-1u-2.json",
-   "hash": "7f3e66cd",
-   "v": 2
+   "hash": "74a070c",
+   "v": 3
   },
   {
    "id": "onduleur-eaton-1100-w-1550va-6-output",
@@ -1649,8 +1676,8 @@
    "model": "EATON 1100 W (1550VA) 6 output",
    "category": "distro",
    "file": "devices/onduleur-eaton-1100-w-1550va-6-output.json",
-   "hash": "c0ac99ae",
-   "v": 1
+   "hash": "587360b0",
+   "v": 2
   },
   {
    "id": "pav-lof-hf-perfectcue-usb-2-telecommande",
@@ -1842,5 +1869,5 @@
    "v": 2
   }
  ],
- "hash": "7e56afb9"
+ "hash": "759d0219"
 }

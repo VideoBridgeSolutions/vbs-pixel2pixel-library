@@ -539,7 +539,7 @@
   "https://ledsino.store/wp-content/uploads/2023/06/Z6PRO-G2UserManualV1.0_1679643002.pdf",
   "https://www.ledwallcentral.com/ColorLight-Z6_PRO-G2-led-controller.htm"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "Colorlight spec V1.4. Outputs are fibre only: 4 x 10G (2 main + 2 backup), opticalCON DUO with LC-LC. 8.8 Mpx. Doc says 2.5U chassis but 88 mm high (2U set). LAN is Fast Ethernet (NE8FBH etherCON). 150 W rated with all cards. Power in/out Neutrik NAC3PX-TOP (in 6 A, out 4 A max). Genlock connector type not stated (BNC assumed). Ports per input card not stated.\nIA — non confirmé : typ_w (no typical power consumption published; only rated 150W with all cards installed), psu (number of power supplies not stated; only one POWER IN inlet is documented), u (88 mm height equals 2U; one distributor listing says '2.5U chassis', the older Z6 PRO says 2U), Input card per-card connector counts (the 4 each of SDI, HDMI and DP is from a third-party spec site and is the maximum if all four slots hold that card type), Genlock connector type (BNC assumed, not named in the spec text found), Physical output connector (opticalCON DUO and LC-LC are both supported, and the exact count of physical connectors is not confirmed), LAN speed signal (Fast Ethernet 100M, mapped to eth1g as the nearest available option), Pixel capacity conflict (8.8M in spec PDF vs 13.1M in other listings)",
  "defaultCfg": {
   "cards": {
@@ -559,6 +559,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 3,
- "updated": "2026-12-21T19:29:57.385Z"
+ "v": 4,
+ "updated": "2026-12-21T23:28:28.715Z"
 }

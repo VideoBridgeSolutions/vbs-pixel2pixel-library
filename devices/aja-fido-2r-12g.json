@@ -75,7 +75,7 @@
   "https://www.markertek.com/product/aja-fido-2r-12g/aja-fido-2r-12g-2-channel-single-mode-lc-fiber-to-12g-sdi-receiver",
   "https://www.fullcompass.com/prod/537406-aja-fido-2r-12g-2-channel-single-mode-lc-fiber-to-12g-sdi-receiver"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "Receiver pair of FiDO-2T-12G. 5-20 V DC, PSU included, DC connector type not stated.\nIA — non confirmé : typ_w (typical power consumption not published; only 3.5 W max found), power_connector (locking DC barrel jack, 5-20 VDC; not available in the connector list, so left empty), port side (front/rear): the sources do not say which end has the fiber and which has the BNCs; 'rear' is an assumption for both groups, max_w (3.5 W found via a reseller copy of AJA specs; AJA's own spec sheet PDF was not read directly), rack (not rack-mounted by default; any rack tray is an optional accessory)",
  "defaultCfg": null,
  "family": "",
@@ -84,6 +84,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 3,
- "updated": "2026-12-21T17:47:53.166Z"
+ "v": 4,
+ "updated": "2026-12-21T23:26:46.443Z"
 }

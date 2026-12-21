@@ -422,7 +422,7 @@
   "https://cdn.shopify.com/s/files/1/0556/0126/6762/files/colorlight-z6-led-display-controller-user-manual-V1.6.pdf?v=1646311790",
   "https://www.ledscreenparts.com/product/colorlight-z6-super-controller/"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "Colorlight Z6 Super Controller spec V1.6 (2018), hosted by Novelty. 2U standard box; dimensions only in drawing (not extracted). 16 x Gigabit outputs on Neutrik; no fibre. LAN is 100M. USB connector types and power connector not stated. 80 W.\nIA — non confirmé : max_w (only 70 W rated power published), power_connector (mains inlet type not stated), psu count (single AC input assumed, redundancy not mentioned), d_mm 372.6 and h_mm 88 taken from reseller pages quoting the spec, not read directly in the manufacturer PDF, LAN control connector type (RJ45 vs etherCON), USB IN/OUT connector types, Genlock in/loop connector type (likely BNC), 3D sync connector type, LED output connector assumed Neutrik etherCON (stated as 'Neutrik Gigabit Ethernet')",
  "defaultCfg": null,
  "family": "",
@@ -431,6 +431,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 2,
- "updated": "2026-12-21T16:37:01.608Z"
+ "v": 3,
+ "updated": "2026-12-21T23:28:16.290Z"
 }

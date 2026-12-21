@@ -454,7 +454,7 @@
   "https://www.bromptontech.com/online-help/Content/Tessera%20User%20Manual/02.%20Introduction%20Topics/02.2%20-%20Tessera%20SX40%20LED%20Processor.htm",
   "https://www.bromptontech.com/online-help/Content/Tessera%20User%20Manual/02.%20Introduction%20Topics/02%20-%20General%20Overview.htm"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "Brompton datasheet Feb 2025. 4 x 10G outputs (to Tessera XD), each auto-switching copper (etherCON Cat6A, 60 m) or fibre (opticalCON DUO/LC, 1310 nm SM, 2 km): 4 logical outputs, not 8. Power 144 W and IEC inlet from ROE 2020 processor sheet; Brompton gives 100-240 V, 1.2-0.6 A. HDMI thru from 2022 Brompton datasheet. Management connector type not stated.\nIA — non confirmé : typ_w (manufacturer gives only current draw 1.2-0.6 A, no wattage), max_w (no wattage published; 1.2 A at 100 V would be roughly 120 VA, not a manufacturer figure, so not entered), power inlet connector type: manual says 'IEC mains input' but doesn't state C14 vs other; iec-c14 is an assumption based on the standard IEC inlet, number of PSUs: one IEC inlet is listed, no redundant PSU mentioned; 1 is inferred, Local User connectors (monitor/keyboard/mouse: video output type and USB ports on the rear) not confirmed, exact fibre receptacle type (LC vs opticalCON DUO housing vs SFP+ cage), rear USB ports and any other rear connectors not itemised in the readable text, 'Switched Auto' item in the rear panel diagram not identified",
  "defaultCfg": null,
  "family": "",
@@ -463,6 +463,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 3,
- "updated": "2026-12-21T19:11:11.376Z"
+ "v": 4,
+ "updated": "2026-12-21T23:27:45.785Z"
 }

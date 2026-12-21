@@ -129,7 +129,7 @@
   "https://www.usermanuals.au/kramer/tp-583r/manual",
   "https://www.shi.com/product/37162198/Kramer-DigiTOOLS-TP-583R"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "Power: 12 V DC 2 A adapter, 680 mA consumption (typW 8.2 W computed). DC connector not stated. Range 4K60 4:4:4: 40 m std / 70 m high compression; 4K30: 70 m. Rack via RK-3T-B (3 per 1U). IR 3.5 mm jack not modelled.\nIA — non confirmé : typ_w (typical power consumption not found), max_w (derived from 12 V x 680 mA, not stated in watts by the manufacturer), power_connector (DC barrel jack is not in the enum, so left unset), rack (not a rack unit; third-rack side-by-side mounting needs an optional adapter, so left unset), port side (front/rear) was not confirmed from the manufacturer's panel drawing, so left unset, dimensions and weight come from reseller/aggregator pages, not the Kramer PDF, psu count of 1 is inferred from the external 12V adapter",
  "defaultCfg": null,
  "family": "",
@@ -138,6 +138,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 3,
- "updated": "2026-12-21T19:33:53.285Z"
+ "v": 4,
+ "updated": "2026-12-21T23:27:33.352Z"
 }

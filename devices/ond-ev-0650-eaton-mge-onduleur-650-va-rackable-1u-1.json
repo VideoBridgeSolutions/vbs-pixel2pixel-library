@@ -234,7 +234,7 @@
   "http://powerquality.eaton.com/EVLI650R-1U.aspx?cx=94&GUID=A0C6DABB-4C47-4168-8E8C-F744A4A10200",
   "https://manualzz.com/doc/56093808/eaton-evolution-650--evolution-850-installation-and-user-..."
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : typ_w (typical power consumption not published by manufacturer), max_w (420 W is rated output power, not input consumption), exact product identity: OND-EV-0650 reseller code mapped to Eaton Evolution 650 Rack 1U (68451) by inference, port side (front/rear): datasheet does not state; all connectors assumed rear, front likely only has LCD/buttons, USB connector type (assumed USB-B), RS232 connector type (assumed DB9, inferred from supplied DB9/DB9 cable), split between standard and remote-controlled C13 outlets (2+2 inferred from '2 groups of 1 x C13' remote-controlled out of 4 total), height 43.2 mm (product page) vs 43.5 mm (user manual)",
  "defaultCfg": null,
  "family": "",
@@ -243,6 +243,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 3,
- "updated": "2026-12-21T22:36:26.431Z"
+ "v": 4,
+ "updated": "2026-12-21T23:26:19.947Z"
 }

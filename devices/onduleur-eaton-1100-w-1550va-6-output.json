@@ -199,7 +199,7 @@
   "https://www.eaton.com/content/dam/eaton/support/catalog/eaton_ups_product_catalogue_en-gb-anz.pdf",
   "https://tripplite.eaton.com/eaton-5p-1100w-line-interactive-ups-230v-true-sine-wave-6x-c13-outlets-1u~5P1550GR"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : typ_w (typical power consumption not published for 5P1550IR), max_w (1100 W is rated output power; max input consumption/VA not confirmed), USB connector type (USB-B assumed), RS232 connector type (DB9 assumed; some 5P variants use RJ45), Dry contact connector exact type (datasheet says only 'RJ'), Front connectors (none found; LCD/button panel only), Exact model variant (5P1550IR chosen among 5P1550IR / 5P1550GR / 5P1550GR-L, all 1550VA/1100W with 6 outputs)",
  "defaultCfg": null,
  "family": "",
@@ -208,6 +208,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-21T21:22:31.801Z"
+ "v": 2,
+ "updated": "2026-12-21T23:26:26.076Z"
 }
