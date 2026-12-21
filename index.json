@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 86,
- "date": "2026-12-21T22:16:57.823Z",
- "count": 165,
+ "version": 87,
+ "date": "2026-12-21T22:18:31.260Z",
+ "count": 167,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -1167,6 +1167,15 @@
    "v": 1
   },
   {
+   "id": "moniteur-32-aoc-4k-3840x2160-usb-hdmi-displayport",
+   "brand": "Moniteur",
+   "model": "32'' AOC 4K 3840X2160 USB / HDMI DisplayPort",
+   "category": "monitor",
+   "file": "devices/moniteur-32-aoc-4k-3840x2160-usb-hdmi-displayport.json",
+   "hash": "6eff1f77",
+   "v": 1
+  },
+  {
    "id": "moniteur-43-led-samsung-4k-3xhdmi-usb",
    "brand": "Moniteur",
    "model": "43\" Led Samsung 4K/ 3xHDMI / USB",
@@ -1392,6 +1401,15 @@
    "v": 1
   },
   {
+   "id": "pupitre-rp60-panasonic-pilotage-camera-ecran-3-5-5-x-rs422",
+   "brand": "Pupitre",
+   "model": "RP60 Panasonic Pilotage caméra Ecran 3,5\" / 5 x RS422",
+   "category": "control",
+   "file": "devices/pupitre-rp60-panasonic-pilotage-camera-ecran-3-5-5-x-rs422.json",
+   "hash": "f683e8e",
+   "v": 1
+  },
+  {
    "id": "q8-in-2110-100g",
    "brand": "Pixelhue",
    "model": "ST 2110 100G + HDMI 2.1 + DP 1.4",
@@ -1491,5 +1509,5 @@
    "v": 2
   }
  ],
- "hash": "c3327070"
+ "hash": "cf9f131d"
 }
