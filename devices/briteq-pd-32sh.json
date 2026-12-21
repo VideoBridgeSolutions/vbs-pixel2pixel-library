@@ -6,7 +6,7 @@
  "dims": {
   "w": 482.6,
   "h": 133.4,
-  "d": null,
+  "d": 258,
   "u": 3,
   "rack": "19"
  },
@@ -91,17 +91,99 @@
  "cards": [],
  "cardsFrom": null,
  "cardOrder": [],
- "front": null,
- "rear": null,
+ "front": {
+  "items": [],
+  "guides": []
+ },
+ "rear": {
+  "items": [
+   {
+    "kind": "port",
+    "ref": "g0:0",
+    "x": 159,
+    "y": 38,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g0:1",
+    "x": 159,
+    "y": 106.5,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g0:2",
+    "x": 219.75,
+    "y": 38,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g0:3",
+    "x": 219.75,
+    "y": 106.5,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g0:4",
+    "x": 281.5,
+    "y": 38,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g0:5",
+    "x": 281.5,
+    "y": 106.5,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g1:0",
+    "x": 383.5,
+    "y": 106.5,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g2:0",
+    "x": 397.5,
+    "y": 38,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g3:0",
+    "x": 64,
+    "y": 81,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "pw:0",
+    "x": 453.5,
+    "y": 106.5,
+    "rot": 0
+   }
+  ],
+  "guides": []
+ },
  "model3d": null,
  "mesh": null,
  "pic": null,
  "picFront": null,
  "src": [
-  "https://prozic.com/www2/media/files/P/D/558785.pdf"
+  "https://prozic.com/www2/media/files/P/D/558785.pdf",
+  "https://briteq-lighting.com/pd-32sh-german",
+  "https://briteq-lighting.com/pd-32sh-fra-bel",
+  "https://www.music-and-lights.com/distributeurs-de-courant/8655-pd-32sh-fra-bel.html",
+  "https://www.musicstore.com/en_US/USD/Briteq-PD-32SH-Power-Distributor-/art-LIG0012377-000",
+  "https://www.huss-licht-ton.de/product_info.php/en/BriteQ-PD-32-SHGE-Power-Distribution/info/18625.html"
  ],
  "confidence": "partial",
- "notes": "Input CEE 32A 5p on 1.5 m cable, 3x32 A 400 V. Dimensions only in drawings (not extracted); width = 19\" nominal. Breaker curve letter and RCD type (A/AC) not stated. Socket variants /FR, /GE (Schuko), /SA. Source is Briteq (Beglec) manual hosted by a reseller.",
+ "notes": "Input CEE 32A 5p on 1.5 m cable, 3x32 A 400 V. Dimensions only in drawings (not extracted); width = 19\" nominal. Breaker curve letter and RCD type (A/AC) not stated. Socket variants /FR, /GE (Schuko), /SA. Source is Briteq (Beglec) manual hosted by a reseller.\nIA — non confirmé : w_mm (only stated as 19\" rack width), h_mm (only stated as 3U), typ_w / max_w own consumption (not published; 22,080 W is distribution capacity), psu (not applicable - passive distributor), port sides front/rear not confirmed, depth 258 mm from reseller copies of manual data, not the Briteq product page, weight: Briteq site 8.78 kg vs manual/reseller 8.8 kg",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],
@@ -109,6 +191,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": null
+ "v": 2,
+ "updated": "2026-12-21T15:48:35.776Z"
 }

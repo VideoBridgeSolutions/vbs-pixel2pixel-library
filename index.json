@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 27,
- "date": "2026-12-21T15:45:56.415Z",
+ "version": 28,
+ "date": "2026-12-21T15:48:39.974Z",
  "count": 115,
  "items": [
   {
@@ -389,8 +389,8 @@
    "model": "PD-32SH/GE",
    "category": "distro",
    "file": "devices/briteq-pd-32sh.json",
-   "hash": "b972766e",
-   "v": 1
+   "hash": "74350f21",
+   "v": 2
   },
   {
    "id": "briteq-pd-63a-mk2",
@@ -1041,5 +1041,5 @@
    "v": 2
   }
  ],
- "hash": "bd4748ef"
+ "hash": "eb36155f"
 }
