@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 72,
- "date": "2026-12-21T21:16:35.394Z",
- "count": 148,
+ "version": 73,
+ "date": "2026-12-21T21:19:45.482Z",
+ "count": 150,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -1005,6 +1005,15 @@
    "v": 16
   },
   {
+   "id": "distributeur-hdmi-4k-2-0-1x4-hdcp-hdvb14ih-gestion-edid",
+   "brand": "Distributeur",
+   "model": "HDMI 4K 2.0 1x4 HDCP HDVB14IH Gestion EDID",
+   "category": "splitter",
+   "file": "devices/distributeur-hdmi-4k-2-0-1x4-hdcp-hdvb14ih-gestion-edid.json",
+   "hash": "325cb33",
+   "v": 2
+  },
+  {
    "id": "embedder-audio-vers-sdi-hd-blackmagic-3gsdi",
    "brand": "Embedder",
    "model": "Audio vers SDI - HD BlackMagic 3GSDI",
@@ -1203,6 +1212,15 @@
    "v": 2
   },
   {
+   "id": "pav-lof-hf-perfectcue-usb-2-telecommande",
+   "brand": "Pav",
+   "model": "lof HF - PerfectCue USB / 2 Telecommande",
+   "category": "control",
+   "file": "devices/pav-lof-hf-perfectcue-usb-2-telecommande.json",
+   "hash": "59eb823a",
+   "v": 1
+  },
+  {
    "id": "pixelhue-p20",
    "brand": "Pixelhue",
    "model": "P20",
@@ -1338,5 +1356,5 @@
    "v": 2
   }
  ],
- "hash": "bce5d79a"
+ "hash": "da7b9530"
 }
