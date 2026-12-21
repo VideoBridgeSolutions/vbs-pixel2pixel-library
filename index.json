@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 57,
- "date": "2026-12-21T19:46:23.607Z",
+ "version": 58,
+ "date": "2026-12-21T19:50:57.537Z",
  "count": 134,
  "items": [
   {
@@ -992,8 +992,8 @@
    "model": "M4250-26G4F-PoE+ (GSM4230P)",
    "category": "network",
    "file": "devices/netgear-m4250-26g4f-poeplus.json",
-   "hash": "3a047748",
-   "v": 1
+   "hash": "76e06ff7",
+   "v": 3
   },
   {
    "id": "novastar-cvt10",
@@ -1212,5 +1212,5 @@
    "v": 2
   }
  ],
- "hash": "e5a6738c"
+ "hash": "c21c6abf"
 }
