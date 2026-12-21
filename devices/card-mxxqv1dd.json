@@ -1,0 +1,216 @@
+{
+ "id": "card-mxxqv1dd",
+ "brand": "NovaStar",
+ "model": "16x OUT + 2x Fibre",
+ "category": "card",
+ "dims": {
+  "w": 215.5,
+  "h": 41,
+  "d": null,
+  "u": null,
+  "rack": null
+ },
+ "kg": null,
+ "form": null,
+ "mounts": [],
+ "power": {
+  "source": "mains",
+  "typW": null,
+  "maxW": null,
+  "psu": 1,
+  "redundant": false,
+  "connector": null
+ },
+ "ports": [
+  {
+   "group": "",
+   "label": "Data LED NovaStar Out",
+   "count": 16,
+   "start": 1,
+   "signal": "led-nova",
+   "connector": "rj45",
+   "dir": "out",
+   "side": "rear",
+   "note": "",
+   "pool": "p1",
+   "optional": false,
+   "mirror": null,
+   "ord": null,
+   "shares": null
+  },
+  {
+   "group": "",
+   "label": "Fibre vidéo Out",
+   "count": 2,
+   "start": 1,
+   "signal": "fiber-video",
+   "connector": "lc",
+   "dir": "out",
+   "side": "rear",
+   "note": "",
+   "pool": "p1",
+   "optional": false,
+   "mirror": null,
+   "ord": null,
+   "shares": null
+  }
+ ],
+ "slots": [],
+ "cards": [],
+ "cardsFrom": null,
+ "cardOrder": [],
+ "front": {
+  "items": [
+   {
+    "kind": "port",
+    "ref": "g0:0",
+    "x": 37.5,
+    "y": 29,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g0:1",
+    "x": 37.5,
+    "y": 14,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g0:2",
+    "x": 53.5,
+    "y": 29,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g0:3",
+    "x": 53.5,
+    "y": 14,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g0:4",
+    "x": 68.5,
+    "y": 29,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g0:5",
+    "x": 68.5,
+    "y": 14,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g0:6",
+    "x": 84,
+    "y": 29,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g0:7",
+    "x": 83.5,
+    "y": 14,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g0:8",
+    "x": 106.5,
+    "y": 29,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g0:9",
+    "x": 106.5,
+    "y": 14,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g0:10",
+    "x": 122,
+    "y": 29,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g0:11",
+    "x": 122,
+    "y": 14,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g0:12",
+    "x": 138,
+    "y": 29,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g0:13",
+    "x": 138,
+    "y": 14,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g0:14",
+    "x": 153.5,
+    "y": 29,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g0:15",
+    "x": 153.5,
+    "y": 14,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g1:0",
+    "x": 174.5,
+    "y": 29,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g1:1",
+    "x": 174.5,
+    "y": 14,
+    "rot": 0
+   }
+  ],
+  "guides": []
+ },
+ "rear": null,
+ "model3d": null,
+ "mesh": null,
+ "pic": null,
+ "picFront": null,
+ "src": [],
+ "confidence": "partial",
+ "notes": "",
+ "defaultCfg": null,
+ "family": "novastar-output-card-slot",
+ "alsoFits": [],
+ "pools": [
+  {
+   "id": "p1",
+   "label": "Sorties simultanées",
+   "max": 4
+  }
+ ],
+ "cardDir": null,
+ "cardMode": "fixed",
+ "author": "vbs",
+ "v": 3,
+ "updated": "2026-12-21T20:49:57.310Z"
+}

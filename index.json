@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 62,
- "date": "2026-12-21T20:38:58.011Z",
- "count": 138,
+ "version": 63,
+ "date": "2026-12-21T20:52:55.601Z",
+ "count": 145,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -843,6 +843,69 @@
    "v": 5
   },
   {
+   "id": "card-mxxq2zpt",
+   "brand": "NovaStar",
+   "model": "4x 3G-SDI",
+   "category": "card",
+   "file": "devices/card-mxxq2zpt.json",
+   "hash": "4b8f6af3",
+   "v": 2
+  },
+  {
+   "id": "card-mxxqopuf",
+   "brand": "NovaStar",
+   "model": "2x Ethernet",
+   "category": "card",
+   "file": "devices/card-mxxqopuf.json",
+   "hash": "18df69c",
+   "v": 2
+  },
+  {
+   "id": "card-mxxqpyw7",
+   "brand": "NovaStar",
+   "model": "4x VGA",
+   "category": "card",
+   "file": "devices/card-mxxqpyw7.json",
+   "hash": "5a47a5bc",
+   "v": 2
+  },
+  {
+   "id": "card-mxxqsy4m",
+   "brand": "NovaStar",
+   "model": "2x VGA & 2x BNC",
+   "category": "card",
+   "file": "devices/card-mxxqsy4m.json",
+   "hash": "4f68bd61",
+   "v": 1
+  },
+  {
+   "id": "card-mxxqv1dd",
+   "brand": "NovaStar",
+   "model": "16x OUT + 2x Fibre",
+   "category": "card",
+   "file": "devices/card-mxxqv1dd.json",
+   "hash": "7a50599f",
+   "v": 3
+  },
+  {
+   "id": "card-mxxqx7d8",
+   "brand": "NovaStar",
+   "model": "20x OUT",
+   "category": "card",
+   "file": "devices/card-mxxqx7d8.json",
+   "hash": "90f0ea04",
+   "v": 2
+  },
+  {
+   "id": "card-mxxqz7cg",
+   "brand": "NovaStar",
+   "model": "MVR",
+   "category": "card",
+   "file": "devices/card-mxxqz7cg.json",
+   "hash": "104f4b5f",
+   "v": 1
+  },
+  {
    "id": "carte-son-extern-scarlett-4-in-xlr-4-out",
    "brand": "carte",
    "model": "son extern Scarlett 4 IN-XLR 4 OUT",
@@ -1046,8 +1109,8 @@
    "model": "H5",
    "category": "led-processor",
    "file": "devices/novastar-h5.json",
-   "hash": "d87a3365",
-   "v": 14
+   "hash": "f461fbcb",
+   "v": 19
   },
   {
    "id": "novastar-mctrl-r5",
@@ -1248,5 +1311,5 @@
    "v": 2
   }
  ],
- "hash": "187337a"
+ "hash": "d0ae0004"
 }
