@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 85,
- "date": "2026-12-21T22:08:56.620Z",
- "count": 163,
+ "version": 86,
+ "date": "2026-12-21T22:16:57.823Z",
+ "count": 165,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -175,6 +175,15 @@
    "file": "devices/analogway-zenith-200.json",
    "hash": "655b7f22",
    "v": 3
+  },
+  {
+   "id": "atem-blackmagic-4m-e-broadcast-studio-4k-20-in-12gsdi-16-incrust",
+   "brand": "ATEM",
+   "model": "BlackMagic 4M/E Broadcast Studio 4K 20 in 12GSDI/16 Incrust",
+   "category": "switcher",
+   "file": "devices/atem-blackmagic-4m-e-broadcast-studio-4k-20-in-12gsdi-16-incrust.json",
+   "hash": "fc191a03",
+   "v": 1
   },
   {
    "id": "avstumpfl-pixera-four-gen2",
@@ -1050,6 +1059,15 @@
    "v": 2
   },
   {
+   "id": "dsan-kit-limit-timer",
+   "brand": "DSAN",
+   "model": "Kit Limit Timer",
+   "category": "misc",
+   "file": "devices/dsan-kit-limit-timer.json",
+   "hash": "179ea764",
+   "v": 1
+  },
+  {
    "id": "dsan-kit-limlit-timer",
    "brand": "DSAN",
    "model": "Kit Limlit Timer",
@@ -1473,5 +1491,5 @@
    "v": 2
   }
  ],
- "hash": "40078d64"
+ "hash": "c3327070"
 }
