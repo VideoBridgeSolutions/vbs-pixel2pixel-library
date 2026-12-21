@@ -385,6 +385,108 @@
     "y": 27,
     "w": 44,
     "h": 245.5
+   },
+   {
+    "kind": "slot",
+    "slot": "in",
+    "idx": 1,
+    "x": 60.5,
+    "y": 27,
+    "w": 44,
+    "h": 245.5
+   },
+   {
+    "kind": "slot",
+    "slot": "in",
+    "idx": 2,
+    "x": 106.5,
+    "y": 27,
+    "w": 44,
+    "h": 245.5
+   },
+   {
+    "kind": "slot",
+    "slot": "in",
+    "idx": 3,
+    "x": 152.5,
+    "y": 27,
+    "w": 44,
+    "h": 245.5
+   },
+   {
+    "kind": "slot",
+    "slot": "in",
+    "idx": 4,
+    "x": 198.5,
+    "y": 27,
+    "w": 44,
+    "h": 245.5
+   },
+   {
+    "kind": "slot",
+    "slot": "in",
+    "idx": 5,
+    "x": 243.5,
+    "y": 27,
+    "w": 44,
+    "h": 245.5
+   },
+   {
+    "kind": "slot",
+    "slot": "out",
+    "idx": 0,
+    "x": 288,
+    "y": 27,
+    "w": 44,
+    "h": 245.5
+   },
+   {
+    "kind": "slot",
+    "slot": "out",
+    "idx": 1,
+    "x": 332.5,
+    "y": 27,
+    "w": 44,
+    "h": 245.5
+   },
+   {
+    "kind": "slot",
+    "slot": "out",
+    "idx": 2,
+    "x": 377,
+    "y": 27,
+    "w": 44,
+    "h": 245.5
+   },
+   {
+    "kind": "slot",
+    "slot": "out",
+    "idx": 3,
+    "x": 421.5,
+    "y": 27,
+    "w": 44,
+    "h": 245.5
+   },
+   {
+    "kind": "port",
+    "ref": "pw:0",
+    "x": 72.5,
+    "y": 298,
+    "rot": 270
+   },
+   {
+    "kind": "port",
+    "ref": "pw:1",
+    "x": 158,
+    "y": 298,
+    "rot": 270
+   },
+   {
+    "kind": "port",
+    "ref": "pw:2",
+    "x": 243.5,
+    "y": 298,
+    "rot": 270
    }
   ],
   "guides": []
@@ -404,10 +506,16 @@
  "picFront": null,
  "src": [
   "https://www.rentex.com/wp-content/uploads/2026/04/Q8-Seamless-Switcher-Specifications-V1.9.0.pdf",
-  "https://www.rentex.com/wp-content/uploads/2026/04/Q8-One-as-All-4K-8K-Multi-Screen-Management-Presentation-Switcher-Datasheet-V1.9.0.pdf"
+  "https://www.rentex.com/wp-content/uploads/2026/04/Q8-One-as-All-4K-8K-Multi-Screen-Management-Presentation-Switcher-Datasheet-V1.9.0.pdf",
+  "https://charmex.net/downloads/q8-one-as-all-4k-and-8k-multi-screen-management-presentation-switcher-datasheet-v2-0-0-_3119_7.pdf",
+  "https://pixelhue.com/index.php/content/products_detail/catid/63/id/24.html",
+  "https://en-pixelhue001.oss-us-east-1.aliyuncs.com/Specifications/Q8%20Seamless%20Switcher%20Quick%20Start%20Guide-V1.0.0.pdf",
+  "https://charmex.net/downloads/p20-p10-q8-seamless-switchers-pixelflow-u5-u5-pro-event-controllers-user-manual-v1-3-0-_3119_7.pdf",
+  "https://ribalto.com/en/pixelhue-q8-mainframe-m04030080",
+  "https://bkwinc.net/products/video-switchers/pixelhue/pixelhue-q8"
  ],
  "confidence": "partial",
- "notes": "Cartes : 6 slots d'entrée, 4 slots de sortie (cartes et règles d'activation dans la fiche). 1400 W max chargé, alimentation 2+1 redondante. Prise secteur non indiquée. 3,5 mm audio in/out sur la carte de contrôle. Écran tactile 7\" en face avant.",
+ "notes": "Cartes : 6 slots d'entrée, 4 slots de sortie (cartes et règles d'activation dans la fiche). 1400 W max chargé, alimentation 2+1 redondante. Prise secteur non indiquée. 3,5 mm audio in/out sur la carte de contrôle. Écran tactile 7\" en face avant.\nIA — non confirmé : typ_w (typical power consumption not published; only max 1400 W), power_connector (inlet connector type not stated in the datasheet, only ratings 100–240 V~ 10A-5A 50/60 Hz), psu count: 3 inlets (2 primary + 1 backup) from the Quick Start Guide; the datasheet doesn't state the number of PSU modules, OPT output count/connector (8x 10G OPT per output card per Pixelhue page vs 'OPT ports: 8' on reseller pages; SFP+ connector type assumed), Ethernet port count on the control card (2 per reseller; the manual also mentions Link In/Out), Audio 3.5 mm jack counts (1 in + 1 out assumed from 'analog audio input and output'), Genlock connector type (BNC assumed) and LTC input (mentioned only by one reseller), Multiviewer, Dante and control port exact rear-panel layout (taken from manuals and resellers, not the datasheet spec table), Output card connector totals vary by source (48 vs 64 max output connectors), Weight with flight case differs between datasheet versions (87 kg vs 99.7 kg)",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],
@@ -415,6 +523,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 15,
- "updated": "2026-11-02T10:52:06.134Z"
+ "v": 16,
+ "updated": "2026-12-21T21:09:46.706Z"
 }
