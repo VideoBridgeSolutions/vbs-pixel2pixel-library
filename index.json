@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 89,
- "date": "2026-12-21T22:22:36.442Z",
- "count": 169,
+ "version": 90,
+ "date": "2026-12-21T22:24:00.873Z",
+ "count": 171,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -1005,6 +1005,15 @@
    "v": 3
   },
   {
+   "id": "desembedder-sdi-ultrahd-vers-audio-blackmagic-6gsdi",
+   "brand": "Desembedder",
+   "model": "SDI UltraHD vers Audio BlackMagic 6GSDI",
+   "category": "converter",
+   "file": "devices/desembedder-sdi-ultrahd-vers-audio-blackmagic-6gsdi.json",
+   "hash": "cd8d5015",
+   "v": 1
+  },
+  {
    "id": "disguise-gx-3",
    "brand": "disguise",
    "model": "gx 3",
@@ -1200,6 +1209,15 @@
    "category": "monitor",
    "file": "devices/moniteur-75-led-lg-16-9-4k-190-cm-4-x-hdmi-2-0-2-x-usb.json",
    "hash": "6e4ed9b9",
+   "v": 1
+  },
+  {
+   "id": "moniteur-75-led-panasonic-16-9-4k-190-cm-1-x-hdmi-4k-3-x-hdmi-usb",
+   "brand": "Moniteur",
+   "model": "75\" Led Panasonic 16:9 4K - 190 cm 1 x HDMI 4K / 3 x HDMI / USB",
+   "category": "monitor",
+   "file": "devices/moniteur-75-led-panasonic-16-9-4k-190-cm-1-x-hdmi-4k-3-x-hdmi-usb.json",
+   "hash": "4cc86c91",
    "v": 1
   },
   {
@@ -1527,5 +1545,5 @@
    "v": 2
   }
  ],
- "hash": "d11ca3d1"
+ "hash": "65af087c"
 }
