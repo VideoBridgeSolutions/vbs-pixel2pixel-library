@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 54,
- "date": "2026-12-21T19:11:14.432Z",
+ "version": 55,
+ "date": "2026-12-21T19:36:01.111Z",
  "count": 134,
  "items": [
   {
@@ -866,8 +866,8 @@
    "model": "Z6 PRO-G2",
    "category": "led-processor",
    "file": "devices/colorlight-z6-pro-g2.json",
-   "hash": "79987eae",
-   "v": 1
+   "hash": "407b8f",
+   "v": 3
   },
   {
    "id": "disguise-gx-3",
@@ -938,8 +938,8 @@
    "model": "TP-583R",
    "category": "extender",
    "file": "devices/kramer-tp-583r.json",
-   "hash": "1048eef1",
-   "v": 1
+   "hash": "2eefac71",
+   "v": 3
   },
   {
    "id": "kramer-tp-583t",
@@ -947,8 +947,8 @@
    "model": "TP-583T",
    "category": "extender",
    "file": "devices/kramer-tp-583t.json",
-   "hash": "95e53c75",
-   "v": 1
+   "hash": "b33b4a8c",
+   "v": 2
   },
   {
    "id": "luminex-gigacore-16xt",
@@ -1212,5 +1212,5 @@
    "v": 2
   }
  ],
- "hash": "b291d52a"
+ "hash": "d7719d44"
 }
