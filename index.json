@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 83,
- "date": "2026-12-21T21:46:28.333Z",
- "count": 161,
+ "version": 84,
+ "date": "2026-12-21T22:06:07.285Z",
+ "count": 162,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -1428,6 +1428,15 @@
    "v": 1
   },
   {
+   "id": "qlab-4k-macbookpro-16-3456x2234-m5-18-cpu-48-go-1-to-ssd",
+   "brand": "QLAB",
+   "model": "4K - MACBOOKPRO 16\" 3456x2234/M5/18 CPU 48 Go - 1 To SSD",
+   "category": "computer",
+   "file": "devices/qlab-4k-macbookpro-16-3456x2234-m5-18-cpu-48-go-1-to-ssd.json",
+   "hash": "31e78e23",
+   "v": 1
+  },
+  {
    "id": "roland-v-160hd",
    "brand": "Roland",
    "model": "V-160HD",
@@ -1455,5 +1464,5 @@
    "v": 2
   }
  ],
- "hash": "59726932"
+ "hash": "c12b56de"
 }
