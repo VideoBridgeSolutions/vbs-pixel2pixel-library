@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 140,
- "date": "2026-12-22T19:08:28.710Z",
- "count": 235,
+ "version": 141,
+ "date": "2026-12-22T19:20:12.906Z",
+ "count": 237,
  "items": [
   {
    "id": "aja-3g-ama",
@@ -354,15 +354,6 @@
    "category": "switcher",
    "file": "devices/blackmagic-atem-4me-constellation-4k.json",
    "hash": "529b7196",
-   "v": 2
-  },
-  {
-   "id": "blackmagic-hyperdeck-studio-12g-pro",
-   "brand": "blackmagic",
-   "model": "Hyperdeck Studio 12G Pro",
-   "category": "capture",
-   "file": "devices/blackmagic-hyperdeck-studio-12g-pro.json",
-   "hash": "29ca12c8",
    "v": 2
   },
   {
@@ -1581,6 +1572,15 @@
    "v": 4
   },
   {
+   "id": "modulo-pi-2-entrees-3g-sd",
+   "brand": "Modulo Pi",
+   "model": "2 Entrées 3G-SD",
+   "category": "misc",
+   "file": "devices/modulo-pi-2-entrees-3g-sd.json",
+   "hash": "aa088360",
+   "v": 1
+  },
+  {
    "id": "modulo-pi-2x-4k",
    "brand": "Modulo Pi",
    "model": "2x 4K",
@@ -1734,6 +1734,15 @@
    "v": 2
   },
   {
+   "id": "netgear-xs508m-10gb",
+   "brand": "NETGEAR",
+   "model": "XS508M 10GB",
+   "category": "network",
+   "file": "devices/netgear-xs508m-10gb.json",
+   "hash": "2a50d501",
+   "v": 1
+  },
+  {
    "id": "novastar-cvt10",
    "brand": "NovaStar",
    "model": "CVT10",
@@ -1878,12 +1887,12 @@
    "v": 3
   },
   {
-   "id": "panasonic-aw-he130",
+   "id": "panasonic-aw-rp50",
    "brand": "Panasonic",
-   "model": "AW-HE130",
-   "category": "camera",
-   "file": "devices/panasonic-aw-he130.json",
-   "hash": "8bb610b9",
+   "model": "AW-RP50",
+   "category": "control",
+   "file": "devices/panasonic-aw-rp50.json",
+   "hash": "e762aed9",
    "v": 1
   },
   {
@@ -2119,7 +2128,16 @@
    "file": "devices/vbs-nexus-2.json",
    "hash": "1b81c615",
    "v": 3
+  },
+  {
+   "id": "yamaha-ql1",
+   "brand": "Yamaha",
+   "model": "QL1",
+   "category": "audio",
+   "file": "devices/yamaha-ql1.json",
+   "hash": "5429b5ba",
+   "v": 1
   }
  ],
- "hash": "9cb0cdd1"
+ "hash": "9bc9d242"
 }
