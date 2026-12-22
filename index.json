@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 149,
- "date": "2026-12-22T20:59:15.836Z",
- "count": 255,
+ "version": 150,
+ "date": "2026-12-22T21:08:43.899Z",
+ "count": 258,
  "items": [
   {
    "id": "aja-3g-ama",
@@ -1743,12 +1743,30 @@
    "v": 1
   },
   {
+   "id": "mx2-24x24-dh-12dpi-a-r",
+   "brand": "•",
+   "model": "MX2-24x24-DH-12DPi-A-R",
+   "category": "matrix",
+   "file": "devices/mx2-24x24-dh-12dpi-a-r.json",
+   "hash": "52d29fab",
+   "v": 1
+  },
+  {
    "id": "mx2-24x24-dh-12dpi-r",
    "brand": "•",
    "model": "MX2-24x24-DH-12DPi-R",
    "category": "matrix",
    "file": "devices/mx2-24x24-dh-12dpi-r.json",
    "hash": "ca668e61",
+   "v": 1
+  },
+  {
+   "id": "mx2-24x24-dh-24dpio-a-r",
+   "brand": "•",
+   "model": "MX2-24x24-DH-24DPio-A-R",
+   "category": "matrix",
+   "file": "devices/mx2-24x24-dh-24dpio-a-r.json",
+   "hash": "3de3df55",
    "v": 1
   },
   {
@@ -1786,6 +1804,15 @@
    "file": "devices/mx2-24x24-hdmi20-r.json",
    "hash": "ca324411",
    "v": 2
+  },
+  {
+   "id": "mx2-32x32-hdmi20-a-r",
+   "brand": "•",
+   "model": "MX2-32x32-HDMI20-A-R",
+   "category": "matrix",
+   "file": "devices/mx2-32x32-hdmi20-a-r.json",
+   "hash": "d3a2d1ac",
+   "v": 1
   },
   {
    "id": "mx2-8x8-dh-4dpi-a",
@@ -2301,5 +2328,5 @@
    "v": 1
   }
  ],
- "hash": "ebc4661d"
+ "hash": "451b62ee"
 }
