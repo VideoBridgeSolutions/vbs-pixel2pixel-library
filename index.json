@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 129,
- "date": "2026-12-22T17:37:14.510Z",
- "count": 221,
+ "version": 130,
+ "date": "2026-12-22T17:42:54.108Z",
+ "count": 223,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -373,6 +373,15 @@
    "file": "devices/blackmagic-smartview-4k-g3-moniteur-rackable-6u-15-6-4k-12g-sdi-1.json",
    "hash": "3b39a8a2",
    "v": 2
+  },
+  {
+   "id": "blackmagic-swtalgpi8",
+   "brand": "blackmagic",
+   "model": "SWTALGPI8",
+   "category": "control",
+   "file": "devices/blackmagic-swtalgpi8.json",
+   "hash": "49035e80",
+   "v": 1
   },
   {
    "id": "blackmagic-teranex-mini-12g-sdi-to-quad-sdi",
@@ -1977,6 +1986,15 @@
    "v": 1
   },
   {
+   "id": "tektronix-wfm5000",
+   "brand": "Tektronix",
+   "model": "WFM5000",
+   "category": "monitor",
+   "file": "devices/tektronix-wfm5000.json",
+   "hash": "e372c927",
+   "v": 1
+  },
+  {
    "id": "tp-link-hub-usb-3-0",
    "brand": "TP-Link",
    "model": "Hub usb 3.0",
@@ -1995,5 +2013,5 @@
    "v": 3
   }
  ],
- "hash": "dc7f9ccb"
+ "hash": "6347339d"
 }
