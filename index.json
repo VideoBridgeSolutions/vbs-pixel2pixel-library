@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 146,
- "date": "2026-12-22T20:50:35.421Z",
- "count": 251,
+ "version": 147,
+ "date": "2026-12-22T20:53:02.161Z",
+ "count": 252,
  "items": [
   {
    "id": "aja-3g-ama",
@@ -1752,6 +1752,15 @@
    "v": 1
   },
   {
+   "id": "mx2-24x24-hdmi20-audio",
+   "brand": "•",
+   "model": "MX2-24x24-HDMI20-Audio",
+   "category": "matrix",
+   "file": "devices/mx2-24x24-hdmi20-audio.json",
+   "hash": "693277e4",
+   "v": 1
+  },
+  {
    "id": "mx2-8x8-dh-4dpi-a",
    "brand": "•",
    "model": "MX2-8x8-DH-4DPi-A",
@@ -2265,5 +2274,5 @@
    "v": 1
   }
  ],
- "hash": "587e472d"
+ "hash": "5b7582b6"
 }
