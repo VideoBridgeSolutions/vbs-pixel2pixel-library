@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 138,
- "date": "2026-12-22T18:50:58.634Z",
- "count": 233,
+ "version": 139,
+ "date": "2026-12-22T19:06:50.181Z",
+ "count": 234,
  "items": [
   {
    "id": "aja-3g-ama",
@@ -354,6 +354,15 @@
    "category": "switcher",
    "file": "devices/blackmagic-atem-4me-constellation-4k.json",
    "hash": "529b7196",
+   "v": 2
+  },
+  {
+   "id": "blackmagic-hyperdeck-studio-12g-pro",
+   "brand": "blackmagic",
+   "model": "Hyperdeck Studio 12G Pro",
+   "category": "capture",
+   "file": "devices/blackmagic-hyperdeck-studio-12g-pro.json",
+   "hash": "29ca12c8",
    "v": 2
   },
   {
@@ -2103,5 +2112,5 @@
    "v": 3
   }
  ],
- "hash": "c3879e18"
+ "hash": "4af015e9"
 }
