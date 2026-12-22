@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 135,
- "date": "2026-12-22T18:28:41.567Z",
- "count": 230,
+ "version": 136,
+ "date": "2026-12-22T18:42:59.571Z",
+ "count": 231,
  "items": [
   {
    "id": "aja-3g-ama",
@@ -1185,6 +1185,15 @@
    "v": 4
   },
   {
+   "id": "decimator-dd-md-quad",
+   "brand": "Decimator",
+   "model": "DD-MD-QUAD",
+   "category": "misc",
+   "file": "devices/decimator-dd-md-quad.json",
+   "hash": "812d6382",
+   "v": 1
+  },
+  {
    "id": "desembedder-sdi-ultrahd-vers-audio-blackmagic-6gsdi",
    "brand": "Desembedder",
    "model": "SDI UltraHD vers Audio BlackMagic 6GSDI",
@@ -2076,5 +2085,5 @@
    "v": 3
   }
  ],
- "hash": "2a98dd7e"
+ "hash": "3cb5a4f2"
 }
