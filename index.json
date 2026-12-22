@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 151,
- "date": "2026-12-22T21:10:41.291Z",
- "count": 259,
+ "version": 152,
+ "date": "2026-12-22T21:12:50.857Z",
+ "count": 261,
  "items": [
   {
    "id": "aja-3g-ama",
@@ -1824,6 +1824,24 @@
    "v": 1
   },
   {
+   "id": "mx2-48x48-hdmi20-a-r",
+   "brand": "•",
+   "model": "MX2-48x48-HDMI20-A-R",
+   "category": "misc",
+   "file": "devices/mx2-48x48-hdmi20-a-r.json",
+   "hash": "e6a9b430",
+   "v": 1
+  },
+  {
+   "id": "mx2-48x48-hdmi20-a-r-2",
+   "brand": "•",
+   "model": "MX2-48x48-HDMI20-A-R",
+   "category": "matrix",
+   "file": "devices/mx2-48x48-hdmi20-a-r-2.json",
+   "hash": "599edbe1",
+   "v": 1
+  },
+  {
    "id": "mx2-8x8-dh-4dpi-a",
    "brand": "•",
    "model": "MX2-8x8-DH-4DPi-A",
@@ -2337,5 +2355,5 @@
    "v": 1
   }
  ],
- "hash": "823cb9b7"
+ "hash": "2d6a8323"
 }
