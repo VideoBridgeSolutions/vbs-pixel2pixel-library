@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 117,
- "date": "2026-12-22T10:21:32.909Z",
- "count": 211,
+ "version": 118,
+ "date": "2026-12-22T11:18:05.931Z",
+ "count": 212,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -301,6 +301,15 @@
    "file": "devices/blackmagic-atem-4me-constellation-4k.json",
    "hash": "529b7196",
    "v": 2
+  },
+  {
+   "id": "blackmagic-hyperdeck-studio-hd-plus-6g",
+   "brand": "blackmagic",
+   "model": "Hyperdeck Studio HD plus 6G",
+   "category": "capture",
+   "file": "devices/blackmagic-hyperdeck-studio-hd-plus-6g.json",
+   "hash": "3a7e1590",
+   "v": 1
   },
   {
    "id": "blackmagic-micro-converter-hdmi-to-sdi-12g",
@@ -1905,5 +1914,5 @@
    "v": 3
   }
  ],
- "hash": "e1ec8dca"
+ "hash": "a6243457"
 }
