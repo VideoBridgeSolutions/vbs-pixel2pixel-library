@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 155,
- "date": "2026-12-22T21:21:14.113Z",
- "count": 264,
+ "version": 156,
+ "date": "2026-12-22T21:30:54.202Z",
+ "count": 265,
  "items": [
   {
    "id": "aja-3g-ama",
@@ -1545,6 +1545,15 @@
    "v": 1
   },
   {
+   "id": "lightware-gvn-mmu-x100",
+   "brand": "LIGHTWARE",
+   "model": "GVN-MMU-X100",
+   "category": "control",
+   "file": "devices/lightware-gvn-mmu-x100.json",
+   "hash": "ba97f9f0",
+   "v": 2
+  },
+  {
    "id": "luminex-giga-20t-giga-switch-16ports-4-x-10gb-1",
    "brand": "Luminex",
    "model": "GIGA-20T Giga switch 16ports + 4 x 10Gb 1",
@@ -2382,5 +2391,5 @@
    "v": 1
   }
  ],
- "hash": "90e916b8"
+ "hash": "6be5c7f8"
 }
