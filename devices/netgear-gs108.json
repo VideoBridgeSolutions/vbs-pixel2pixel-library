@@ -154,7 +154,7 @@
   "https://www.downloads.netgear.com/files/GDC/GS108V4/GS108v4_IG_24Apr2014.pdf",
   "https://www.netgear.com/business/wired/switches/unmanaged/gs108/"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : typ_w (NETGEAR publishes only a maximum, no typical consumption), power_connector (the adapter is external, 12V DC; the plug type on the switch is not stated in the sources, so it is left blank), DC power input port not listed in ports because its connector type is unconfirmed, port side (front/rear): the datasheet's front/rear table was garbled; 'front' for the RJ45 ports is an assumption, rack (desktop/wall-mount only; a rack kit is not listed for the GS108), weight (0.5 kg vs 0.47 kg between NETGEAR documents)",
  "defaultCfg": null,
  "family": "",
@@ -163,6 +163,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-22T17:05:05.923Z"
+ "v": 2,
+ "updated": "2026-12-22T17:15:47.787Z"
 }

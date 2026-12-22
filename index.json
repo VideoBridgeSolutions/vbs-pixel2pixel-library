@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 124,
- "date": "2026-12-22T17:14:13.278Z",
- "count": 216,
+ "version": 125,
+ "date": "2026-12-22T17:26:06.912Z",
+ "count": 218,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -186,6 +186,15 @@
    "v": 2
   },
   {
+   "id": "apple-macbook-pro-14-m4",
+   "brand": "Apple",
+   "model": "Macbook Pro 14 M4",
+   "category": "computer",
+   "file": "devices/apple-macbook-pro-14-m4.json",
+   "hash": "bb9f8b7a",
+   "v": 2
+  },
+  {
    "id": "atem-blackmagic-4m-e-broadcast-studio-4k-20-in-12gsdi-16-incrust",
    "brand": "ATEM",
    "model": "BlackMagic 4M/E Broadcast Studio 4K 20 in 12GSDI/16 Incrust",
@@ -267,6 +276,15 @@
    "v": 8
   },
   {
+   "id": "barco-image-pro-3g",
+   "brand": "Barco",
+   "model": "IMAGE PRO 3G",
+   "category": "converter",
+   "file": "devices/barco-image-pro-3g.json",
+   "hash": "3b1abeae",
+   "v": 1
+  },
+  {
    "id": "barco-s3-4k",
    "brand": "Barco",
    "model": "S3-4K",
@@ -308,8 +326,8 @@
    "model": "Hyperdeck Studio HD plus 6G",
    "category": "capture",
    "file": "devices/blackmagic-hyperdeck-studio-hd-plus-6g.json",
-   "hash": "3a7e1590",
-   "v": 1
+   "hash": "d0c0a78b",
+   "v": 2
   },
   {
    "id": "blackmagic-micro-converter-hdmi-to-sdi-12g",
@@ -335,8 +353,8 @@
    "model": "SDI to HDMI 6G",
    "category": "converter",
    "file": "devices/blackmagic-sdi-to-hdmi-6g.json",
-   "hash": "7a78f474",
-   "v": 1
+   "hash": "eafbeb6f",
+   "v": 2
   },
   {
    "id": "blackmagic-smartview-4k-g2-moniteur-rackable-6u-15-6-4k-12g-sdi-1",
@@ -1577,8 +1595,8 @@
    "model": "GS108",
    "category": "network",
    "file": "devices/netgear-gs108.json",
-   "hash": "e34dbd5b",
-   "v": 1
+   "hash": "a55179be",
+   "v": 2
   },
   {
    "id": "netgear-m4250-10g2f-poeplus",
@@ -1950,5 +1968,5 @@
    "v": 3
   }
  ],
- "hash": "399d84ea"
+ "hash": "1cf8d370"
 }

@@ -469,7 +469,7 @@
   "https://www.lunchboxaudio.com/blackmagic-design-hyperdeck-studio-hd-plus/",
   "https://www.thegfx.ai/product/blackmagic-design-hyperdeck-studio-hd-plus"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : typ_w (typical power consumption not published; only 100 W max), power_connector (AC inlet connector type not stated in any source found; likely an IEC type but unconfirmed), kg (conflicting: 1.147 kg vs 0.82 kg vs 1.5 kg; the Blackmagic techspecs page shows no physical values in the retrieved text), w_mm/h_mm/d_mm (taken from retailer/manual listings, not the Blackmagic page text), port side (front/rear) for most connectors: rear assumed, not explicitly stated; USB-C panel side unconfirmed, RS-422 DB9 connector type came from a retailer listing, not Blackmagic's page, whether the SDI loop out is one of the 2 SDI outputs (Blackmagic lists 2 SDI outputs + 1 monitor out; B&H lists loop-out plus 2 outputs)",
  "defaultCfg": null,
  "family": "",
@@ -478,6 +478,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-22T11:18:01.342Z"
+ "v": 2,
+ "updated": "2026-12-22T17:15:31.237Z"
 }

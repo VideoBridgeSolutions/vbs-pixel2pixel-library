@@ -209,7 +209,7 @@
   "https://shop.diginet.pro/en-us/blackmagic-design-mini-converter-sdi-to-hdmi-6g-067007",
   "https://gzhls.at/blob/ldb/6/1/b/f/5bdddfd69200e8e2f42a55c80953e763fbc4.pdf"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : Product identity (name was ambiguous; assumed Mini Converter SDI to HDMI 6G, CONVMBSH4K6G), max_w (no maximum power figure published), Front/rear side of each connector, HDMI version (assumed hdmi14 because the unit tops out at UHD p30), USB connector type (usb-b is a guess), DC inlet connector type (listings say barrel; Blackmagic's own page does not name it), Dimensions and weight (retailer data, not the Blackmagic page), Operating voltage range (12-18V vs 12-31V in different sources)",
  "defaultCfg": null,
  "family": "",
@@ -218,6 +218,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-22T16:59:55.567Z"
+ "v": 2,
+ "updated": "2026-12-22T17:15:36.870Z"
 }
