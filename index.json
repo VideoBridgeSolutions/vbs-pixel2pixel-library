@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 163,
- "date": "2026-12-22T21:45:48.613Z",
- "count": 272,
+ "version": 164,
+ "date": "2026-12-22T21:51:36.142Z",
+ "count": 273,
  "items": [
   {
    "id": "aja-3g-ama",
@@ -1617,6 +1617,15 @@
    "v": 2
   },
   {
+   "id": "lightware-hdmi20-optc-rx220-pro",
+   "brand": "LIGHTWARE",
+   "model": "HDMI20-OPTC-RX220-Pro",
+   "category": "extender",
+   "file": "devices/lightware-hdmi20-optc-rx220-pro.json",
+   "hash": "75c1d993",
+   "v": 1
+  },
+  {
    "id": "luminex-giga-20t-giga-switch-16ports-4-x-10gb-1",
    "brand": "Luminex",
    "model": "GIGA-20T Giga switch 16ports + 4 x 10Gb 1",
@@ -2454,5 +2463,5 @@
    "v": 1
   }
  ],
- "hash": "505f1910"
+ "hash": "e694730b"
 }
