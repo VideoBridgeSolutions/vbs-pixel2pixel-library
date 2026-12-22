@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 150,
- "date": "2026-12-22T21:08:43.899Z",
- "count": 258,
+ "version": 151,
+ "date": "2026-12-22T21:10:41.291Z",
+ "count": 259,
  "items": [
   {
    "id": "aja-3g-ama",
@@ -1806,6 +1806,15 @@
    "v": 2
   },
   {
+   "id": "mx2-32x32-dh-16dpi-a-r",
+   "brand": "•",
+   "model": "MX2-32x32-DH-16DPi-A-R",
+   "category": "matrix",
+   "file": "devices/mx2-32x32-dh-16dpi-a-r.json",
+   "hash": "407ba463",
+   "v": 1
+  },
+  {
    "id": "mx2-32x32-hdmi20-a-r",
    "brand": "•",
    "model": "MX2-32x32-HDMI20-A-R",
@@ -2328,5 +2337,5 @@
    "v": 1
   }
  ],
- "hash": "451b62ee"
+ "hash": "823cb9b7"
 }
