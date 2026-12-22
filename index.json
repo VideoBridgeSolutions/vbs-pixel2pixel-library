@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 134,
- "date": "2026-12-22T18:18:28.616Z",
- "count": 229,
+ "version": 135,
+ "date": "2026-12-22T18:28:41.567Z",
+ "count": 230,
  "items": [
   {
    "id": "aja-3g-ama",
@@ -220,6 +220,15 @@
    "file": "devices/apple-macbook-pro-14-m4.json",
    "hash": "bb9f8b7a",
    "v": 2
+  },
+  {
+   "id": "apple-macmini",
+   "brand": "Apple",
+   "model": "Macmini",
+   "category": "computer",
+   "file": "devices/apple-macmini.json",
+   "hash": "6f242d66",
+   "v": 1
   },
   {
    "id": "atem-blackmagic-4m-e-broadcast-studio-4k-20-in-12gsdi-16-incrust",
@@ -2067,5 +2076,5 @@
    "v": 3
   }
  ],
- "hash": "7a020440"
+ "hash": "2a98dd7e"
 }
