@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 126,
- "date": "2026-12-22T17:27:42.557Z",
- "count": 218,
+ "version": 127,
+ "date": "2026-12-22T17:29:40.466Z",
+ "count": 219,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -1752,6 +1752,15 @@
    "v": 2
   },
   {
+   "id": "panasonic-av-hs60c2e",
+   "brand": "Panasonic",
+   "model": "AV-HS60C2E",
+   "category": "control",
+   "file": "devices/panasonic-av-hs60c2e.json",
+   "hash": "98cc3850",
+   "v": 2
+  },
+  {
    "id": "pav-lof-hf-perfectcue-usb-2-telecommande",
    "brand": "Pav",
    "model": "lof HF - PerfectCue USB / 2 Telecommande",
@@ -1968,5 +1977,5 @@
    "v": 3
   }
  ],
- "hash": "996845f3"
+ "hash": "8e5da554"
 }
