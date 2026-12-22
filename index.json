@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 111,
- "date": "2026-12-22T07:55:11.355Z",
+ "version": 112,
+ "date": "2026-12-22T08:00:34.306Z",
  "count": 211,
  "items": [
   {
@@ -1370,8 +1370,8 @@
    "model": "Keyboard",
    "category": "misc",
    "file": "devices/generique-keyboard.json",
-   "hash": "f9bde7ab",
-   "v": 1
+   "hash": "1b4aec83",
+   "v": 2
   },
   {
    "id": "green-hippo-hippotizer-boreal-plus-mk2",
@@ -1905,5 +1905,5 @@
    "v": 3
   }
  ],
- "hash": "4410004d"
+ "hash": "4f6e1378"
 }
