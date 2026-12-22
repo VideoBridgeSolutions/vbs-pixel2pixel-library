@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 158,
- "date": "2026-12-22T21:36:10.649Z",
- "count": 267,
+ "version": 159,
+ "date": "2026-12-22T21:38:33.167Z",
+ "count": 268,
  "items": [
   {
    "id": "aja-3g-ama",
@@ -1554,6 +1554,15 @@
    "v": 1
   },
   {
+   "id": "lightware-gvn-hdmi-rx110ap-dnt",
+   "brand": "LIGHTWARE",
+   "model": "GVN-HDMI-RX110AP-DNT",
+   "category": "extender",
+   "file": "devices/lightware-gvn-hdmi-rx110ap-dnt.json",
+   "hash": "d195d56b",
+   "v": 1
+  },
+  {
    "id": "lightware-gvn-lws-1g-26g4f-p",
    "brand": "LIGHTWARE",
    "model": "GVN-LWS-1G-26G4F-P",
@@ -2409,5 +2418,5 @@
    "v": 1
   }
  ],
- "hash": "c612891e"
+ "hash": "1b1174bc"
 }
