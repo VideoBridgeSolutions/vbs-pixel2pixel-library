@@ -1,0 +1,223 @@
+{
+ "id": "blackmagic-sdi-to-hdmi-6g",
+ "brand": "blackmagic",
+ "model": "SDI to HDMI 6G",
+ "category": "converter",
+ "dims": {
+  "w": 114,
+  "h": 23,
+  "d": 92,
+  "u": null,
+  "rack": null
+ },
+ "kg": 0.3,
+ "form": null,
+ "mounts": [],
+ "power": {
+  "source": "mains",
+  "typW": 5.2,
+  "maxW": null,
+  "psu": 1,
+  "redundant": false,
+  "connector": "dcbarrel"
+ },
+ "ports": [
+  {
+   "group": "Video Inputs",
+   "label": "SDI In (main)",
+   "count": 1,
+   "start": 1,
+   "signal": "sdi6g",
+   "connector": "bnc",
+   "dir": "in",
+   "side": "rear",
+   "note": "SD/HD/3G/6G-SDI, auto-detect",
+   "pool": "",
+   "optional": false,
+   "mirror": null,
+   "ord": null,
+   "shares": null
+  },
+  {
+   "group": "Video Inputs",
+   "label": "ALT SDI In (redundant)",
+   "count": 1,
+   "start": 1,
+   "signal": "sdi6g",
+   "connector": "bnc",
+   "dir": "in",
+   "side": "rear",
+   "note": "Automatic switch-over if main input is lost",
+   "pool": "",
+   "optional": false,
+   "mirror": null,
+   "ord": null,
+   "shares": null
+  },
+  {
+   "group": "Video Outputs",
+   "label": "SDI Loop Out",
+   "count": 1,
+   "start": 1,
+   "signal": "sdi6g",
+   "connector": "bnc",
+   "dir": "out",
+   "side": "rear",
+   "note": "Re-clocked loop output",
+   "pool": "",
+   "optional": false,
+   "mirror": null,
+   "ord": null,
+   "shares": null
+  },
+  {
+   "group": "Video Outputs",
+   "label": "HDMI Out",
+   "count": 1,
+   "start": 1,
+   "signal": "hdmi14",
+   "connector": "hdmi",
+   "dir": "out",
+   "side": "rear",
+   "note": "HDMI type A, up to UHD 2160p30 / DCI 4K 24p; HDMI version not stated in the data found",
+   "pool": "",
+   "optional": false,
+   "mirror": null,
+   "ord": null,
+   "shares": null
+  },
+  {
+   "group": "Audio Outputs",
+   "label": "Analog/AES Audio Out",
+   "count": 2,
+   "start": 1,
+   "signal": "audio-analog",
+   "connector": "jack635",
+   "dir": "out",
+   "side": "rear",
+   "note": "1/4 inch jacks: 2 ch balanced analog, or 4 ch AES/EBU digital on the same jacks",
+   "pool": "",
+   "optional": false,
+   "mirror": null,
+   "ord": null,
+   "shares": null
+  },
+  {
+   "group": "Control",
+   "label": "USB (config/firmware)",
+   "count": 1,
+   "start": 1,
+   "signal": "usb",
+   "connector": "usb-b",
+   "dir": "io",
+   "side": "rear",
+   "note": "USB 2.0 for settings and firmware updates; connector type not confirmed",
+   "pool": "",
+   "optional": false,
+   "mirror": null,
+   "ord": null,
+   "shares": null
+  },
+  {
+   "group": "Power",
+   "label": "DC Power In",
+   "count": 1,
+   "start": 1,
+   "signal": "dc",
+   "connector": "dcbarrel",
+   "dir": "in",
+   "side": "rear",
+   "note": "12V external PSU included; operating range 12-31V DC",
+   "pool": "",
+   "optional": false,
+   "mirror": null,
+   "ord": null,
+   "shares": null
+  }
+ ],
+ "slots": [],
+ "cards": [],
+ "cardsFrom": null,
+ "cardOrder": [],
+ "front": {
+  "items": [
+   {
+    "kind": "port",
+    "ref": "g6:0",
+    "x": 11,
+    "y": 11.5,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g0:0",
+    "x": 29,
+    "y": 11.5,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g1:0",
+    "x": 50.5,
+    "y": 11.5,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g2:0",
+    "x": 74.5,
+    "y": 11.5,
+    "rot": 0
+   }
+  ],
+  "guides": []
+ },
+ "rear": {
+  "items": [
+   {
+    "kind": "port",
+    "ref": "g3:0",
+    "x": 22.5,
+    "y": 11.5,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g4:0",
+    "x": 67.5,
+    "y": 10.5,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g4:1",
+    "x": 94,
+    "y": 10.5,
+    "rot": 0
+   }
+  ],
+  "guides": []
+ },
+ "model3d": null,
+ "mesh": null,
+ "pic": null,
+ "picFront": null,
+ "src": [
+  "https://www.blackmagicdesign.com/products/miniconverters/techspecs",
+  "https://www.bhphotovideo.com/c/product/1375458-REG/blackmagic_design_convmbsh4k6g_mini_converter_sdi.html",
+  "https://www.solidsignal.com/Blackmagic-Design-Mini-Converter-SDI-to-HDMI-6G-BMD-CONVMBSH4K6G",
+  "https://shop.diginet.pro/en-us/blackmagic-design-mini-converter-sdi-to-hdmi-6g-067007",
+  "https://gzhls.at/blob/ldb/6/1/b/f/5bdddfd69200e8e2f42a55c80953e763fbc4.pdf"
+ ],
+ "confidence": "partial",
+ "notes": "IA — non confirmé : Product identity (name was ambiguous; assumed Mini Converter SDI to HDMI 6G, CONVMBSH4K6G), max_w (no maximum power figure published), Front/rear side of each connector, HDMI version (assumed hdmi14 because the unit tops out at UHD p30), USB connector type (usb-b is a guess), DC inlet connector type (listings say barrel; Blackmagic's own page does not name it), Dimensions and weight (retailer data, not the Blackmagic page), Operating voltage range (12-18V vs 12-31V in different sources)",
+ "defaultCfg": null,
+ "family": "",
+ "alsoFits": [],
+ "pools": [],
+ "cardDir": null,
+ "cardMode": "auto",
+ "author": "vbs",
+ "v": 1,
+ "updated": "2026-12-22T16:59:55.567Z"
+}
