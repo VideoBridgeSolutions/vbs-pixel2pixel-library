@@ -1,7 +1,7 @@
 {
  "id": "souris-d-ordinateur",
- "brand": "Souris",
- "model": "d'ordinateur",
+ "brand": "Générique",
+ "model": "Mouse",
  "category": "misc",
  "dims": {
   "w": null,
@@ -85,6 +85,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-22T07:51:03.489Z"
+ "v": 2,
+ "updated": "2026-12-22T08:02:59.643Z"
 }

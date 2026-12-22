@@ -29,7 +29,7 @@
    "start": 1,
    "signal": "usb",
    "connector": "usb-a",
-   "dir": "out",
+   "dir": "in",
    "side": "rear",
    "note": "USB 3.0 up to 5 Gbps, backward compatible with USB 2.0/1.1. Datasheet doesn't say which panel side they are on.",
    "pool": "",
@@ -45,7 +45,7 @@
    "start": 1,
    "signal": "usb",
    "connector": "usb-c",
-   "dir": "in",
+   "dir": "out",
    "side": "rear",
    "note": "USB 3.0 Micro-B input to host PC (1 m USB 3.0 cable included). The enum has no micro-B option, so usb-b is the closest match.",
    "pool": "",
@@ -176,6 +176,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-22T07:55:08.667Z"
+ "v": 2,
+ "updated": "2026-12-22T08:01:24.410Z"
 }
