@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 159,
- "date": "2026-12-22T21:38:33.167Z",
- "count": 268,
+ "version": 160,
+ "date": "2026-12-22T21:41:05.324Z",
+ "count": 269,
  "items": [
   {
    "id": "aja-3g-ama",
@@ -1563,6 +1563,15 @@
    "v": 1
   },
   {
+   "id": "lightware-gvn-hdmi-tx210ap",
+   "brand": "LIGHTWARE",
+   "model": "GVN-HDMI-TX210AP",
+   "category": "extender",
+   "file": "devices/lightware-gvn-hdmi-tx210ap.json",
+   "hash": "a2964418",
+   "v": 1
+  },
+  {
    "id": "lightware-gvn-lws-1g-26g4f-p",
    "brand": "LIGHTWARE",
    "model": "GVN-LWS-1G-26G4F-P",
@@ -2418,5 +2427,5 @@
    "v": 1
   }
  ],
- "hash": "1b1174bc"
+ "hash": "1ae2aac7"
 }
