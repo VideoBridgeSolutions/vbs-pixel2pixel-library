@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 157,
- "date": "2026-12-22T21:33:07.033Z",
- "count": 266,
+ "version": 158,
+ "date": "2026-12-22T21:36:10.649Z",
+ "count": 267,
  "items": [
   {
    "id": "aja-3g-ama",
@@ -1554,6 +1554,15 @@
    "v": 1
   },
   {
+   "id": "lightware-gvn-lws-1g-26g4f-p",
+   "brand": "LIGHTWARE",
+   "model": "GVN-LWS-1G-26G4F-P",
+   "category": "network",
+   "file": "devices/lightware-gvn-lws-1g-26g4f-p.json",
+   "hash": "e20e00e6",
+   "v": 1
+  },
+  {
    "id": "lightware-gvn-mmu-x100",
    "brand": "LIGHTWARE",
    "model": "GVN-MMU-X100",
@@ -2400,5 +2409,5 @@
    "v": 1
   }
  ],
- "hash": "552e69d5"
+ "hash": "c612891e"
 }
