@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 123,
- "date": "2026-12-22T17:09:49.870Z",
- "count": 215,
+ "version": 124,
+ "date": "2026-12-22T17:14:13.278Z",
+ "count": 216,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -1806,6 +1806,15 @@
    "v": 1
   },
   {
+   "id": "presonus-studio-1824c",
+   "brand": "PreSonus",
+   "model": "Studio 1824C",
+   "category": "audio",
+   "file": "devices/presonus-studio-1824c.json",
+   "hash": "5d5ee212",
+   "v": 1
+  },
+  {
    "id": "pupitre-rp60-panasonic-pilotage-camera-ecran-3-5-5-x-rs422",
    "brand": "Pupitre",
    "model": "Panasonic RP60",
@@ -1941,5 +1950,5 @@
    "v": 3
   }
  ],
- "hash": "c53af4f"
+ "hash": "399d84ea"
 }
