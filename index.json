@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 114,
- "date": "2026-12-22T08:04:55.298Z",
+ "version": 115,
+ "date": "2026-12-22T08:31:15.442Z",
  "count": 211,
  "items": [
   {
@@ -1280,8 +1280,8 @@
    "model": "PerfectCue (récepteur)",
    "category": "control",
    "file": "devices/generic-perfectcue.json",
-   "hash": "46a7e0bf",
-   "v": 6
+   "hash": "6d9349f9",
+   "v": 7
   },
   {
    "id": "generic-presenter-usb",
@@ -1865,8 +1865,8 @@
    "model": "Mouse",
    "category": "misc",
    "file": "devices/souris-d-ordinateur.json",
-   "hash": "fd83bc87",
-   "v": 3
+   "hash": "db01bc30",
+   "v": 4
   },
   {
    "id": "stream-deck-controleur-xl-elgato-ecran-tactile-32-touches-assignables",
@@ -1905,5 +1905,5 @@
    "v": 3
   }
  ],
- "hash": "385c5bfb"
+ "hash": "de634a9e"
 }
