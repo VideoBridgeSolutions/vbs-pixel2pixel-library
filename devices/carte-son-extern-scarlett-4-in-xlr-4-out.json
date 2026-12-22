@@ -276,7 +276,8 @@
   "handles": "none",
   "handleColor": "#B8BEC8",
   "feet": true,
-  "bodyW": null
+  "bodyW": null,
+  "picScale": null
  },
  "mesh": null,
  "pic": null,

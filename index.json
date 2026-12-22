@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 115,
- "date": "2026-12-22T08:31:15.442Z",
+ "version": 116,
+ "date": "2026-12-22T08:48:51.696Z",
  "count": 211,
  "items": [
   {
@@ -47,7 +47,7 @@
    "model": "Aquilon CMax",
    "category": "switcher",
    "file": "devices/analog-way-aquilon-cmax.json",
-   "hash": "6f2a5b3c",
+   "hash": "a05e8233",
    "v": 4
   },
   {
@@ -56,7 +56,7 @@
    "model": "Aquilon CMini",
    "category": "switcher",
    "file": "devices/analog-way-aquilon-cmini.json",
-   "hash": "d86aa198",
+   "hash": "6af14679",
    "v": 15
   },
   {
@@ -74,7 +74,7 @@
    "model": "Aquilon RS1",
    "category": "switcher",
    "file": "devices/analog-way-aquilon-rs1.json",
-   "hash": "fe975f41",
+   "hash": "db7aa9ae",
    "v": 4
   },
   {
@@ -83,7 +83,7 @@
    "model": "Aquilon RS2",
    "category": "switcher",
    "file": "devices/analog-way-aquilon-rs2.json",
-   "hash": "ff2b4941",
+   "hash": "1567dc16",
    "v": 4
   },
   {
@@ -92,7 +92,7 @@
    "model": "Aquilon RS3",
    "category": "switcher",
    "file": "devices/analog-way-aquilon-rs3.json",
-   "hash": "47b1387b",
+   "hash": "c7d0b46a",
    "v": 4
   },
   {
@@ -101,7 +101,7 @@
    "model": "Aquilon RS5",
    "category": "switcher",
    "file": "devices/analog-way-aquilon-rs5.json",
-   "hash": "d64d0c4a",
+   "hash": "370ddc47",
    "v": 9
   },
   {
@@ -110,7 +110,7 @@
    "model": "Aquilon RS6",
    "category": "switcher",
    "file": "devices/analog-way-aquilon-rs6.json",
-   "hash": "d3d6d7d9",
+   "hash": "3ad5b5fa",
    "v": 7
   },
   {
@@ -119,7 +119,7 @@
    "model": "DPH104",
    "category": "splitter",
    "file": "devices/analog-way-dph104.json",
-   "hash": "b4fdeb25",
+   "hash": "60b71366",
    "v": 4
   },
   {
@@ -137,8 +137,8 @@
    "model": "RC400T",
    "category": "misc",
    "file": "devices/analog-way-rc400t.json",
-   "hash": "85b230ce",
-   "v": 2
+   "hash": "82029f04",
+   "v": 3
   },
   {
    "id": "analogway-aquilon-rs4",
@@ -146,7 +146,7 @@
    "model": "Aquilon RS4",
    "category": "switcher",
    "file": "devices/analogway-aquilon-rs4.json",
-   "hash": "c726e274",
+   "hash": "a4de10fd",
    "v": 12
   },
   {
@@ -155,7 +155,7 @@
    "model": "Pulse 4K",
    "category": "switcher",
    "file": "devices/analogway-pulse-4k.json",
-   "hash": "3c1e3191",
+   "hash": "c07e4c3c",
    "v": 5
   },
   {
@@ -173,7 +173,7 @@
    "model": "Zenith 200",
    "category": "switcher",
    "file": "devices/analogway-zenith-200.json",
-   "hash": "e52d5c5f",
+   "hash": "7dbcfbd6",
    "v": 4
   },
   {
@@ -200,7 +200,7 @@
    "model": "PIXERA four Gen.2",
    "category": "media-server",
    "file": "devices/avstumpfl-pixera-four-gen2.json",
-   "hash": "c8dd61eb",
+   "hash": "ceaf5f68",
    "v": 4
   },
   {
@@ -209,7 +209,7 @@
    "model": "PIXERA one Gen.2",
    "category": "media-server",
    "file": "devices/avstumpfl-pixera-one-gen2.json",
-   "hash": "81fdf570",
+   "hash": "7424e525",
    "v": 13
   },
   {
@@ -218,7 +218,7 @@
    "model": "PIXERA two Gen.2",
    "category": "media-server",
    "file": "devices/avstumpfl-pixera-two-gen2.json",
-   "hash": "cb5bb2c9",
+   "hash": "4725d64",
    "v": 5
   },
   {
@@ -236,7 +236,7 @@
    "model": "PANASONIC Caméra tourelle PTZ 4K 3",
    "category": "camera",
    "file": "devices/aw-ue160-panasonic-camera-tourelle-ptz-4k-3.json",
-   "hash": "c8c80a37",
+   "hash": "c209a3a8",
    "v": 2
   },
   {
@@ -245,7 +245,7 @@
    "model": "PANASONIC Caméra tourelle PTZ HD",
    "category": "camera",
    "file": "devices/aw-ue50k-panasonic-camera-tourelle-ptz-hd.json",
-   "hash": "17570a9d",
+   "hash": "d16156b4",
    "v": 2
   },
   {
@@ -254,7 +254,7 @@
    "model": "E2 Gen 2",
    "category": "switcher",
    "file": "devices/barco-e2-gen2.json",
-   "hash": "5af9d11d",
+   "hash": "3f05550c",
    "v": 17
   },
   {
@@ -263,7 +263,7 @@
    "model": "Event Master Ex",
    "category": "switcher",
    "file": "devices/barco-ex.json",
-   "hash": "1af5fcaa",
+   "hash": "834cef8b",
    "v": 8
   },
   {
@@ -272,7 +272,7 @@
    "model": "S3-4K",
    "category": "switcher",
    "file": "devices/barco-s3-4k.json",
-   "hash": "26162765",
+   "hash": "9d1520e4",
    "v": 7
   },
   {
@@ -326,7 +326,7 @@
    "model": "SMARTVIEW/4K-G2 Moniteur rackable 6U 15.6” 4K 12G-SDI 1",
    "category": "monitor",
    "file": "devices/blackmagic-smartview-4k-g2-moniteur-rackable-6u-15-6-4k-12g-sdi-1.json",
-   "hash": "36b0945b",
+   "hash": "548a182",
    "v": 2
   },
   {
@@ -335,7 +335,7 @@
    "model": "SMARTVIEW/4K-G3 Moniteur rackable 6U 15.6” 4K 12G-SDI 1",
    "category": "monitor",
    "file": "devices/blackmagic-smartview-4k-g3-moniteur-rackable-6u-15-6-4k-12g-sdi-1.json",
-   "hash": "856be80d",
+   "hash": "3b39a8a2",
    "v": 2
   },
   {
@@ -1010,7 +1010,7 @@
    "model": "son extern Scarlett 4 IN-XLR 4 OUT",
    "category": "audio",
    "file": "devices/carte-son-extern-scarlett-4-in-xlr-4-out.json",
-   "hash": "9ce64f90",
+   "hash": "a80f6f25",
    "v": 3
   },
   {
@@ -1082,7 +1082,7 @@
    "model": "Z6 PRO-G2",
    "category": "led-processor",
    "file": "devices/colorlight-z6-pro-g2.json",
-   "hash": "abf3458c",
+   "hash": "6c0a217f",
    "v": 4
   },
   {
@@ -1100,7 +1100,7 @@
    "model": "gx 3",
    "category": "media-server",
    "file": "devices/disguise-gx-3.json",
-   "hash": "1362b75e",
+   "hash": "b69d49fd",
    "v": 6
   },
   {
@@ -1109,7 +1109,7 @@
    "model": "gx 3+",
    "category": "media-server",
    "file": "devices/disguise-gx-3-.json",
-   "hash": "d6536f61",
+   "hash": "2e16dfb0",
    "v": 6
   },
   {
@@ -1118,7 +1118,7 @@
    "model": "rx III",
    "category": "media-server",
    "file": "devices/disguise-rx-iii.json",
-   "hash": "ae2d4838",
+   "hash": "23e0e23b",
    "v": 6
   },
   {
@@ -1127,7 +1127,7 @@
    "model": "vx 4+",
    "category": "media-server",
    "file": "devices/disguise-vx-4plus.json",
-   "hash": "8edb553e",
+   "hash": "5d63bea3",
    "v": 16
   },
   {
@@ -1253,7 +1253,7 @@
    "model": "Mac mini",
    "category": "computer",
    "file": "devices/generic-mac-mini.json",
-   "hash": "f924d888",
+   "hash": "495dd15f",
    "v": 10
   },
   {
@@ -1262,7 +1262,7 @@
    "model": "MacBook Pro 16\"",
    "category": "computer",
    "file": "devices/generic-macbook-pro.json",
-   "hash": "3efcfd1",
+   "hash": "30224158",
    "v": 7
   },
   {
@@ -1370,7 +1370,7 @@
    "model": "Keyboard",
    "category": "misc",
    "file": "devices/generique-keyboard.json",
-   "hash": "1b4aec83",
+   "hash": "875b9b0c",
    "v": 2
   },
   {
@@ -1379,7 +1379,7 @@
    "model": "Hippotizer Boreal+ MK2",
    "category": "media-server",
    "file": "devices/green-hippo-hippotizer-boreal-plus-mk2.json",
-   "hash": "2be8037a",
+   "hash": "891c1ea7",
    "v": 3
   },
   {
@@ -1442,7 +1442,7 @@
    "model": "28'' Iiyama 4K 3840X2160 USB / HDMI DisplayPort",
    "category": "monitor",
    "file": "devices/moniteur-28-iiyama-4k-3840x2160-usb-hdmi-displayport.json",
-   "hash": "e9914624",
+   "hash": "d1202797",
    "v": 2
   },
   {
@@ -1451,7 +1451,7 @@
    "model": "32'' AOC 4K 3840X2160 USB / HDMI DisplayPort",
    "category": "monitor",
    "file": "devices/moniteur-32-aoc-4k-3840x2160-usb-hdmi-displayport.json",
-   "hash": "3e7dd6fa",
+   "hash": "e3db0b33",
    "v": 2
   },
   {
@@ -1460,7 +1460,7 @@
    "model": "32\" Led Samsung QM32C 16:9 HD 81 cm Dalle Mate / 3 x HDMI 2.0",
    "category": "monitor",
    "file": "devices/moniteur-32-led-samsung-qm32c-16-9-hd-81-cm-dalle-mate-3-x-hdmi-2-0.json",
-   "hash": "d9442712",
+   "hash": "511b447d",
    "v": 1
   },
   {
@@ -1469,7 +1469,7 @@
    "model": "43\" Led Samsung 4K/ 3xHDMI / USB",
    "category": "monitor",
    "file": "devices/moniteur-43-led-samsung-4k-3xhdmi-usb.json",
-   "hash": "123889aa",
+   "hash": "7188771",
    "v": 1
   },
   {
@@ -1478,7 +1478,7 @@
    "model": "55\" Led Samsung QM55C 16:9 4K 138 cm Dalle Mate / 3 x HDMI",
    "category": "monitor",
    "file": "devices/moniteur-55-led-samsung-qm55c-16-9-4k-138-cm-dalle-mate-3-x-hdmi.json",
-   "hash": "895954d2",
+   "hash": "4c4d083f",
    "v": 1
   },
   {
@@ -1487,7 +1487,7 @@
    "model": "55'' sans bord",
    "category": "monitor",
    "file": "devices/moniteur-55-sans-bord.json",
-   "hash": "591e5fae",
+   "hash": "4223573",
    "v": 1
   },
   {
@@ -1496,7 +1496,7 @@
    "model": "65\" QLED Samsung 16:9 4K 3840x2160 HDMI, USB",
    "category": "monitor",
    "file": "devices/moniteur-65-qled-samsung-16-9-4k-3840x2160-hdmi-usb.json",
-   "hash": "cd92c1ce",
+   "hash": "96d3bebf",
    "v": 1
   },
   {
@@ -1505,7 +1505,7 @@
    "model": "75\" Led LG 16:9 4K - 190 cm 4 x HDMI 2.0 /2 x USB",
    "category": "monitor",
    "file": "devices/moniteur-75-led-lg-16-9-4k-190-cm-4-x-hdmi-2-0-2-x-usb.json",
-   "hash": "6e4ed9b9",
+   "hash": "a61c3bdc",
    "v": 1
   },
   {
@@ -1514,7 +1514,7 @@
    "model": "75\" Led Panasonic 16:9 4K - 190 cm 1 x HDMI 4K / 3 x HDMI / USB",
    "category": "monitor",
    "file": "devices/moniteur-75-led-panasonic-16-9-4k-190-cm-1-x-hdmi-4k-3-x-hdmi-usb.json",
-   "hash": "4cc86c91",
+   "hash": "1ef926d2",
    "v": 1
   },
   {
@@ -1523,7 +1523,7 @@
    "model": "85\" Led Samsung QM85C 16:9 4K 214 cm Dalle Mate / 3 x HDMI",
    "category": "monitor",
    "file": "devices/moniteur-85-led-samsung-qm85c-16-9-4k-214-cm-dalle-mate-3-x-hdmi.json",
-   "hash": "d0ae8a54",
+   "hash": "f7eb29d3",
    "v": 1
   },
   {
@@ -1532,7 +1532,7 @@
    "model": "98\" QLED Samsung 16:9 4K 3840x2160 HDMI 2.1/HDMI 2.0",
    "category": "monitor",
    "file": "devices/moniteur-98-qled-samsung-16-9-4k-3840x2160-hdmi-2-1-hdmi-2-0.json",
-   "hash": "ea30c979",
+   "hash": "18e374aa",
    "v": 1
   },
   {
@@ -1550,7 +1550,7 @@
    "model": "M4250-10G2F-PoE+ (GSM4212P)",
    "category": "network",
    "file": "devices/netgear-m4250-10g2f-poeplus.json",
-   "hash": "b3ae4f76",
+   "hash": "93a40c9f",
    "v": 6
   },
   {
@@ -1568,7 +1568,7 @@
    "model": "Switch 8 ports Ethernet Gigabit",
    "category": "network",
    "file": "devices/netgear-switch-8-ports-ethernet-gigabit.json",
-   "hash": "cfb4e272",
+   "hash": "9bb4a039",
    "v": 2
   },
   {
@@ -1586,7 +1586,7 @@
    "model": "CVT4K",
    "category": "converter",
    "file": "devices/novastar-cvt4k.json",
-   "hash": "9b2344fd",
+   "hash": "9405c39a",
    "v": 1
   },
   {
@@ -1595,7 +1595,7 @@
    "model": "H5",
    "category": "led-processor",
    "file": "devices/novastar-h5.json",
-   "hash": "6c2ee5ef",
+   "hash": "6f6eaade",
    "v": 21
   },
   {
@@ -1649,7 +1649,7 @@
    "model": "MX40 Pro",
    "category": "led-processor",
    "file": "devices/novastar-mx40-pro.json",
-   "hash": "66c27a92",
+   "hash": "8f6dc92f",
    "v": 4
   },
   {
@@ -1721,7 +1721,7 @@
    "model": "P20-DS",
    "category": "switcher",
    "file": "devices/pixelhue-p20-ds.json",
-   "hash": "203c5947",
+   "hash": "67859bd8",
    "v": 3
   },
   {
@@ -1730,7 +1730,7 @@
    "model": "P80",
    "category": "switcher",
    "file": "devices/pixelhue-p80.json",
-   "hash": "80b1821",
+   "hash": "dca07ae6",
    "v": 20
   },
   {
@@ -1739,7 +1739,7 @@
    "model": "Q8",
    "category": "switcher",
    "file": "devices/pixelhue-q8.json",
-   "hash": "269f4391",
+   "hash": "840bf2a",
    "v": 17
   },
   {
@@ -1775,7 +1775,7 @@
    "model": "RP60 Panasonic Pilotage caméra Ecran 3,5\" / 5 x RS422",
    "category": "control",
    "file": "devices/pupitre-rp60-panasonic-pilotage-camera-ecran-3-5-5-x-rs422.json",
-   "hash": "e4a1fc4",
+   "hash": "845b62dd",
    "v": 2
   },
   {
@@ -1838,7 +1838,7 @@
    "model": "4K - IMAC 24\" 4,5K/M1/16 Coeurs 16 Go - 1 To SSD",
    "category": "computer",
    "file": "devices/qlab-4k-imac-24-4-5k-m1-16-coeurs-16-go-1-to-ssd.json",
-   "hash": "839966e2",
+   "hash": "fd85d299",
    "v": 2
   },
   {
@@ -1847,7 +1847,7 @@
    "model": "4K - MACBOOKPRO 16\" 3456x2234/M5/18 CPU 48 Go - 1 To SSD",
    "category": "computer",
    "file": "devices/qlab-4k-macbookpro-16-3456x2234-m5-18-cpu-48-go-1-to-ssd.json",
-   "hash": "ea5db7de",
+   "hash": "662f96f5",
    "v": 2
   },
   {
@@ -1865,7 +1865,7 @@
    "model": "Mouse",
    "category": "misc",
    "file": "devices/souris-d-ordinateur.json",
-   "hash": "db01bc30",
+   "hash": "12a18823",
    "v": 4
   },
   {
@@ -1892,7 +1892,7 @@
    "model": "Hub usb 3.0",
    "category": "misc",
    "file": "devices/tp-link-hub-usb-3-0.json",
-   "hash": "1851ac52",
+   "hash": "d5968605",
    "v": 2
   },
   {
@@ -1901,9 +1901,9 @@
    "model": "Nexus",
    "category": "media-server",
    "file": "devices/vbs-nexus-2.json",
-   "hash": "25491f88",
+   "hash": "1b81c615",
    "v": 3
   }
  ],
- "hash": "de634a9e"
+ "hash": "4310919a"
 }
