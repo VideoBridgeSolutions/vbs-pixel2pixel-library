@@ -1,0 +1,181 @@
+{
+ "id": "tp-link-hub-usb-3-0",
+ "brand": "TP-Link",
+ "model": "Hub usb 3.0",
+ "category": "misc",
+ "dims": {
+  "w": 165,
+  "h": 17.5,
+  "d": 65.5,
+  "u": null,
+  "rack": null
+ },
+ "kg": null,
+ "form": null,
+ "mounts": [],
+ "power": {
+  "source": "mains",
+  "typW": null,
+  "maxW": null,
+  "psu": 1,
+  "redundant": false,
+  "connector": null
+ },
+ "ports": [
+  {
+   "group": "Outputs",
+   "label": "USB 3.0 Downstream (Standard A)",
+   "count": 7,
+   "start": 1,
+   "signal": "usb",
+   "connector": "usb-a",
+   "dir": "out",
+   "side": "rear",
+   "note": "USB 3.0 up to 5 Gbps, backward compatible with USB 2.0/1.1. Datasheet doesn't say which panel side they are on.",
+   "pool": "",
+   "optional": false,
+   "mirror": null,
+   "ord": null,
+   "shares": null
+  },
+  {
+   "group": "Inputs",
+   "label": "USB 3.0 Upstream (Micro B)",
+   "count": 1,
+   "start": 1,
+   "signal": "usb",
+   "connector": "usb-c",
+   "dir": "in",
+   "side": "rear",
+   "note": "USB 3.0 Micro-B input to host PC (1 m USB 3.0 cable included). The enum has no micro-B option, so usb-b is the closest match.",
+   "pool": "",
+   "optional": false,
+   "mirror": null,
+   "ord": null,
+   "shares": null
+  },
+  {
+   "group": "Power",
+   "label": "DC power input (external 12 V adapter)",
+   "count": 1,
+   "start": 1,
+   "signal": "dc",
+   "connector": "dcbarrel",
+   "dir": "in",
+   "side": "rear",
+   "note": "Connector type NOT stated in the datasheet. The datasheet only lists an external 12 V power adapter (2.5 A in the datasheet, 2 A on some regional web pages). dcbarrel is an assumption.",
+   "pool": "",
+   "optional": false,
+   "mirror": null,
+   "ord": null,
+   "shares": null
+  }
+ ],
+ "slots": [],
+ "cards": [],
+ "cardsFrom": null,
+ "cardOrder": [],
+ "front": {
+  "items": [
+   {
+    "kind": "port",
+    "ref": "g0:0",
+    "x": 19,
+    "y": 8.75,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g0:1",
+    "x": 42,
+    "y": 8.75,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g0:2",
+    "x": 62.5,
+    "y": 8.75,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g0:3",
+    "x": 84.5,
+    "y": 8.75,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g0:4",
+    "x": 106.5,
+    "y": 8.75,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g0:5",
+    "x": 127,
+    "y": 8.75,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g0:6",
+    "x": 147.5,
+    "y": 8.75,
+    "rot": 0
+   }
+  ],
+  "guides": []
+ },
+ "rear": {
+  "items": [
+   {
+    "kind": "port",
+    "ref": "g1:0",
+    "x": 34.5,
+    "y": 8.75,
+    "rot": 0
+   },
+   {
+    "kind": "port",
+    "ref": "g2:0",
+    "x": 13,
+    "y": 8.75,
+    "rot": 0
+   }
+  ],
+  "guides": []
+ },
+ "model3d": {
+  "body": "#2B2F36",
+  "panel": "#23262C",
+  "ears": true,
+  "earColor": "#3A3E46",
+  "handles": "none",
+  "handleColor": "#B8BEC8",
+  "feet": true,
+  "bodyW": null
+ },
+ "mesh": null,
+ "pic": null,
+ "picFront": null,
+ "src": [
+  "https://static.tp-link.com/resources/document/UH700_1.0_Datasheet.pdf",
+  "https://static.tp-link.com/UH700_Datasheet_03_1473211024826x.pdf",
+  "https://www.tp-link.com/us/home-networking/usb-hub/uh700/",
+  "https://www.tp-link.com/us/document/29714/"
+ ],
+ "confidence": "partial",
+ "notes": "IA — non confirmé : kg (weight not given in the datasheet), typ_w (typical power consumption not given), max_w (max power consumption not given; only the adapter rating of 12V/2.5A in the datasheet, 12V/2A on some web pages, and 5V/1.5A per-port output), psu (assumed 1 external adapter; the datasheet doesn't state a count), power_connector (DC jack type not specified), port side front/rear (not specified), DC input port connector type (dcbarrel is an assumption), Micro-B connector mapped to usb-b (the enum has no micro-B option), Exact model (the user didn't specify one; UH700 chosen, UH400 is the alternative), Chipset (VIA VL812 vs RTS5411 depending on datasheet revision)",
+ "defaultCfg": null,
+ "family": "",
+ "alsoFits": [],
+ "pools": [],
+ "cardDir": null,
+ "cardMode": "auto",
+ "author": "vbs",
+ "v": 1,
+ "updated": "2026-12-22T07:55:08.667Z"
+}
