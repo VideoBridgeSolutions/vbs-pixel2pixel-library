@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 113,
- "date": "2026-12-22T08:03:03.285Z",
+ "version": 114,
+ "date": "2026-12-22T08:04:55.298Z",
  "count": 211,
  "items": [
   {
@@ -1865,8 +1865,8 @@
    "model": "Mouse",
    "category": "misc",
    "file": "devices/souris-d-ordinateur.json",
-   "hash": "b06378d3",
-   "v": 2
+   "hash": "fd83bc87",
+   "v": 3
   },
   {
    "id": "stream-deck-controleur-xl-elgato-ecran-tactile-32-touches-assignables",
@@ -1905,5 +1905,5 @@
    "v": 3
   }
  ],
- "hash": "dc91c45"
+ "hash": "385c5bfb"
 }
