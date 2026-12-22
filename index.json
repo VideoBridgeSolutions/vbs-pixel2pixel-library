@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 109,
- "date": "2026-12-22T06:52:42.141Z",
- "count": 208,
+ "version": 110,
+ "date": "2026-12-22T07:51:07.751Z",
+ "count": 210,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -1365,6 +1365,15 @@
    "v": 7
   },
   {
+   "id": "generique-keyboard",
+   "brand": "Générique",
+   "model": "Keyboard",
+   "category": "misc",
+   "file": "devices/generique-keyboard.json",
+   "hash": "f9bde7ab",
+   "v": 1
+  },
+  {
    "id": "green-hippo-hippotizer-boreal-plus-mk2",
    "brand": "Green Hippo",
    "model": "Hippotizer Boreal+ MK2",
@@ -1851,6 +1860,15 @@
    "v": 2
   },
   {
+   "id": "souris-d-ordinateur",
+   "brand": "Souris",
+   "model": "d'ordinateur",
+   "category": "misc",
+   "file": "devices/souris-d-ordinateur.json",
+   "hash": "f1ce12b1",
+   "v": 1
+  },
+  {
    "id": "stream-deck-controleur-xl-elgato-ecran-tactile-32-touches-assignables",
    "brand": "Stream",
    "model": "Deck controleur XL Elgato Ecran tactile / 32 touches assignables",
@@ -1878,5 +1896,5 @@
    "v": 3
   }
  ],
- "hash": "726b7a6b"
+ "hash": "18643640"
 }
