@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 162,
- "date": "2026-12-22T21:44:00.191Z",
- "count": 270,
+ "version": 163,
+ "date": "2026-12-22T21:45:48.613Z",
+ "count": 272,
  "items": [
   {
    "id": "aja-3g-ama",
@@ -1545,6 +1545,24 @@
    "v": 1
   },
   {
+   "id": "lightware-gvn-hc-tx220ap",
+   "brand": "LIGHTWARE",
+   "model": "GVN-HC-TX220AP",
+   "category": "extender",
+   "file": "devices/lightware-gvn-hc-tx220ap.json",
+   "hash": "dd26f917",
+   "v": 1
+  },
+  {
+   "id": "lightware-gvn-hc-tx220ap-dnt",
+   "brand": "LIGHTWARE",
+   "model": "GVN-HC-TX220AP-DNT",
+   "category": "extender",
+   "file": "devices/lightware-gvn-hc-tx220ap-dnt.json",
+   "hash": "718e4e27",
+   "v": 1
+  },
+  {
    "id": "lightware-gvn-hdmi-rx110ap",
    "brand": "LIGHTWARE",
    "model": "GVN-HDMI-RX110AP",
@@ -2436,5 +2454,5 @@
    "v": 1
   }
  ],
- "hash": "c3e313a0"
+ "hash": "505f1910"
 }
