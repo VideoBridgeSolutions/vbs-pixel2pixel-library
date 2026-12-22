@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 156,
- "date": "2026-12-22T21:30:54.202Z",
- "count": 265,
+ "version": 157,
+ "date": "2026-12-22T21:33:07.033Z",
+ "count": 266,
  "items": [
   {
    "id": "aja-3g-ama",
@@ -1545,6 +1545,15 @@
    "v": 1
   },
   {
+   "id": "lightware-gvn-hdmi-rx110ap",
+   "brand": "LIGHTWARE",
+   "model": "GVN-HDMI-RX110AP",
+   "category": "extender",
+   "file": "devices/lightware-gvn-hdmi-rx110ap.json",
+   "hash": "23ead936",
+   "v": 1
+  },
+  {
    "id": "lightware-gvn-mmu-x100",
    "brand": "LIGHTWARE",
    "model": "GVN-MMU-X100",
@@ -2391,5 +2400,5 @@
    "v": 1
   }
  ],
- "hash": "6be5c7f8"
+ "hash": "552e69d5"
 }
