@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 145,
- "date": "2026-12-22T19:48:40.692Z",
- "count": 243,
+ "version": 146,
+ "date": "2026-12-22T20:50:35.421Z",
+ "count": 251,
  "items": [
   {
    "id": "aja-3g-ama",
@@ -1689,6 +1689,69 @@
    "v": 1
   },
   {
+   "id": "mx2-16x16-dh-8dpi-a-r",
+   "brand": "•",
+   "model": "MX2-16x16-DH-8DPi-A-R",
+   "category": "matrix",
+   "file": "devices/mx2-16x16-dh-8dpi-a-r.json",
+   "hash": "41ffa1a0",
+   "v": 1
+  },
+  {
+   "id": "mx2-16x16-hdmi20",
+   "brand": "•",
+   "model": "MX2-16x16-HDMI20",
+   "category": "matrix",
+   "file": "devices/mx2-16x16-hdmi20.json",
+   "hash": "1a7e129",
+   "v": 1
+  },
+  {
+   "id": "mx2-16x16-hdmi20-audio",
+   "brand": "•",
+   "model": "MX2-16x16-HDMI20-Audio",
+   "category": "matrix",
+   "file": "devices/mx2-16x16-hdmi20-audio.json",
+   "hash": "42a2ed4f",
+   "v": 1
+  },
+  {
+   "id": "mx2-16x16-hdmi20-audio-r",
+   "brand": "•",
+   "model": "MX2-16x16-HDMI20-Audio-R",
+   "category": "matrix",
+   "file": "devices/mx2-16x16-hdmi20-audio-r.json",
+   "hash": "a0c9b823",
+   "v": 3
+  },
+  {
+   "id": "mx2-16x16-hdmi20-r",
+   "brand": "•",
+   "model": "MX2-16x16-HDMI20-R",
+   "category": "matrix",
+   "file": "devices/mx2-16x16-hdmi20-r.json",
+   "hash": "c5a168e1",
+   "v": 1
+  },
+  {
+   "id": "mx2-16x8-hdmi20-audio-r",
+   "brand": "•",
+   "model": "MX2-16x8-HDMI20-Audio-R",
+   "category": "matrix",
+   "file": "devices/mx2-16x8-hdmi20-audio-r.json",
+   "hash": "760a49e7",
+   "v": 1
+  },
+  {
+   "id": "mx2-24x24-hdmi20",
+   "brand": "•",
+   "model": "MX2-24x24-HDMI20",
+   "category": "matrix",
+   "file": "devices/mx2-24x24-hdmi20.json",
+   "hash": "edd19f7c",
+   "v": 1
+  },
+  {
    "id": "mx2-8x8-dh-4dpi-a",
    "brand": "•",
    "model": "MX2-8x8-DH-4DPi-A",
@@ -1713,6 +1776,15 @@
    "category": "matrix",
    "file": "devices/mx2-8x8-dh-8dpi-a.json",
    "hash": "65ab0c10",
+   "v": 1
+  },
+  {
+   "id": "mx2-8x8-dh-8dpio-a",
+   "brand": "•",
+   "model": "MX2-8x8-DH-8DPio-A",
+   "category": "matrix",
+   "file": "devices/mx2-8x8-dh-8dpio-a.json",
+   "hash": "62cd51dd",
    "v": 1
   },
   {
@@ -2193,5 +2265,5 @@
    "v": 1
   }
  ],
- "hash": "91c261a6"
+ "hash": "587e472d"
 }
