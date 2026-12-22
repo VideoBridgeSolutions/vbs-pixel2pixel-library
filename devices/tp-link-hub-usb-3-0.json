@@ -29,7 +29,7 @@
    "start": 1,
    "signal": "usb",
    "connector": "usb-a",
-   "dir": "in",
+   "dir": "io",
    "side": "rear",
    "note": "USB 3.0 up to 5 Gbps, backward compatible with USB 2.0/1.1. Datasheet doesn't say which panel side they are on.",
    "pool": "",
@@ -177,6 +177,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 2,
- "updated": "2026-12-22T08:01:24.410Z"
+ "v": 3,
+ "updated": "2026-12-22T15:24:50.988Z"
 }
