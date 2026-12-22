@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 108,
- "date": "2026-12-21T23:30:18.214Z",
- "count": 207,
+ "version": 109,
+ "date": "2026-12-22T06:52:42.141Z",
+ "count": 208,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -227,8 +227,8 @@
    "model": "PANASONIC Remote Panel pour PTZ Panasonic 1",
    "category": "control",
    "file": "devices/aw-rp150-panasonic-remote-panel-pour-ptz-panasonic-1.json",
-   "hash": "d9644f68",
-   "v": 1
+   "hash": "6c6c3076",
+   "v": 2
   },
   {
    "id": "aw-ue160-panasonic-camera-tourelle-ptz-4k-3",
@@ -236,8 +236,8 @@
    "model": "PANASONIC Caméra tourelle PTZ 4K 3",
    "category": "camera",
    "file": "devices/aw-ue160-panasonic-camera-tourelle-ptz-4k-3.json",
-   "hash": "b9a357c0",
-   "v": 1
+   "hash": "c8c80a37",
+   "v": 2
   },
   {
    "id": "aw-ue50k-panasonic-camera-tourelle-ptz-hd",
@@ -245,8 +245,8 @@
    "model": "PANASONIC Caméra tourelle PTZ HD",
    "category": "camera",
    "file": "devices/aw-ue50k-panasonic-camera-tourelle-ptz-hd.json",
-   "hash": "3d14f0cc",
-   "v": 1
+   "hash": "17570a9d",
+   "v": 2
   },
   {
    "id": "barco-e2-gen2",
@@ -317,8 +317,8 @@
    "model": "Micro Converter SDI to HDMI 12G",
    "category": "converter",
    "file": "devices/blackmagic-micro-converter-sdi-to-hdmi-12g.json",
-   "hash": "dfd4ae0b",
-   "v": 1
+   "hash": "9abc090c",
+   "v": 2
   },
   {
    "id": "blackmagic-smartview-4k-g2-moniteur-rackable-6u-15-6-4k-12g-sdi-1",
@@ -326,8 +326,8 @@
    "model": "SMARTVIEW/4K-G2 Moniteur rackable 6U 15.6” 4K 12G-SDI 1",
    "category": "monitor",
    "file": "devices/blackmagic-smartview-4k-g2-moniteur-rackable-6u-15-6-4k-12g-sdi-1.json",
-   "hash": "c8a6d3cf",
-   "v": 1
+   "hash": "36b0945b",
+   "v": 2
   },
   {
    "id": "blackmagic-smartview-4k-g3-moniteur-rackable-6u-15-6-4k-12g-sdi-1",
@@ -335,8 +335,8 @@
    "model": "SMARTVIEW/4K-G3 Moniteur rackable 6U 15.6” 4K 12G-SDI 1",
    "category": "monitor",
    "file": "devices/blackmagic-smartview-4k-g3-moniteur-rackable-6u-15-6-4k-12g-sdi-1.json",
-   "hash": "8f9df3eb",
-   "v": 1
+   "hash": "856be80d",
+   "v": 2
   },
   {
    "id": "blackmagic-teranex-mini-12g-sdi-to-quad-sdi",
@@ -353,8 +353,8 @@
    "model": "teranex mini Analog to SDI 12G",
    "category": "converter",
    "file": "devices/blackmagic-teranex-mini-analog-to-sdi-12g.json",
-   "hash": "63f2a404",
-   "v": 1
+   "hash": "78cba382",
+   "v": 3
   },
   {
    "id": "blackmagic-teranex-mini-audio-to-sdi-12g",
@@ -407,8 +407,8 @@
    "model": "teranex mini Quad SDI to 12G SDI",
    "category": "converter",
    "file": "devices/blackmagic-teranex-mini-quad-sdi-to-12g-sdi.json",
-   "hash": "1a144836",
-   "v": 1
+   "hash": "46868910",
+   "v": 2
   },
   {
    "id": "blackmagic-teranex-mini-sdi-ditribution-12g",
@@ -443,8 +443,8 @@
    "model": "Teranex Mini SDI to HDMI 12G",
    "category": "converter",
    "file": "devices/blackmagic-teranex-mini-sdi-to-hdmi-12g.json",
-   "hash": "ef9291df",
-   "v": 3
+   "hash": "c5a6c960",
+   "v": 4
   },
   {
    "id": "blackmagic-videohub-12g-10-grille-12g-sdi-10x10-1",
@@ -452,8 +452,8 @@
    "model": "VIDEOHUB/12G-10 Grille 12G-SDI - 10x10 1",
    "category": "matrix",
    "file": "devices/blackmagic-videohub-12g-10-grille-12g-sdi-10x10-1.json",
-   "hash": "5a80646f",
-   "v": 1
+   "hash": "ed041e74",
+   "v": 2
   },
   {
    "id": "blackmagic-videohub-20x20-12g",
@@ -461,8 +461,8 @@
    "model": "Videohub 20x20 12G",
    "category": "matrix",
    "file": "devices/blackmagic-videohub-20x20-12g.json",
-   "hash": "61e76c3",
-   "v": 2
+   "hash": "6ed974d4",
+   "v": 3
   },
   {
    "id": "blackmagic-videohub-40x40-12g",
@@ -470,8 +470,8 @@
    "model": "Videohub 40x40 12G",
    "category": "matrix",
    "file": "devices/blackmagic-videohub-40x40-12g.json",
-   "hash": "bc89f930",
-   "v": 2
+   "hash": "e000b11c",
+   "v": 4
   },
   {
    "id": "briteq-pd-32sh",
@@ -533,8 +533,8 @@
    "model": "Tessera XD 10G",
    "category": "converter",
    "file": "devices/brompton-tessera-xd-10g.json",
-   "hash": "a8f2379e",
-   "v": 3
+   "hash": "5ec8d083",
+   "v": 4
   },
   {
    "id": "camera-full-hd-hxc100-hd",
@@ -542,8 +542,8 @@
    "model": "Full HD HXC100 HD",
    "category": "camera",
    "file": "devices/camera-full-hd-hxc100-hd.json",
-   "hash": "bf67b964",
-   "v": 1
+   "hash": "1c7ed60d",
+   "v": 4
   },
   {
    "id": "card-mw2nfg44",
@@ -1010,8 +1010,8 @@
    "model": "son extern Scarlett 4 IN-XLR 4 OUT",
    "category": "audio",
    "file": "devices/carte-son-extern-scarlett-4-in-xlr-4-out.json",
-   "hash": "931e76f9",
-   "v": 1
+   "hash": "9ce64f90",
+   "v": 3
   },
   {
    "id": "carte-son-extern-scarlett-4-in-xlr-4-out-jac-usb-c-48v-mac-ou-pc",
@@ -1028,8 +1028,8 @@
    "model": "son externe A-1 Live Fohhn USB /XLR Symétrique",
    "category": "audio",
    "file": "devices/carte-son-externe-a-1-live-fohhn-usb-xlr-symetrique.json",
-   "hash": "3705b790",
-   "v": 1
+   "hash": "b1fce4c2",
+   "v": 2
   },
   {
    "id": "carte-son-fohn-a-1-live",
@@ -1037,8 +1037,8 @@
    "model": "son fohn A-1 live",
    "category": "audio",
    "file": "devices/carte-son-fohn-a-1-live.json",
-   "hash": "88e11233",
-   "v": 1
+   "hash": "cdc7b264",
+   "v": 2
   },
   {
    "id": "christie-spyder-x80",
@@ -1091,8 +1091,8 @@
    "model": "SDI UltraHD vers Audio BlackMagic 6GSDI",
    "category": "converter",
    "file": "devices/desembedder-sdi-ultrahd-vers-audio-blackmagic-6gsdi.json",
-   "hash": "cd8d5015",
-   "v": 1
+   "hash": "5e3c4737",
+   "v": 2
   },
   {
    "id": "disguise-gx-3",
@@ -1433,8 +1433,8 @@
    "model": "28'' Iiyama 4K 3840X2160 USB / HDMI DisplayPort",
    "category": "monitor",
    "file": "devices/moniteur-28-iiyama-4k-3840x2160-usb-hdmi-displayport.json",
-   "hash": "772ab150",
-   "v": 1
+   "hash": "e9914624",
+   "v": 2
   },
   {
    "id": "moniteur-32-aoc-4k-3840x2160-usb-hdmi-displayport",
@@ -1442,8 +1442,8 @@
    "model": "32'' AOC 4K 3840X2160 USB / HDMI DisplayPort",
    "category": "monitor",
    "file": "devices/moniteur-32-aoc-4k-3840x2160-usb-hdmi-displayport.json",
-   "hash": "6eff1f77",
-   "v": 1
+   "hash": "3e7dd6fa",
+   "v": 2
   },
   {
    "id": "moniteur-32-led-samsung-qm32c-16-9-hd-81-cm-dalle-mate-3-x-hdmi-2-0",
@@ -1572,6 +1572,15 @@
    "v": 4
   },
   {
+   "id": "novastar-cvt4k",
+   "brand": "NovaStar",
+   "model": "CVT4K",
+   "category": "converter",
+   "file": "devices/novastar-cvt4k.json",
+   "hash": "9b2344fd",
+   "v": 1
+  },
+  {
    "id": "novastar-h5",
    "brand": "NovaStar",
    "model": "H5",
@@ -1586,8 +1595,8 @@
    "model": "MCTRL R5",
    "category": "led-processor",
    "file": "devices/novastar-mctrl-r5.json",
-   "hash": "c563d59d",
-   "v": 3
+   "hash": "371d56f3",
+   "v": 4
   },
   {
    "id": "novastar-mctrl4k",
@@ -1595,8 +1604,8 @@
    "model": "MCTRL4K",
    "category": "led-processor",
    "file": "devices/novastar-mctrl4k.json",
-   "hash": "91e24e1",
-   "v": 2
+   "hash": "36359b07",
+   "v": 3
   },
   {
    "id": "novastar-mctrl4k-led-display-sending-card-4k-2",
@@ -1613,8 +1622,8 @@
    "model": "MX20",
    "category": "led-processor",
    "file": "devices/novastar-mx20.json",
-   "hash": "84c9f038",
-   "v": 2
+   "hash": "a7f0e16",
+   "v": 3
   },
   {
    "id": "novastar-mx30",
@@ -1622,8 +1631,8 @@
    "model": "MX30",
    "category": "led-processor",
    "file": "devices/novastar-mx30.json",
-   "hash": "290af089",
-   "v": 2
+   "hash": "e297e1d6",
+   "v": 3
   },
   {
    "id": "novastar-mx40-pro",
@@ -1631,8 +1640,8 @@
    "model": "MX40 Pro",
    "category": "led-processor",
    "file": "devices/novastar-mx40-pro.json",
-   "hash": "e5da539b",
-   "v": 3
+   "hash": "66c27a92",
+   "v": 4
   },
   {
    "id": "novastar-vx1000",
@@ -1640,8 +1649,8 @@
    "model": "VX1000",
    "category": "led-processor",
    "file": "devices/novastar-vx1000.json",
-   "hash": "ca3075d9",
-   "v": 2
+   "hash": "186148e0",
+   "v": 3
   },
   {
    "id": "novastar-vx600-pro",
@@ -1649,8 +1658,8 @@
    "model": "VX600 Pro",
    "category": "led-processor",
    "file": "devices/novastar-vx600-pro.json",
-   "hash": "46f5706b",
-   "v": 2
+   "hash": "68a00611",
+   "v": 3
   },
   {
    "id": "ond-ev-0650-eaton-mge-onduleur-650-va-rackable-1u-1",
@@ -1685,8 +1694,8 @@
    "model": "lof HF - PerfectCue USB / 2 Telecommande",
    "category": "control",
    "file": "devices/pav-lof-hf-perfectcue-usb-2-telecommande.json",
-   "hash": "59eb823a",
-   "v": 1
+   "hash": "f66881b1",
+   "v": 2
   },
   {
    "id": "pixelhue-p20",
@@ -1757,8 +1766,8 @@
    "model": "RP60 Panasonic Pilotage caméra Ecran 3,5\" / 5 x RS422",
    "category": "control",
    "file": "devices/pupitre-rp60-panasonic-pilotage-camera-ecran-3-5-5-x-rs422.json",
-   "hash": "f683e8e",
-   "v": 1
+   "hash": "e4a1fc4",
+   "v": 2
   },
   {
    "id": "q8-in-2110-100g",
@@ -1820,8 +1829,8 @@
    "model": "4K - IMAC 24\" 4,5K/M1/16 Coeurs 16 Go - 1 To SSD",
    "category": "computer",
    "file": "devices/qlab-4k-imac-24-4-5k-m1-16-coeurs-16-go-1-to-ssd.json",
-   "hash": "940b0436",
-   "v": 1
+   "hash": "839966e2",
+   "v": 2
   },
   {
    "id": "qlab-4k-macbookpro-16-3456x2234-m5-18-cpu-48-go-1-to-ssd",
@@ -1829,8 +1838,8 @@
    "model": "4K - MACBOOKPRO 16\" 3456x2234/M5/18 CPU 48 Go - 1 To SSD",
    "category": "computer",
    "file": "devices/qlab-4k-macbookpro-16-3456x2234-m5-18-cpu-48-go-1-to-ssd.json",
-   "hash": "31e78e23",
-   "v": 1
+   "hash": "ea5db7de",
+   "v": 2
   },
   {
    "id": "roland-v-160hd",
@@ -1847,8 +1856,8 @@
    "model": "Deck controleur XL Elgato Ecran tactile / 32 touches assignables",
    "category": "control",
    "file": "devices/stream-deck-controleur-xl-elgato-ecran-tactile-32-touches-assignables.json",
-   "hash": "2c7cfa6f",
-   "v": 1
+   "hash": "53a55b02",
+   "v": 2
   },
   {
    "id": "switch-tp-link-24-ports-ethernet-haut-debit",
@@ -1865,9 +1874,9 @@
    "model": "Nexus",
    "category": "media-server",
    "file": "devices/vbs-nexus-2.json",
-   "hash": "db44e953",
-   "v": 2
+   "hash": "25491f88",
+   "v": 3
   }
  ],
- "hash": "759d0219"
+ "hash": "726b7a6b"
 }

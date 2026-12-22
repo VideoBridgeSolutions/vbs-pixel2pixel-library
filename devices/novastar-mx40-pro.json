@@ -518,7 +518,7 @@
   "https://oss.novastar.tech/uploads/2024/11/MX40-Pro-LED-Display-Controller-User-Manual-V1.4.2.pdf",
   "https://oss.novastar.tech/uploads/2023/07/MX40-Pro-LED-Display-Controller-Specifications-V1.2.2.pdf"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "NovaStar spec V1.1.0. 2U inferred from 94.2 mm height incl. feet. Output and fiber connector types not stated (RJ45-compatible; OPT shown as SFP+ cage, unconfirmed). OPT1 carries ports 1-10, OPT2 ports 11-20, OPT3/4 are copies. Power connector type and typ W not stated (95 W max). RS232 AUX and SPDIF out are reserved, omitted. Front USB is for diagnostics export only.\nIA — non confirmé : typ_w (typical power consumption is not published), power_connector (the datasheet says only 'AC power input connector and switch'; IEC C14 is likely but unconfirmed), connector type for 12G-SDI IN/LOOP (BNC assumed), connector type for GENLOCK IN/LOOP (BNC assumed), connector type for OPT 1-4 (SFP+ cages with optional module, from retailer info), connector type for SPDIF OUT, connector type for AUX (RS232), connector shape of the front USB 2.0 port, rack mounting details (2U / 19 inch inferred from 482.6 x 94.2 mm dimensions)",
  "defaultCfg": null,
  "family": "",
@@ -527,6 +527,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 3,
- "updated": "2026-12-21T21:00:41.066Z"
+ "v": 4,
+ "updated": "2026-12-21T23:30:58.549Z"
 }

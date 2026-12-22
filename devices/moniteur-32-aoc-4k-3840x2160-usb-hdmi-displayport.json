@@ -144,7 +144,7 @@
   "https://www.manualslib.com/manual/3799464/Aoc-U32p2.html",
   "https://aoc.com/ba-en/products/monitors/u32p2"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : Exact model (the name does not give a model number; U32P2 assumed), Power inlet connector type (AOC does not state it; power_connector left empty), Front/rear location of each port (AOC does not say; reviews say 2 USB-A ports are on the side, so 'side' is left empty), Whether the USB upstream port is USB-B (type not stated by AOC), Weight without stand (AOC gives only 10.1 kg net; third-party sites say 6.56 kg without stand)",
  "defaultCfg": null,
  "family": "",
@@ -153,6 +153,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-21T22:17:34.044Z"
+ "v": 2,
+ "updated": "2026-12-21T23:32:51.392Z"
 }

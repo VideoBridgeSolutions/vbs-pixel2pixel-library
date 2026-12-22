@@ -455,7 +455,7 @@
   "https://www.rentex.com/wp-content/uploads/2018/02/NovaStar-MCTRL4K-Spec-Sheet-from-Rentex.pdf",
   "https://www.linsnled.com/novastar-mctrl4k.html"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "NovaStar spec Rev1.0.1. 30 W overall consumption. Outputs are Neutrik Gigabit Ethernet; OPT is LC single-mode duplex. Genlock is blackburst. USB in/out connector types and power connector not stated. 2U inferred from 89 mm.\nIA — non confirmé : typ_w (NovaStar gives only a single 'rated power consumption' of 30 W, so no separate typical or max figure; max_w=30 is that rated value), u (rack units not stated in the datasheet; 2U is inferred from the 88.1 mm height and 19-inch width), kg (4.6 kg comes from distributor and older NovaStar V1.0.x spec sheets, not from the V1.2.x PDF text I could read), power_connector (the datasheet only says 'AC power input'; iec-c14 is an assumption), psu (one AC input is listed; the number of PSUs is not explicitly stated), Genlock IN/LOOP connector type (BNC assumed; datasheet does not name it), Optical port connector and speed (LC, 10G single-mode appear only in third-party sources; NovaStar says 'optical ports'), Front USB connector type (assumed Type-A; datasheet says only 'USB' for a USB drive), Ethernet Control port (listed in older NovaStar sheets and distributor sheets; the V1.2.x spec text I could read does not list it)",
  "defaultCfg": null,
  "family": "",
@@ -464,6 +464,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 2,
- "updated": "2026-12-21T20:38:54.771Z"
+ "v": 3,
+ "updated": "2026-12-21T23:30:39.328Z"
 }

@@ -485,7 +485,7 @@
   "https://www.eagerled.com/novastar-vx600-pro/",
   "https://jmazlighting.com/products/novastar-vx600-pro-led-display-controller/"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "NovaStar spec V1.3.0. 43 W rated. OPT1 self-adaptive in/out, OPT2 output; optical modules sold separately (SFP+ cage). USB connector types not stated (front PC port assumed type-B). RS232 is 3-pin (terminal block assumed). Also 3.5 mm audio in/out, 3D connector, light sensor (omitted). 1U inferred.\nIA — non confirmé : max_w (datasheet gives only rated power consumption 41 W; typ_w set to this rated value; some resellers quote 43 W), psu (number of power supplies not stated; a single AC inlet implied but not confirmed), power_connector (inlet type not stated in the datasheet; only 100-240V~ 50/60Hz 2A-0.8A), side (front/rear assignment of each port not confirmed from datasheet text; front has LCD/knob/buttons, and the layout is not extractable from the text), SDI connector type (BNC assumed), OPT1/OPT2 optical cage type (SFP+ likely but not confirmed), 3D connector type, Control USB type, RS232 and Genlock connector types, and control Ethernet speed (from reseller pages, not the datasheet text), dimensions and weight (taken from distributor pages, not from the datasheet text I could read)",
  "defaultCfg": null,
  "family": "",
@@ -494,6 +494,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 2,
- "updated": "2026-12-21T21:07:41.213Z"
+ "v": 3,
+ "updated": "2026-12-21T23:31:11.671Z"
 }

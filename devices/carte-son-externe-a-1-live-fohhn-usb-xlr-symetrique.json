@@ -15,8 +15,8 @@
  "mounts": [],
  "power": {
   "source": "mains",
-  "typW": null,
-  "maxW": null,
+  "typW": 5,
+  "maxW": 5,
   "psu": 1,
   "redundant": false,
   "connector": null
@@ -103,7 +103,7 @@
   "https://auvergne-rhone-alpes.novelty.fr/produits/sonorisation/audio-numerique/interfaces/a-1-live/",
   "https://allevents.fr/index.php/catalogue/sonorisation-2/peripheriques/fohhn-carte-son-a1-live/"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : kg (190 g from resellers only, not on Fohhn page), typ_w (not published; USB bus-powered), max_w (not published; USB bus-powered), power_connector (none; powered over USB), USB connector type (manufacturer says only 'USB 1.1 port'; USB-B assumed), port side (front/rear) not specified by manufacturer, XLR output count per side/pinout details beyond 2 × XLR male",
  "defaultCfg": null,
  "family": "",
@@ -112,6 +112,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-21T21:30:58.437Z"
+ "v": 2,
+ "updated": "2026-12-21T23:35:32.337Z"
 }

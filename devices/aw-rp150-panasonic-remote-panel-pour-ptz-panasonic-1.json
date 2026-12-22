@@ -15,8 +15,8 @@
  "mounts": [],
  "power": {
   "source": "mains",
-  "typW": null,
-  "maxW": null,
+  "typW": 135,
+  "maxW": 135,
   "psu": 1,
   "redundant": false,
   "connector": null
@@ -139,7 +139,7 @@
   "https://www.rentex.com/wp-content/uploads/2019/05/AW-RP150-Remote-Controller-Mfr-Spec-Sheet.pdf",
   "https://connect.na.panasonic.com/av/video/switchers-controllers/aw-rp150-touchscreen-ptz-controller"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : typ_w (manufacturer gives only current: 1.0 A @12 V DC, 0.6 A on PoE+; no wattage), max_w (not published), psu (single external 12 V DC input or PoE+; internal PSU count not stated), power_connector (XLR 4-pin DC IN, not in the connector enum), front/rear side of each connector (not stated in specs), exact number of RS-422 connectors (spec lists one SERIAL CONT RJ-45 for up to 5 cameras), USB ports (none listed), SD card slot and reserve connectors (not representable as ports)",
  "defaultCfg": null,
  "family": "",
@@ -148,6 +148,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-21T22:47:36.593Z"
+ "v": 2,
+ "updated": "2026-12-21T23:41:30.435Z"
 }

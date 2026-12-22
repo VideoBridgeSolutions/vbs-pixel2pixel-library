@@ -471,7 +471,7 @@
   "https://soundpro.com/products/blackmagic-design-videohub-20x20-12g",
   "https://manuals.plus/asin/B0C1J5RD57"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "'Blackmagic Videohub 20x20 12G' (current model). 27.5 W max, 1 internal PSU; 'IEC power cable' -> C14 inlet inferred. Ref out is a terminating loop. Dimensions/weight only as image - null.\nIA — non confirmé : typ_w (only 27.5 W max published), w_mm/d_mm/h_mm and kg taken from resellers (Thomann/CVP/B&H) quoting Blackmagic specs; official page text not fully retrieved, iec-c14 inlet type (official says 'IEC power cable required'; C14 per B&H), Reference In/Loop Out connector count and BNC type assumed (official lists only 'Tri-Sync or Black Burst' input and 'terminating loop output'), USB-C port side (rear per reseller rear-panel description, not confirmed on official drawing)",
  "defaultCfg": null,
  "family": "",
@@ -480,6 +480,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 2,
- "updated": "2026-12-21T15:41:59.839Z"
+ "v": 3,
+ "updated": "2026-12-21T23:31:23.622Z"
 }

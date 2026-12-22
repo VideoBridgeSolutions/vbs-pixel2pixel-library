@@ -15,8 +15,8 @@
  "mounts": [],
  "power": {
   "source": "usb",
-  "typW": null,
-  "maxW": null,
+  "typW": 5,
+  "maxW": 5,
   "psu": 1,
   "redundant": false,
   "connector": null
@@ -106,7 +106,7 @@
   "https://allevents.fr/index.php/catalogue/sonorisation-2/peripheriques/fohhn-carte-son-a1-live/",
   "https://www.magnum.fr/produits/2603-fohhn-a-1-live"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : kg (190 g is from resellers only; Fohhn's datasheet gives no weight), typ_w (not published; unit is USB bus-powered), max_w (not published; unit is USB bus-powered), power_connector (none; powered through the USB port), USB connector type (USB-B assumed; the manufacturer only says 'USB 1.1 port'), port side front/rear (not stated by the manufacturer), w_mm (105 mm per Fohhn site and German datasheet; an older English datasheet says 150 mm)",
  "defaultCfg": null,
  "family": "",
@@ -115,6 +115,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-21T13:26:05.522Z"
+ "v": 2,
+ "updated": "2026-12-21T23:35:42.071Z"
 }

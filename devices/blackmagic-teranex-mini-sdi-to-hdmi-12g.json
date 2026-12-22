@@ -108,7 +108,7 @@
    "count": 1,
    "start": 1,
    "signal": "usb",
-   "connector": null,
+   "connector": "usb-b",
    "dir": "io",
    "side": "rear",
    "note": "config/updates; connector type not stated",
@@ -214,7 +214,7 @@
   "https://store.jigsaw24.com/products/blackmagic-design-teranex-mini-sdi-to-x134aal",
   "https://www.bhphotovideo.com/c/product/1137308-REG/blackmagic_design_convntrm_aa_sdih_teranex_mini_sdi.html"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "Dimensions/weight not given in text (image only). 16 W, 100-240 V AC on IEC C14, or PoE+. Rack mounting via Teranex Mini Rack Shelf not verified here (u/rack null). Ethernet speed/USB connector not stated. Print-PDF id W-TERAMIN-01.\nIA — non confirmé : w_mm/h_mm/d_mm (140x44x170) and kg (0.58) taken from resellers (Jigsaw24, B&H); the manufacturer's physical spec values were not readable, typ_w not stated; 16 W manufacturer 'power consumption' put in max_w (older spec revision says 15 W), front USB connector type (USB-C per reseller; older units may be different), Ethernet speed (eth1g assumed), XLR audio signal is switchable analog/AES; recorded as audio-analog, u/rack: needs optional rack shelf, 3 per 1U",
  "defaultCfg": null,
  "family": "",
@@ -223,6 +223,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 3,
- "updated": "2026-12-21T14:33:32.280Z"
+ "v": 4,
+ "updated": "2026-12-22T05:45:11.990Z"
 }

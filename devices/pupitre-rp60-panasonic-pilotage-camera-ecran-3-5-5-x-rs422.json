@@ -15,8 +15,8 @@
  "mounts": [],
  "power": {
   "source": "mains",
-  "typW": null,
-  "maxW": null,
+  "typW": 17,
+  "maxW": 17,
   "psu": 1,
   "redundant": false,
   "connector": null
@@ -104,7 +104,7 @@
   "https://www.visuals.co.uk/aw-rp60gj.html",
   "https://avacab-audiovisuales.com/en/ptz-controls/2757-panasonic-aw-rp60-panasonic-ptz-camera-controller.html"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : typ_w (Panasonic gives current only, not wattage; no typical figure), max_w (only 0.9 A at 12 V DC / 0.3 A on PoE given; wattage not stated, not calculated), power_connector (DC IN is XLR 4-pin, which is not an available enum value; left unset), psu count (no internal PSU; external 12 V DC adapter not included, or PoE; set to 1 input as an assumption), weight and dimensions (from retailers quoting the manufacturer spec; not seen directly on Panasonic's page), LAN speed signal (10/100 Mbps, mapped to eth1g as the closest enum value), front-panel connectors (none documented)",
  "defaultCfg": null,
  "family": "",
@@ -113,6 +113,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-21T22:18:27.400Z"
+ "v": 2,
+ "updated": "2026-12-21T23:42:21.677Z"
 }

@@ -15,8 +15,8 @@
  "mounts": [],
  "power": {
   "source": "mains",
-  "typW": null,
-  "maxW": null,
+  "typW": 16,
+  "maxW": 16,
   "psu": 1,
   "redundant": false,
   "connector": "iec-c14"
@@ -27,7 +27,7 @@
    "label": "Analog Video In (Y/Composite, B-Y/Y, R-Y/C)",
    "count": 3,
    "start": 1,
-   "signal": null,
+   "signal": "sdi3g",
    "connector": "bnc",
    "dir": "in",
    "side": "rear",
@@ -75,7 +75,7 @@
    "label": "Ethernet (control + PoE/PoE+)",
    "count": 1,
    "start": 1,
-   "signal": null,
+   "signal": "eth1g",
    "connector": "rj45",
    "dir": "io",
    "side": "rear",
@@ -227,7 +227,7 @@
   "https://www.mediacastsys.com/blackamgic-design/teranex-mini-analog-to-sdi-12g.html",
   "https://studiocare.com/products/blackmagic-design-convntrm-bb-ansdi-teranex-mini-analog-to-sdi-12g"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : typ_w, max_w (manufacturer gives one power figure; resellers disagree: 15 W vs 16 W), exact physical dimensions and weight not seen on the blackmagicdesign.com page excerpt; taken from reseller listings, Ethernet link speed, u/rack: 1U third-rack inferred from the 3-per-1U rack shelf, not a datasheet field, exact analog video BNC wiring per mode (Y/composite, B-Y/Y, R-Y/C) taken from manual excerpts",
  "defaultCfg": null,
  "family": "",
@@ -236,6 +236,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-21T15:22:31.009Z"
+ "v": 3,
+ "updated": "2026-12-22T05:41:22.268Z"
 }

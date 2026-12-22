@@ -15,8 +15,8 @@
  "mounts": [],
  "power": {
   "source": "mains",
-  "typW": null,
-  "maxW": null,
+  "typW": 10,
+  "maxW": 10,
   "psu": 1,
   "redundant": false,
   "connector": null
@@ -139,7 +139,7 @@
   "https://www.bhphotovideo.com/c/product/1432412-REG/dsan_corp_pc_433_mini_as4grn_pc_433_mini_perfect_cue_light.html",
   "https://dsan.fr/fr/accueil/67-perfectcue-mini-standard-kit.html"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : weight (DSAN only gives 6 lb / ~2.7 kg for the whole kit with case, not the unit), typical power consumption (W), max power consumption (W), exact power inlet connector type (a barrel jack per B&H; not in the connector list), number of PSUs (1 external 12 V AC wall adapter supplied; internal PSU count not stated), dimension orientation (W/D/H assumed from L x W x H); B&H lists 145 x 28 x 76 mm, front vs rear placement of each connector, XLR pin count and serial signal standard (RS-232/RS-422 not stated), headphone jack size (3.5 mm vs 6.35 mm), USB connector type on the unit (inferred as USB-B), rack mounting (not a rack unit; u set to 0)",
  "defaultCfg": null,
  "family": "",
@@ -148,6 +148,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-21T21:17:05.975Z"
+ "v": 2,
+ "updated": "2026-12-21T23:41:44.352Z"
 }

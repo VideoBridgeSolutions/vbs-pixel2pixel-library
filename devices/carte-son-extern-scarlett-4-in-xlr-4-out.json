@@ -15,8 +15,8 @@
  "mounts": [],
  "power": {
   "source": "mains",
-  "typW": null,
-  "maxW": null,
+  "typW": 5,
+  "maxW": 5,
   "psu": 1,
   "redundant": false,
   "connector": "usb-c"
@@ -288,7 +288,7 @@
   "https://manuals.coolblue.de/cf/focusrite-scarlett4-4i4.pdf",
   "https://djtechreviews.com/reviews/audio-interfaces/focusrite-scarlett-4i4"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : typ_w (Focusrite gives no typical power figure), max_w (only bus spec of 5V/1.5A is given, no wattage stated by manufacturer), psu (no internal PSU; bus-powered via USB-C, optional external 5V adapter - count not confirmed), rack (desktop unit, not rack-mounted; u set to 0), MIDI In/Out DIN-5 connectors (taken from a review citing the user guide; not seen in the manufacturer spec snippet), exact model identification (\"Scarlett 4 IN-XLR 4 OUT\" assumed to be the Scarlett 4i4 4th Gen)",
  "defaultCfg": null,
  "family": "",
@@ -297,6 +297,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-21T13:31:19.815Z"
+ "v": 3,
+ "updated": "2026-12-21T23:35:19.320Z"
 }

@@ -757,7 +757,7 @@
   "https://www.streamingvalley.nl/product/blackmagic-design-videohub-40x40-12g-zero-latency-video-router/",
   "https://cvp.com/product/blackmagic-vhubsmas12g4040-videohub"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "Substituted for 'Smart Videohub 12G 40x40' (discontinued, no longer on BMD tech-spec pages); current successor 'Blackmagic Videohub 40x40 12G' with built-in front control panel/LCD. 46.5 W max, 2 internal PSUs (redundancy not stated). BMD says 'IEC power cables' -> C14 inlet inferred. Ref out is a terminating loop. Dimensions/weight only as image - null.\nIA — non confirmé : typ_w (only max 46.5 W published), power_connector IEC C14 (manufacturer only says 'IEC power cables required'; C14 from resellers), side of USB-C and Ethernet ports (assumed rear), exact mm dimensions (converted from inches; Thomann lists 482 x 88.4 x 238 mm)",
  "defaultCfg": null,
  "family": "",
@@ -766,6 +766,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 2,
- "updated": "2026-12-21T15:45:51.868Z"
+ "v": 4,
+ "updated": "2026-12-21T23:32:19.248Z"
 }

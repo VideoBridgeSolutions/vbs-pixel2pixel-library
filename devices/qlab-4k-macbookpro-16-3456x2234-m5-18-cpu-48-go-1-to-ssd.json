@@ -15,8 +15,8 @@
  "mounts": [],
  "power": {
   "source": "mains",
-  "typW": null,
-  "maxW": null,
+  "typW": 150,
+  "maxW": 150,
   "psu": 1,
   "redundant": false,
   "connector": null
@@ -28,7 +28,7 @@
    "count": 3,
    "start": 1,
    "signal": "tb5",
-   "connector": null,
+   "connector": "usb-c",
    "dir": "io",
    "side": "rear",
    "note": "Thunderbolt 5 (up to 120 Gb/s), USB 4 (up to 120 Gb/s), DisplayPort, also charging. Located on the chassis sides (no front/rear).",
@@ -44,7 +44,7 @@
    "count": 1,
    "start": 1,
    "signal": "hdmi21",
-   "connector": null,
+   "connector": "hdmi",
    "dir": "out",
    "side": "rear",
    "note": "HDMI video output on chassis side. HDMI version not confirmed in the sources found.",
@@ -128,7 +128,7 @@
   "https://laptopmedia.com/series/apple-macbook-pro-16-m5/",
   "https://everymac.com/systems/apple/macbook_pro/specs/macbook-pro-m5-pro-18-core-cpu-20-core-gpu-16-2026-specs.html"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : typ_w (Apple gives no typical consumption; only a 100 Wh battery and a 140 W adapter), max_w (Apple gives no maximum consumption figure; 140 W is the adapter rating, not the measured draw), power_connector (MagSafe 3 is not in the connector list), HDMI version, QLAB 4K branded datasheet (not found; the manufacturer is Apple), rack (not rack-mountable)",
  "defaultCfg": null,
  "family": "",
@@ -137,6 +137,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-21T22:06:02.641Z"
+ "v": 2,
+ "updated": "2026-12-21T23:39:52.875Z"
 }

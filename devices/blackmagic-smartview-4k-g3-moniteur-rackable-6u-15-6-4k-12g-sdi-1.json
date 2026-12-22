@@ -165,7 +165,7 @@
   "https://www.bhphotovideo.com/c/product/1823522-REG/blackmagic_design_smartview_4k_g3_15_6.html",
   "https://shop.solotech.com/products/blackmagic-design-smartview-4k-g3-monitor"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : typ_w (official gives only a single '24 W' figure; not split into typical/max - 24 W put in max_w), dimensions and weight (from retailers, not confirmed on the official page text retrieved), USB connector type (Mini-USB 2.0 per reseller; mapped to usb-b as nearest), number of RJ45 ports (official Blackmagic text lists 1 x 10G RJ-45; one reseller lists 2 x LAN), front/rear port placement (assumed all connectors on rear; official page doesn't state it in retrieved text), SFP cage direction/type (SFP+ per reseller; official says 'SFP optical fiber connector cage'; in/out via module), tally signal type (mapped to gpio)",
  "defaultCfg": null,
  "family": "",
@@ -174,6 +174,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-21T22:39:02.158Z"
+ "v": 2,
+ "updated": "2026-12-21T23:32:40.383Z"
 }

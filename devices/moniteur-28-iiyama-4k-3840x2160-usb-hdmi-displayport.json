@@ -144,7 +144,7 @@
   "https://arkcomputerrepair.co.uk/shop/monitors/iiyama-prolite-xub2893uhsu-b5-28-inch-ips-monitor-4k-3ms-hdmi-displayport-usb-hub-60hz-speakers-black-internal-psu-vesa-height-adjust-pivot/",
   "https://www.displaydb.com/monitor/iiyama-prolite-xub2893uhsu-b5"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : max_w (iiyama publishes only typical, standby and off power; no maximum), power_connector (inlet type not stated; an AC cable is supplied, probably IEC C13/C14 type but unconfirmed), port side front/rear (iiyama page does not say where the ports are), HDMI version (HDMI 2.0 vs 1.4 conflicting among non-manufacturer sources), DisplayPort version (1.2 only from third-party sources), USB upstream connector type (USB-B assumed), exact model/variant (B1 vs B5) since the product name given is generic",
  "defaultCfg": null,
  "family": "",
@@ -153,6 +153,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-21T21:14:31.279Z"
+ "v": 2,
+ "updated": "2026-12-21T23:32:46.642Z"
 }

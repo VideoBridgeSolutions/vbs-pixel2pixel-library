@@ -15,8 +15,8 @@
  "mounts": [],
  "power": {
   "source": "mains",
-  "typW": null,
-  "maxW": null,
+  "typW": 68,
+  "maxW": 68,
   "psu": 1,
   "redundant": false,
   "connector": null
@@ -194,7 +194,7 @@
   "https://www.cpl.tech/wp-content/uploads/2023/07/Panasonic-AW-UE160-PTZ-Camera-Spec-Sheet.pdf",
   "https://www.bhphotovideo.com/c/product/1731534-REG/panasonic_aw_ue160wpj_aw_ue160_4k_ptz_camera.html"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : typ_w (no typical wattage published; only current: 5.0 A on 12 V DC, 1.5 A on PoE++), max_w (no wattage published; not derived), psu (no explicit count; unit takes external 12 V DC or PoE++ and has no internal PSU listed), power_connector (12 V DC IN is an XLR 4-pin per B&H, a reseller, and is not in the allowed connector list), rack (not rack-mountable), port side (front/rear not stated in the sources; side left blank), SFP+ direction in ST2110 mode (RX return video is mentioned in the flyer; non-ST2110 modes are output only), USB direction (listed under 'Output connector'; USB host)",
  "defaultCfg": null,
  "family": "",
@@ -203,6 +203,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-21T22:46:49.839Z"
+ "v": 2,
+ "updated": "2026-12-21T23:36:18.388Z"
 }

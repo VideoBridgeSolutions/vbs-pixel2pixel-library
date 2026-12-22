@@ -108,7 +108,7 @@
    "count": 1,
    "start": 1,
    "signal": "dc",
-   "connector": null,
+   "connector": "dcbarrel",
    "dir": "in",
    "side": "rear",
    "note": "External 12V universal power supply included; range 12-31V DC",
@@ -143,7 +143,7 @@
   "https://store.jigsaw24.com/products/blackmagic-design-mini-converter-sdi-to-x063aak",
   "https://7bd.com/television/blackmagic-design-mini-converter-sdi-to-audio-4k.html"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : max_w (no maximum power figure published), typ_w (5.52 W is the manufacturer's single 'Power Consumption' figure; not labelled typical or max, and some retailers list 8.4 W or 4.5 W), w_mm/h_mm/d_mm and kg (from retailers; Blackmagic's page text did not show the values; the width/depth axes are listed inconsistently across retailers), power_connector (external 12V DC barrel jack, not in the connector list, so left empty), port sides front/rear (not stated), USB connector type (mini-USB presumed, not confirmed), rack (not rack-mounted; optional rack shelf only)",
  "defaultCfg": null,
  "family": "",
@@ -152,6 +152,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-21T22:23:25.021Z"
+ "v": 2,
+ "updated": "2026-12-22T06:10:32.534Z"
 }

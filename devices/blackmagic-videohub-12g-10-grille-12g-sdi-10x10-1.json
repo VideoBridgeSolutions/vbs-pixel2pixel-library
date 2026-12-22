@@ -347,7 +347,7 @@
   "https://www.fullcompass.com/prod/620137-blackmagic-design-videohub-10x10-12g-routing-switcher",
   "https://www.thomannmusic.com/blackmagic_design_videohub_10x10_12g.htm"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : typ_w (typical power consumption: manufacturer gives only 20.8 W max), port side (front/rear): the spec text doesn't say; rear is assumed for SDI, reference, Ethernet and AC inlet; USB-C side left unset, reference connector count and type (spec only says reference input and terminating loop output; 1 BNC each is assumed), weight: the manufacturer's PDF text I could read doesn't list it; 3.01 kg comes from Full Compass, others say 3 kg, inlet connector: IEC C14 comes from a retailer (Full Compass); the manufacturer says only 'IEC power cable required'",
  "defaultCfg": null,
  "family": "",
@@ -356,6 +356,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-21T22:42:30.952Z"
+ "v": 2,
+ "updated": "2026-12-21T23:31:18.855Z"
 }

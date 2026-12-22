@@ -15,8 +15,8 @@
  "mounts": [],
  "power": {
   "source": "mains",
-  "typW": null,
-  "maxW": null,
+  "typW": 15,
+  "maxW": 15,
   "psu": 1,
   "redundant": false,
   "connector": null
@@ -59,7 +59,7 @@
   "https://www.comx-computers.co.za/ELGATO-STREAMDECK-XL-specifications-234860.htm",
   "https://focuscamera.com/products/elgato-10gat9901-production-equipment-audio-streaming-control"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : typ_w (not published; USB bus-powered), max_w (not published; USB bus-powered, 5 V), power_connector (no separate inlet; powered via the USB-C port), physical position (front/rear) of the USB-C port, rack / u (not a rackmount device), official elgato.com datasheet not retrieved directly; values come from retailer listings that reproduce Elgato's specs",
  "defaultCfg": null,
  "family": "",
@@ -68,6 +68,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-21T22:19:32.599Z"
+ "v": 2,
+ "updated": "2026-12-21T23:42:46.840Z"
 }

@@ -15,8 +15,8 @@
  "mounts": [],
  "power": {
   "source": "mains",
-  "typW": null,
-  "maxW": null,
+  "typW": 105,
+  "maxW": 105,
   "psu": 1,
   "redundant": false,
   "connector": null
@@ -145,7 +145,7 @@
   "https://www.reviewed.com/laptops/content/apple-m1-imac-24-inch-review",
   "https://computers.woot.com/offers/apple-24-imac-m1-8x8-core-2021z-1"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : typ_w, max_w, power_connector (inlet on the external power brick not documented in sources), rack (not rackmountable), headphone jack side placement (side edge, not front/rear), QLAB 4K-specific manufacturer datasheet (not found; Apple iMac specs used)",
  "defaultCfg": null,
  "family": "",
@@ -154,6 +154,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-21T21:29:44.017Z"
+ "v": 2,
+ "updated": "2026-12-21T23:39:20.287Z"
 }

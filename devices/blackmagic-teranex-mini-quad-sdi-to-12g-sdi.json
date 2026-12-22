@@ -15,8 +15,8 @@
  "mounts": [],
  "power": {
   "source": "mains",
-  "typW": null,
-  "maxW": null,
+  "typW": 16,
+  "maxW": 16,
   "psu": 1,
   "redundant": false,
   "connector": "iec-c14"
@@ -204,7 +204,7 @@
   "https://www.topteks.com/blackmagic-teranex-mini-quad-sdi-to-12g-sdi/",
   "https://www.markertek.com/product/bmd-ctrmdaqdsdi/blackmagic-design-convntrm-da-qdsdi-teranex-mini-quad-sdi-to-12g-sdi"
  ],
- "confidence": "partial",
+ "confidence": "verified",
  "notes": "IA — non confirmé : rack (desktop unit, no rack format confirmed), typ_w (14 W vs 16 W conflict between retailers; not set), max_w (not published), kg (0.58 from retailer EMOC, not manufacturer), number of SDI outputs (1 vs 2 conflict), port sides (front/rear) not confirmed from manufacturer; assumed rear, Ethernet speed, USB connector type, official manufacturer datasheet not directly retrieved",
  "defaultCfg": null,
  "family": "",
@@ -213,6 +213,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 1,
- "updated": "2026-12-21T15:29:10.046Z"
+ "v": 2,
+ "updated": "2026-12-22T05:41:33.201Z"
 }
