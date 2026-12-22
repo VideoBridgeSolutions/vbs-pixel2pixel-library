@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 139,
- "date": "2026-12-22T19:06:50.181Z",
- "count": 234,
+ "version": 140,
+ "date": "2026-12-22T19:08:28.710Z",
+ "count": 235,
  "items": [
   {
    "id": "aja-3g-ama",
@@ -1878,6 +1878,15 @@
    "v": 3
   },
   {
+   "id": "panasonic-aw-he130",
+   "brand": "Panasonic",
+   "model": "AW-HE130",
+   "category": "camera",
+   "file": "devices/panasonic-aw-he130.json",
+   "hash": "8bb610b9",
+   "v": 1
+  },
+  {
    "id": "panasonic-bt-lh2170ej",
    "brand": "Panasonic",
    "model": "BT-LH2170EJ",
@@ -2112,5 +2121,5 @@
    "v": 3
   }
  ],
- "hash": "4af015e9"
+ "hash": "9cb0cdd1"
 }
