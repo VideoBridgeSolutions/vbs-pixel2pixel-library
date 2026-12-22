@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 136,
- "date": "2026-12-22T18:42:59.571Z",
- "count": 231,
+ "version": 137,
+ "date": "2026-12-22T18:46:31.145Z",
+ "count": 232,
  "items": [
   {
    "id": "aja-3g-ama",
@@ -1140,6 +1140,15 @@
    "v": 8
   },
   {
+   "id": "cisco-sg-100-16",
+   "brand": "Cisco",
+   "model": "SG 100-16",
+   "category": "network",
+   "file": "devices/cisco-sg-100-16.json",
+   "hash": "d79a9e3",
+   "v": 1
+  },
+  {
    "id": "cisco-sg100d-08",
    "brand": "Cisco",
    "model": "SG100D-08",
@@ -2085,5 +2094,5 @@
    "v": 3
   }
  ],
- "hash": "3cb5a4f2"
+ "hash": "45c80ae4"
 }
