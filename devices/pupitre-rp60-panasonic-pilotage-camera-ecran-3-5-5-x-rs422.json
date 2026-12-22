@@ -1,7 +1,7 @@
 {
  "id": "pupitre-rp60-panasonic-pilotage-camera-ecran-3-5-5-x-rs422",
  "brand": "Pupitre",
- "model": "RP60 Panasonic Pilotage caméra Ecran 3,5\" / 5 x RS422",
+ "model": "Panasonic RP60",
  "category": "control",
  "dims": {
   "w": 210,
@@ -114,6 +114,6 @@
  "cardDir": null,
  "cardMode": "auto",
  "author": "vbs",
- "v": 2,
- "updated": "2026-12-21T23:42:21.677Z"
+ "v": 3,
+ "updated": "2026-12-22T16:39:39.890Z"
 }

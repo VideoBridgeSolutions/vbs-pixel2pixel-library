@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 119,
- "date": "2026-12-22T15:24:53.987Z",
+ "version": 120,
+ "date": "2026-12-22T16:39:59.353Z",
  "count": 212,
  "items": [
   {
@@ -224,11 +224,11 @@
   {
    "id": "aw-rp150-panasonic-remote-panel-pour-ptz-panasonic-1",
    "brand": "AW-RP150",
-   "model": "PANASONIC Remote Panel pour PTZ Panasonic 1",
+   "model": "Panasonic RP150",
    "category": "control",
    "file": "devices/aw-rp150-panasonic-remote-panel-pour-ptz-panasonic-1.json",
-   "hash": "6c6c3076",
-   "v": 2
+   "hash": "28d6c97f",
+   "v": 3
   },
   {
    "id": "aw-ue160-panasonic-camera-tourelle-ptz-4k-3",
@@ -1781,11 +1781,11 @@
   {
    "id": "pupitre-rp60-panasonic-pilotage-camera-ecran-3-5-5-x-rs422",
    "brand": "Pupitre",
-   "model": "RP60 Panasonic Pilotage caméra Ecran 3,5\" / 5 x RS422",
+   "model": "Panasonic RP60",
    "category": "control",
    "file": "devices/pupitre-rp60-panasonic-pilotage-camera-ecran-3-5-5-x-rs422.json",
-   "hash": "845b62dd",
-   "v": 2
+   "hash": "7f81c0d1",
+   "v": 3
   },
   {
    "id": "q8-in-2110-100g",
@@ -1914,5 +1914,5 @@
    "v": 3
   }
  ],
- "hash": "fdf2d0d7"
+ "hash": "7da3ddf5"
 }
