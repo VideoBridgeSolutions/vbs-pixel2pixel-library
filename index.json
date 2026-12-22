@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 137,
- "date": "2026-12-22T18:46:31.145Z",
- "count": 232,
+ "version": 138,
+ "date": "2026-12-22T18:50:58.634Z",
+ "count": 233,
  "items": [
   {
    "id": "aja-3g-ama",
@@ -1293,6 +1293,15 @@
    "v": 1
   },
   {
+   "id": "eaton-5px-3000i-rt2u",
+   "brand": "Eaton",
+   "model": "5PX 3000i RT2U",
+   "category": "distro",
+   "file": "devices/eaton-5px-3000i-rt2u.json",
+   "hash": "f8f86ff6",
+   "v": 2
+  },
+  {
    "id": "embedder-audio-vers-sdi-hd-blackmagic-3gsdi",
    "brand": "Embedder",
    "model": "Audio vers SDI - HD BlackMagic 3GSDI",
@@ -2094,5 +2103,5 @@
    "v": 3
   }
  ],
- "hash": "45c80ae4"
+ "hash": "c3879e18"
 }
