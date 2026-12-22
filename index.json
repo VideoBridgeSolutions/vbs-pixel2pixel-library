@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 125,
- "date": "2026-12-22T17:26:06.912Z",
+ "version": 126,
+ "date": "2026-12-22T17:27:42.557Z",
  "count": 218,
  "items": [
   {
@@ -281,8 +281,8 @@
    "model": "IMAGE PRO 3G",
    "category": "converter",
    "file": "devices/barco-image-pro-3g.json",
-   "hash": "3b1abeae",
-   "v": 1
+   "hash": "f76e2c73",
+   "v": 3
   },
   {
    "id": "barco-s3-4k",
@@ -1968,5 +1968,5 @@
    "v": 3
   }
  ],
- "hash": "1cf8d370"
+ "hash": "996845f3"
 }
