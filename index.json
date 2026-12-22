@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 127,
- "date": "2026-12-22T17:29:40.466Z",
- "count": 219,
+ "version": 128,
+ "date": "2026-12-22T17:33:00.375Z",
+ "count": 220,
  "items": [
   {
    "id": "aja-fido-2r-12g",
@@ -1086,6 +1086,15 @@
    "v": 8
   },
   {
+   "id": "cisco-sg100d-08",
+   "brand": "Cisco",
+   "model": "SG100D-08",
+   "category": "network",
+   "file": "devices/cisco-sg100d-08.json",
+   "hash": "f94e124c",
+   "v": 1
+  },
+  {
    "id": "colorlight-x16",
    "brand": "Colorlight",
    "model": "X16",
@@ -1977,5 +1986,5 @@
    "v": 3
   }
  ],
- "hash": "8e5da554"
+ "hash": "d32bbb2e"
 }
