@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 170,
- "date": "2026-12-23T10:47:52.905Z",
- "count": 279,
+ "version": 171,
+ "date": "2026-12-23T11:00:32.167Z",
+ "count": 281,
  "items": [
   {
    "id": "aja-3g-ama",
@@ -1671,6 +1671,15 @@
    "v": 3
   },
   {
+   "id": "luminex-gigacore-20t",
+   "brand": "Luminex",
+   "model": "Gigacore 20t",
+   "category": "network",
+   "file": "devices/luminex-gigacore-20t.json",
+   "hash": "392da39a",
+   "v": 1
+  },
+  {
    "id": "megapixel-helios",
    "brand": "Megapixel VR",
    "model": "HELIOS",
@@ -1695,6 +1704,15 @@
    "category": "media-server",
    "file": "devices/modulo-pi-2x-4k.json",
    "hash": "2914b601",
+   "v": 1
+  },
+  {
+   "id": "modulo-pi-mp-pro-1",
+   "brand": "Modulo Pi",
+   "model": "MP-PRO-1",
+   "category": "media-server",
+   "file": "devices/modulo-pi-mp-pro-1.json",
+   "hash": "e84ac74d",
    "v": 1
   },
   {
@@ -2517,5 +2535,5 @@
    "v": 1
   }
  ],
- "hash": "343e8e6"
+ "hash": "8281a390"
 }
