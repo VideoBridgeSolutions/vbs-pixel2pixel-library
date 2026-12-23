@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 169,
- "date": "2026-12-23T10:45:34.399Z",
- "count": 277,
+ "version": 170,
+ "date": "2026-12-23T10:47:52.905Z",
+ "count": 279,
  "items": [
   {
    "id": "aja-3g-ama",
@@ -2094,6 +2094,24 @@
    "v": 1
   },
   {
+   "id": "novastar-cvt-10-pro",
+   "brand": "NovaStar",
+   "model": "CVT-10 Pro",
+   "category": "misc",
+   "file": "devices/novastar-cvt-10-pro.json",
+   "hash": "79d4428c",
+   "v": 1
+  },
+  {
+   "id": "novastar-cvt-10-pro-2",
+   "brand": "NovaStar",
+   "model": "CVT-10 Pro",
+   "category": "converter",
+   "file": "devices/novastar-cvt-10-pro-2.json",
+   "hash": "224ad745",
+   "v": 1
+  },
+  {
    "id": "novastar-cvt10",
    "brand": "NovaStar",
    "model": "CVT10",
@@ -2499,5 +2517,5 @@
    "v": 1
   }
  ],
- "hash": "9a92b05a"
+ "hash": "343e8e6"
 }
