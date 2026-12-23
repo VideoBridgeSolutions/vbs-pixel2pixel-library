@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 174,
- "date": "2026-12-23T11:52:02.892Z",
- "count": 280,
+ "version": 175,
+ "date": "2026-12-23T16:13:34.059Z",
+ "count": 281,
  "items": [
   {
    "id": "aja-3g-ama",
@@ -2340,9 +2340,9 @@
    "id": "pixelhue-u5",
    "brand": "Pixelhue",
    "model": "U5",
-   "category": "misc",
+   "category": "control",
    "file": "devices/pixelhue-u5.json",
-   "hash": "6a3b165f",
+   "hash": "817c1eca",
    "v": 3
   },
   {
@@ -2517,6 +2517,15 @@
    "v": 3
   },
   {
+   "id": "vmix-station",
+   "brand": "Générique",
+   "model": "Vmix Station",
+   "category": "media-server",
+   "file": "devices/vmix-station.json",
+   "hash": "6260789b",
+   "v": 1
+  },
+  {
    "id": "yamaha-ql1",
    "brand": "Yamaha",
    "model": "QL1",
@@ -2526,5 +2535,5 @@
    "v": 1
   }
  ],
- "hash": "a46d5ba4"
+ "hash": "e7d35057"
 }
