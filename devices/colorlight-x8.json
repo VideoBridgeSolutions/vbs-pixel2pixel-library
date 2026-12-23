@@ -331,7 +331,7 @@
   "https://www.colorlight-led.tech/colorlight-x8/"
  ],
  "confidence": "verified",
- "notes": "Colorlight X8 spec V1.0 (2018), copy hosted by ledwallcentral; superseded by X8m (spec not reachable). DVI inputs follow HDMI 1.4. 2U; dimension values not extracted. 8 x RJ45 Gigabit outputs, 5 Mpx; no fibre. 60 W rated. USB connector types and power connector not stated.\nIA — non confirmé : max_w (not stated; only rated power given), typ_w (rated power varies by source: 75 W / 70 W / 60 W), kg (6.9 kg vs 7.2 kg), d_mm / h_mm / w_mm (single reseller source: 482.6×88.0×370.7 mm), psu count (not stated), power_connector (AC inlet type not stated, likely IEC but unconfirmed), SDI connector (BNC assumed), Genlock / Genlock Loop connector type, LAN connector type, USB IN / USB OUT connector types, Official Colorlight PDF not directly accessed",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

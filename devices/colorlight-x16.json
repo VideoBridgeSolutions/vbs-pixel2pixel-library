@@ -408,7 +408,7 @@
   "https://ledcontrollercard.com/product/colorlight-x16-professional-led-wall-panel-controller-box/"
  ],
  "confidence": "partial",
- "notes": "Colorlight X16 spec V1.0 (2018), copy hosted by ledwallcentral; superseded by X16E (spec not reachable). 2U; dimension values not extracted. 16 x RJ45 Gigabit outputs, 8.8 Mpx; no fibre. 80 W rated. USB connector types and power connector not stated.\nIA — non confirmé : w_mm, h_mm, d_mm, typ_w, max_w (manufacturer gives only 'rated power' 70 W in V2.0, 80 W in V1.0), kg (9 kg in V2.0 vs 6.8 kg in V1.0), power_connector (IEC inlet type not stated), psu count (single AC inlet shown, redundancy not stated), USB IN/OUT connector types, Genlock connector type (BNC assumed), SDI connector (BNC assumed)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

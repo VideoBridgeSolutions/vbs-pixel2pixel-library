@@ -1,6 +1,6 @@
 {
  "id": "blackmagic-teranex-mini-audio-to-sdi-12g",
- "brand": "blackmagic",
+ "brand": "BLACKMAGIC DESIGN",
  "model": "teranex mini Audio to SDI 12G",
  "category": "converter",
  "dims": {
@@ -260,7 +260,7 @@
   "https://bncelectronics.com/product/blackmagic-design-teranex-mini-audio-to-sdi-12g-converter/"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : max_w (no max figure published; 15 W vs 16 W conflict between listings), typ_w (single 'power consumption' figure only, 15 or 16 W), Ethernet link speed, USB connector type, rack units / rack width (standalone desktop unit; 1U only with optional 3-up tray, 'third' inferred), front-panel connectors (none found), official blackmagicdesign.com page not directly retrieved",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

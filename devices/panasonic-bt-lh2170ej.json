@@ -262,7 +262,7 @@
   "https://www.bhphotovideo.com/c/product/891005-REG/Panasonic_bt_lh2170pj_21_5_LCD_Studio_Monitor.html"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (manufacturer gives only current: AC 0.55-0.25 A, DC 3.8 A; no watt figure found), max_w (no watt figure published in sources found), psu (number of power supplies not stated; one AC input plus one external 12 V DC input), power_connector (AC inlet type not stated in sources found), DC input connector type (xlr4 is unconfirmed; only a reseller accessory list mentions a 4-pin XLR cable), Exact rear/front placement of each connector (only the headphone jack is documented as on the front), HDMI version (not specified), Audio In 'pin jack x2 (stereo)' mapped to 2 RCA; this reading is an interpretation, BT-LH2170EJ-specific datasheet (specs are shared with the BT-LH2170 E/P/PJ family), Composite and RS-485 signal enum values (no matching enum, left blank)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

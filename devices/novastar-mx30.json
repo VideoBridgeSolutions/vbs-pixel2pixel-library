@@ -481,7 +481,7 @@
   "https://www.bhphotovideo.com/c/product/1865470-REG/novastar_mx30_controller.html"
  ],
  "confidence": "verified",
- "notes": "NovaStar spec V1.5.1. DP input is DP 1.1 (mapped to dp12, no dp11 id). 2U inferred from 94.2 mm incl. feet. 10G OPT: optical module not included (SFP+ cage assumed); OPT2 copies OPT1. Ethernet/RS232/power connector types not stated (RS232 DB9 assumed). Genlock accepts bi-level, tri-level, blackburst. SPDIF out omitted.\nIA — non confirmé : typ_w (no typical power consumption published; only max 55 W), power_connector (manual only says 'AC power input connector and switch'; IEC type not specified), psu count (single AC input inferred; not explicitly stated as 'one PSU'), u (2U inferred from 94.2 mm height / retailer listing; manufacturer gives no U figure), OPT 1-2 connector type (manufacturer says 10G optical ports; SFP+ assumed), USB-A port side (front/rear not confirmed from the datasheet text), SPDIF out connector (TOSLINK per retailer only; not in enum), DP 1.1 signal enum (dp12 used as nearest), AUX connector (RJ45 per B&H retailer, not manufacturer text), Genlock and control connector types (BNC for genlock per B&H retailer listing)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

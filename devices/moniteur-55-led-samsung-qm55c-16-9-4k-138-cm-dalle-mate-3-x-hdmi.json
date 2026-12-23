@@ -210,7 +210,7 @@
   "https://www.bechtle.com/be/shop/samsung-qm55c-smart-signage-display--4740324-73--p"
  ],
  "confidence": "partial",
- "notes": "IA — non confirmé : power_connector (inlet type not in datasheet), psu (number of power supplies not stated), port side front/rear for all ports, RS232 In/Out physical connector, IR In connector, LAN speed, Wi-Fi generation, typ_w vs max_w mapping (154 W is Samsung's 'On Mode' value; 102 W comes from the EU energy label)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

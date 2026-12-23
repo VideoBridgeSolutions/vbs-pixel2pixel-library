@@ -1,7 +1,7 @@
 {
  "id": "aw-ue50k-panasonic-camera-tourelle-ptz-hd",
- "brand": "AW-UE50K",
- "model": "PANASONIC Caméra tourelle PTZ HD",
+ "brand": "PANASONIC",
+ "model": "AW-UE50K",
  "category": "camera",
  "dims": {
   "w": 160,
@@ -147,7 +147,7 @@
   "https://dianaprojector.com/wp-content/uploads/2025/03/AW-UE50.pdf"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (Panasonic gives only current: 1.8 A AC adaptor / 0.6 A PoE+, no typical wattage), max_w (no wattage stated by manufacturer; derived about 21.6 W at 12 V x 1.8 A; adaptor rated 36 W output), power_connector (DC 12 V IN jack type not specified in the datasheet; PoE+ via RJ45 is the alternative), port side (front/rear): datasheet does not state it; all listed as rear by assumption from the camera's connector panel, OPTION_OUT1/2, R_TALLY_OUT and SERVICE connector types/counts, USB direction (device port, listed as out)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

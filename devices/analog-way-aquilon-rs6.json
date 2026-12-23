@@ -539,7 +539,7 @@
   "https://manualzz.com/doc/55682190/analog-way-aquilon-c--aquilon-rs1--aquilon-rs2-user-manual"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (typical power consumption is not published; only max 1300 W), power_connector (the inlet type is not stated in the datasheet or quick start guide; 3 power cords are supplied), side (front/rear) of every port group is assumed to be rear and was not confirmed against the panel drawing, Frame Lock connector type (assumed BNC), USB connector type and location (assumed USB-A; guide only says '2 x USB plugs'), Tally/GPIO connector type (MCO 5-pin from the LivePremier manual, mapped to phoenix), max_w discrepancy: quick start guide says 1010 W, datasheet says 1300 W (datasheet used)",
+ "notes": "",
  "defaultCfg": {
   "cards": {
    "slot-1": [

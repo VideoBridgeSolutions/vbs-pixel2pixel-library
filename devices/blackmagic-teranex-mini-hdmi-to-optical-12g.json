@@ -1,6 +1,6 @@
 {
  "id": "blackmagic-teranex-mini-hdmi-to-optical-12g",
- "brand": "blackmagic",
+ "brand": "BLACKMAGIC DESIGN",
  "model": "teranex mini HDMI to Optical 12G",
  "category": "converter",
  "dims": {
@@ -230,7 +230,7 @@
   "https://www.lunchboxaudio.com/blackmagic-design-teranex-mini-hdmi-to-optical-12g/"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : max_w (no maximum power figure published; only a single 'power consumption' value), typ_w (15 W in most listings vs 16 W in some; 15 W used), kg (0.6 kg from one reseller only), h_mm/w_mm/d_mm (44.5 x 140 x 170 mm from a reseller; another lists 44 mm height), Front connectors (none documented; only mini switches / optional LCD panel), USB connector type, Ethernet link speed, u/rack (no native rack ears; 1RU only with optional 3-unit shelf), Manufacturer datasheet not directly accessed",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

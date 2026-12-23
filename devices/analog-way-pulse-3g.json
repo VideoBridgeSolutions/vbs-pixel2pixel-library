@@ -491,7 +491,7 @@
   "https://s3.eu-west-3.amazonaws.com/aw.store01/Site+Internet/Series/Midra/Products/Pulse%C2%B2-3G/User+Manual/user-manual-pulse2-3g-pulse2-h.pdf"
  ],
  "confidence": "partial",
- "notes": "IA — non confirmé : typ_w (typical power consumption not stated for Pulse²-3G; only max 70 W in the datasheet vs 110 W in the user manual), power_connector (inlet type not specified in the datasheet; the manual only says 'power supply 100-240 VAC 2.5A, fuse F4A', so an IEC inlet is likely but unconfirmed), psu count (a single internal autoswitching supply is described; no redundancy mentioned), Ethernet link speed (assumed 1G), Front panel USB or other connectors (none documented), Weight: 6.2 kg vs 8.7 kg second figure in the datasheet (meaning not labelled in the extracted text), Depth: 403 mm with handles; 378 mm without; older revision lists 400 mm",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

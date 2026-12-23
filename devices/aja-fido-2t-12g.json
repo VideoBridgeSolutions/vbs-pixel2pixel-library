@@ -74,7 +74,7 @@
   "https://www.aja.com/products/fido-2t-12g"
  ],
  "confidence": "verified",
- "notes": "Substituted for FiDO-4T-12G: no standalone FiDO-4T-12G exists (only openGear OG-FiDO-4T-12G; standalone FiDO-4T is 3G). 5-20 V DC, PSU included, DC connector type not stated. No SDI loop-out listed.",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

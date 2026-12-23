@@ -1,7 +1,7 @@
 {
  "id": "aw-ue160-panasonic-camera-tourelle-ptz-4k-3",
- "brand": "AW-UE160",
- "model": "PANASONIC Caméra tourelle PTZ 4K 3",
+ "brand": "PANASONIC",
+ "model": "AW-UE160",
  "category": "camera",
  "dims": {
   "w": 213,
@@ -196,7 +196,7 @@
   "https://www.bhphotovideo.com/c/product/1731534-REG/panasonic_aw_ue160wpj_aw_ue160_4k_ptz_camera.html"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (no typical wattage published; only current: 5.0 A on 12 V DC, 1.5 A on PoE++), max_w (no wattage published; not derived), psu (no explicit count; unit takes external 12 V DC or PoE++ and has no internal PSU listed), power_connector (12 V DC IN is an XLR 4-pin per B&H, a reseller, and is not in the allowed connector list), rack (not rack-mountable), port side (front/rear not stated in the sources; side left blank), SFP+ direction in ST2110 mode (RX return video is mentioned in the flyer; non-ST2110 modes are output only), USB direction (listed under 'Output connector'; USB host)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

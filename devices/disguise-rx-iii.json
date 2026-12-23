@@ -208,7 +208,7 @@
   "https://www.bhphotovideo.com/c/product/1829037-REG/disguise_d_610003_rx_iii.html"
  ],
  "confidence": "verified",
- "notes": "2023 sheet: 539 W consumption, 20.5 kg, 'IEC' inlet with two cables bundled; 2021 sheet: 2000 W CRPS PSU rating, 32 kg, two IEC inlets in rear diagram (psu=2, redundancy not stated; C14 assumed). No genlock listed. Rack depth with slides 914.6 mm. GPU RTX A6000.\nIA — non confirmé : typ_w (no typical power figure published; only 537W peak), psu (number of power supplies not stated in the sources found), port side (front/rear) for every port group, RJ45 connector type for the 10GbE ports (assumed), USB-A port count and USB version (from retailer B&H, not the manufacturer), weight (disguise documents conflict: 11.5 kg vs 10.5 kg; 11.5 kg used from the spec sheet), number of power inlets (only the connector type, powerCON True1, is stated)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

@@ -1,6 +1,6 @@
 {
  "id": "blackmagic-videohub-12g-10-grille-12g-sdi-10x10-1",
- "brand": "blackmagic",
+ "brand": "BLACKMAGIC DESIGN",
  "model": "VIDEOHUB/12G-10 Grille 12G-SDI - 10x10 1",
  "category": "matrix",
  "dims": {
@@ -348,7 +348,7 @@
   "https://www.thomannmusic.com/blackmagic_design_videohub_10x10_12g.htm"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (typical power consumption: manufacturer gives only 20.8 W max), port side (front/rear): the spec text doesn't say; rear is assumed for SDI, reference, Ethernet and AC inlet; USB-C side left unset, reference connector count and type (spec only says reference input and terminating loop output; 1 BNC each is assumed), weight: the manufacturer's PDF text I could read doesn't list it; 3.01 kg comes from Full Compass, others say 3 kg, inlet connector: IEC C14 comes from a retailer (Full Compass); the manufacturer says only 'IEC power cable required'",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

@@ -1,6 +1,6 @@
 {
  "id": "mx2-48x48-dh-48dpi-a-r",
- "brand": "•",
+ "brand": "LIGHTWARE",
  "model": "MX2-48x48-DH-48DPi-A-R",
  "category": "matrix",
  "dims": {
@@ -1177,7 +1177,7 @@
   "https://assets.prod.pim.lightware.com/assets/File-Downloads/Guides-and-Manuals/User-Manual/HTML/MX2_Standalone_series/UM.html"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : w_mm, h_mm, d_mm, kg, typ_w, max_w, front panel ports (no front connectors confirmed), audio port connector type (Phoenix assumed from sibling model), Ethernet link speed, exact audio port count per direction beyond 16 in / 16 out",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

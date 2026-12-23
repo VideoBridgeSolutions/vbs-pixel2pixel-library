@@ -96,7 +96,7 @@
   "https://www.propsav.com/product/dsan-limitimer-staging-kit/"
  ],
  "confidence": "partial",
- "notes": "IA — non confirmé : typ_w (not published), max_w (not published; only '12 V external supply' is stated), power_connector (DC barrel jack on an external 12 V adapter; not specified and not in the connector list), power supply wattage/current, XLR pin count (xlr3 is a guess) and signal direction of XLR/Cat5 jacks, front vs rear placement of each connector (not stated), exact kit weight (the case alone is 23 lb; total kit weight not published), official PDF datasheet / user guide not retrieved, Bluetooth is only on the BT variant (PRO-2000BT-T), not the non-BT PRO-2000-T, psu count refers to the timer console; the kit includes 2 adapters, the second for the Bluetooth receiver",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

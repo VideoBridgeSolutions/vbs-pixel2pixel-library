@@ -491,7 +491,7 @@
   "https://www.bhphotovideo.com/c/product/1865481-REG/novastar_vx1000_all_in_one_controller.html"
  ],
  "confidence": "verified",
- "notes": "NovaStar spec V1.2.1. 28 W is rated power. OPT1 self-adaptive in/out (copies the 10 Ethernet ports), OPT2 output only (copy/backup). Width printed as 483.6 mm. Genlock is a single IN-LOOP connector pair (loop not listed separately). Fiber/Ethernet/power connector types not stated. Ethernet ports 1-2 can carry audio via multifunction card.\nIA — non confirmé : max_w (only 'rated power consumption' is published; no separate typical vs maximum figure), typ_w (28 W in the manual and V1.0.x-V1.5.0 sheets, but 35 W on a third-party page citing the newer sheet; 28 W used), psu (number of power supplies not stated in the datasheet), power_connector (datasheet gives only 100-240V~ 1.5A 50/60Hz and no inlet type, so the IEC type is not confirmed), USB-A / USB-B roles (sources conflict), OPT ports connector type (SFP+ module with LC fiber interface, described as an optical module in the datasheet), Signal type on the Ethernet and OPT ports (assumed NovaStar LED protocol over Gigabit Ethernet or 10G fiber), HDMI 1.3 monitor output resolution (from a reseller page, not the datasheet), Front panel connectors (none listed, only LCD and knob)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

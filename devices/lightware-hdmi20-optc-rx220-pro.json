@@ -372,7 +372,7 @@
   "https://shop.diginet.pro/en-us/diginet-shop/hdmi20-optc-rx220-pro-066661"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : kg (1.475 kg is from the third-party aggregator manuals.co.uk, not Lightware's own page), w_mm/h_mm/d_mm (221 x 42.9 x 222.25 mm are from third-party listings; Lightware's own page only says 1RU x 1/2 rack, and it is unclear whether rack ears or connectors are included), typ_w (6.5 W is from manua.ls; the Lightware pages I found state only the 9.9 W max), exact front/rear port layout (taken from text descriptions of the front and rear views, not the drawings themselves), USB connector type (Mini-B is not in the schema enum, so usb-b was used), number of HDMI outputs and their labels (Lightware lists 2x HDMI 2.0 18G + 1x HDMI 2.0 9G; the UM names them HDMIOUT1A, 1B and 2)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

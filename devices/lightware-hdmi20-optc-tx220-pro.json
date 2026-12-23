@@ -418,7 +418,7 @@
   "https://showmatrix.de/wp-content/uploads/2023/08/LIGHTWARE-HDMI20-OPTC-TX220-PRO.pdf"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (Lightware only publishes max 11.6 W; 7.1 W typical appears only on third-party aggregator manua.ls, so not entered), side (front/rear) of each port: the USB mini-B is placed on the front by inference, the other ports on the rear; the sources I found do not state this explicitly, TX local HDMI output direction: the Lightware web page says output but the PDF datasheet text says 'HDMI 2.0 input' for the same port (likely a typo); entered as output, rack unit: 1U inferred from 42.9 mm height and half-rack width; not stated explicitly as 'U'",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

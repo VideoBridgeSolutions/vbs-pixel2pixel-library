@@ -240,7 +240,7 @@
   "https://www.manualslib.com/manual/912614/Lightware-Modex-Opts-Tx.html"
  ],
  "confidence": "partial",
- "notes": "IA — non confirmé : typ_w / max_w (5.5 W / 10.7 W is from a manual appendix; unclear if frame-only or with modules), kg (1.85 kg excl. modules in one manual, 2 kg in others), exact module-dependent rear ports (video inputs, serial, audio) not included since modules are sold separately, power inlet variant (IEC C14 vs Neutrik powerCON depends on version), fiber connector variant (LC ODVA vs opticalCON), exact signal/direction of USB-B port (listed as io), which exact MODEX TX model was meant (OPTS vs OPTM)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

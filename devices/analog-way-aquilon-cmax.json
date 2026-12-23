@@ -548,7 +548,7 @@
   "https://cdn-docs.av-iq.com/dataSheet/Aquilon-Cmax-datasheet-en.pdf"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (no typical power consumption published), power_connector (inlet connector type not stated; the quick start guide only says 3 power cords are supplied), w_mm/h_mm/d_mm/kg (taken from reseller listing, not confirmed on the Analog Way datasheet), max_w (datasheet says 1500 W fully loaded with SDVoE cards; quick start guide says 1010 W), Tally/GPI-O connector type and pin count, Device Sync connector type, Control Ethernet speed, USB connector type and panel side, Fixed rear-panel connector counts for the I/O cards, which depend on the installed card configuration\nIA — non confirmé : typ_w (no typical power consumption published), power_connector (AC inlet type not found in Cmax manufacturer data; IEC C13 appears only for the C+ in a reseller listing), max_w (datasheet says 1500 W fully loaded; QSG says 1010 W – conflicting), Tally/GPI-O connector type and pin/port count (3 x MCO 5-pin connectors supplied; not confirmed as Phoenix), USB connector type (assumed USB-A) and front/rear location, Control Ethernet front/rear location, Multiviewer output connector type and location (2 multiviewers listed, connector not found), Exact per-card port layout of I/O cards (modular; listed as slots, not fixed ports), Full list of the 10 input card models, Datasheet PDF read only via search snippets; Analog Way's own PDF was not opened in full",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

@@ -171,7 +171,7 @@
   "https://www.adcom.it/en/monitoring-studio/distributors-extender/hdmi/avaccess-4k-hdmi-kvm-extender-over-ip/p_n_31_95_2222_57295"
  ],
  "confidence": "partial",
- "notes": "IA — non confirmé : typ_w (only '<2.5 W' TX and '<4 W' RX given, no typical figure), max_w (no maximum figure published), power_connector (DC 12V locking barrel connector; no matching option in the connector list), port side front/rear (not specified in the datasheet), LAN link speed (10/100 or 1G not stated), whether the listed dimensions apply to both TX and RX (the receiver spec lists them; the transmitter listing is on one retailer page only), per-unit weight split TX vs RX",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

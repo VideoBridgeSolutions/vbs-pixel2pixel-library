@@ -144,7 +144,7 @@
   "https://www.rule.com/product/decimator-md-quad/"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : kg (weight not given in the brochure or other sources I found), typ_w (typical power consumption not published; only a 6 W figure, which I used as max_w), w_mm/d_mm/h_mm (manufacturer lists 90 x 94 x 23 mm without saying which is width, depth or height; assignment assumed), side (front/rear placement of each connector not confirmed), USB connector type (usb-b is an assumption), HDMI signal version (hdmi14 is an assumption; manufacturer says only HDMI Type A), GPI direction and pin function (documented only as GPI for remote switching/tallies), power supply count (one external adapter included; the unit has a single DC inlet), category (no exact multiviewer category in the enum; 'misc' used)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

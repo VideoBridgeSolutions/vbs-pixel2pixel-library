@@ -173,7 +173,7 @@
  "picFront": null,
  "src": [],
  "confidence": "verified",
- "notes": "Générique : dimensions, poids et consommation indicatifs ; choisir les ports présents dans le synoptique. Thunderbolt 4 (Thunderbolt 5 avec la puce Pro) : vidéo par câble USB-C → DisplayPort / HDMI, USB. Ethernet 1 G ou 10 G selon la configuration.",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

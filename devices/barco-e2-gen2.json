@@ -618,7 +618,7 @@
   "https://lang-ag.myshopify.com/products/barco-e2-gen2-event-processor"
  ],
  "confidence": "verified",
- "notes": "Full configuration per Barco spec sheet (40 in / 18 out connectors): inputs = 2x HDMI quad + 2x DP quad + 4x Tri-Combo; outputs = 2x HDMI quad + 1x Tri-Combo + MVR card (card split derived from connector totals). 1100 W rating, no typical; 2 hot-swap redundant PSUs, inlet type not stated. Depth 569 mm chassis / 622 mm overall; width 432 mm without handles. S3D sync (4x DIN in, 2x DIN out) not modelled. Ex expansion links not modelled.\nIA — non confirmé : typ_w (Barco publishes no typical consumption), max_w (1,100 W on Barco's web page vs 826 W on the older spec sheet; 1100 used, and it may be PSU rating rather than measured draw), power_connector (IEC C13 comes only from a retailer listing, not from Barco), front-panel ports (none listed by Barco; all ports assumed rear), Genlock BNC count (2 inferred from 'input/loop'), S3D sync DIN pin type and signal type, Ethernet RJ45 count (1 from retailer B&H), other rear connectors not in the datasheet (e.g. USB, GPIO, Barcolink/Event Master link ports)",
+ "notes": "",
  "defaultCfg": {
   "cards": {
    "input-slot": [

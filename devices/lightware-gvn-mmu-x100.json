@@ -275,7 +275,7 @@
   "https://images.visunextgroup.com/documents/manufacturer-1000035313-pdf-1-de-datasheet.pdf"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (typical power consumption not published; only max <4 W), rack / u (not a native rack unit; only a 1U shelf option is mentioned, so u=0 is assumed), front-panel connectors (none found; front has only a display and button), physical location (front or rear) of the 2 USB-A ports (placed on rear by assumption), RS-232 port (shown on the TPN-MMU-X100 panel, not confirmed for the GVN-MMU-X100, so omitted), height (26 mm in manual vs 25 mm on web page), exact DC inlet type (locking 12V DC connector, mapped to dclock)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

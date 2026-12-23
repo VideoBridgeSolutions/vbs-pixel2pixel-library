@@ -1,6 +1,6 @@
 {
  "id": "carte-son-fohn-a-1-live",
- "brand": "carte",
+ "brand": "FOHHN",
  "model": "son fohn A-1 live",
  "category": "audio",
  "dims": {
@@ -107,7 +107,7 @@
   "https://www.magnum.fr/produits/2603-fohhn-a-1-live"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : kg (190 g is from resellers only; Fohhn's datasheet gives no weight), typ_w (not published; unit is USB bus-powered), max_w (not published; unit is USB bus-powered), power_connector (none; powered through the USB port), USB connector type (USB-B assumed; the manufacturer only says 'USB 1.1 port'), port side front/rear (not stated by the manufacturer), w_mm (105 mm per Fohhn site and German datasheet; an older English datasheet says 150 mm)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

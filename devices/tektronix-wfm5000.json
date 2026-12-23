@@ -331,7 +331,7 @@
   "https://download.tek.com/document/2PW_21308_4.pdf"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : Headphone jack connector size (3.5 mm vs 6.35 mm) not confirmed, Ref Loop: manual describes it as a sync input with loop-through; the second BNC is inferred from 'passive loopthrough' wording, Whether SDI A and B each have a separate loop-through BNC (inferred from 'passive loopthrough BNC' in the datasheet), Exact SDI signal speed enum (HD-SDI 1.485 Gb/s mapped to sdi3g as the closest), Ethernet signal enum (10/100 only), AC adapter inlet connector / power cord type (external adapter, IEC type not stated), Rear power input connector of the instrument: datasheet says 12 V DC via XLR 4-pin male; the AC adapter plugs into this, Typical power conflict: 22 W (datasheet/manual) vs 17 W (Telestream integration doc)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

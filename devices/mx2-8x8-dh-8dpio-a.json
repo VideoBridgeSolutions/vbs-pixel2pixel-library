@@ -1,6 +1,6 @@
 {
  "id": "mx2-8x8-dh-8dpio-a",
- "brand": "•",
+ "brand": "LIGHTWARE",
  "model": "MX2-8x8-DH-8DPio-A",
  "category": "matrix",
  "dims": {
@@ -397,7 +397,7 @@
   "https://manuals.plus/m/7c5d3615b6b74b6a2e69f8966694859ec1b0cf8f0ebac328c7313223406a349b"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : w_mm, d_mm, kg, typ_w, max_w, power_connector (datasheet says only 'IEC standard, 110/220V'; C14 is inferred), Ethernet speed (10/100 vs 1G), USB port side (front vs rear) and RS-232/Ethernet side assumed rear, Audio port counts (4 in / 8 out taken from a comparison chart and a reseller; 'D' suffix meaning unclear)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

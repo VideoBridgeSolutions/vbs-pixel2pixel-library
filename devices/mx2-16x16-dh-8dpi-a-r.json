@@ -1,6 +1,6 @@
 {
  "id": "mx2-16x16-dh-8dpi-a-r",
- "brand": "•",
+ "brand": "LIGHTWARE",
  "model": "MX2-16x16-DH-8DPi-A-R",
  "category": "matrix",
  "dims": {
@@ -575,7 +575,7 @@
   "https://catalogue.lang-ag.com/files/14634/10688.pdf"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : kg (weight: no manufacturer value for this model; 8540 g is for MX2-16x16-HDMI20-R, and a retailer lists about 13.5 kg), typ_w (no manufacturer figure for this model; 47 W / 83 W is for MX2-16x16-HDMI20), max_w (same as above), exact dimensions (taken from the shared-housing note, not a per-model line; 3RU vs '2 RU' wording conflict in the manual), USB port side (front or rear), LAN speed/signal type, front panel connectors (only LCD and buttons are mentioned), audio output split: 4xH + 4xA taken as 8 Phoenix connectors total, audio input count: 8xH on the manufacturer page, while one retailer says 4xH adjacent",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

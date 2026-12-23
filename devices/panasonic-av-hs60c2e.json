@@ -1,6 +1,6 @@
 {
  "id": "panasonic-av-hs60c2e",
- "brand": "Panasonic",
+ "brand": "PANASONIC",
  "model": "AV-HS60C2E",
  "category": "control",
  "dims": {
@@ -193,7 +193,7 @@
   "https://www.bhphotovideo.com/c/product/1040906-REG/panasonic_av_hs60c2p_av_hs60c1p_control_panel_with.html"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (Panasonic gives only one figure, 40 W), power inlet connector type (not stated in the specs I found; the C2E ships with 4 AC cables, so the inlet type is likely country-specific), port side (front/rear) for every port (assumed rear), RS-232 gender conflict: Panasonic says male, B&H says female, RS-422 connector gender, power_connector, LAN signal (100Base-TX is not in the schema's signal list)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

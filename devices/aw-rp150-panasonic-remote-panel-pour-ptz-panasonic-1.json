@@ -1,7 +1,7 @@
 {
  "id": "aw-rp150-panasonic-remote-panel-pour-ptz-panasonic-1",
- "brand": "AW-RP150",
- "model": "Panasonic RP150",
+ "brand": "PANASONIC",
+ "model": "AW-RP150",
  "category": "control",
  "dims": {
   "w": 342,
@@ -140,7 +140,7 @@
   "https://connect.na.panasonic.com/av/video/switchers-controllers/aw-rp150-touchscreen-ptz-controller"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (manufacturer gives only current: 1.0 A @12 V DC, 0.6 A on PoE+; no wattage), max_w (not published), psu (single external 12 V DC input or PoE+; internal PSU count not stated), power_connector (XLR 4-pin DC IN, not in the connector enum), front/rear side of each connector (not stated in specs), exact number of RS-422 connectors (spec lists one SERIAL CONT RJ-45 for up to 5 cameras), USB ports (none listed), SD card slot and reserve connectors (not representable as ports)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

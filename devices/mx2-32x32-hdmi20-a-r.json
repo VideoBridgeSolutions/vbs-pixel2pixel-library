@@ -1,6 +1,6 @@
 {
  "id": "mx2-32x32-hdmi20-a-r",
- "brand": "•",
+ "brand": "LIGHTWARE",
  "model": "MX2-32x32-HDMI20-A-R",
  "category": "matrix",
  "dims": {
@@ -923,7 +923,7 @@
   "https://assets.prod.pim.lightware.com/assets/File-Downloads/Guides-and-Manuals/Quick-Start-Guide/MX2-HDMI20_series_QSG.pdf"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : kg (weight: published for the 8x8 model only, not found for the 32x32), typ_w (no typical figure published; only 98 W no-signal and 167 W max), Ethernet link speed (eth1g assumed), USB mini-B panel side (front or rear not confirmed), Exact front-panel connectors (none confirmed besides possible USB)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

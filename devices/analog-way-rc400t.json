@@ -127,7 +127,7 @@
   "https://www.huss-licht-ton.de/product_info.php/en/Analog-Way-RC400T-Event-Controller-black/info/42453.html"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (no typical power consumption published; only 85 BTU/hr thermal dissipation and 25 W max), power_connector (the datasheet says a power cord is supplied and the rear panel has a power connector, but the inlet type is not stated; likely IEC C14 but unconfirmed), max_w (25 W comes from reseller listings; one other reseller lists 20 W), psu (1 is inferred from the single power cord and single fuse; the datasheet does not state a PSU count), Port panel locations: only the USB ports are confirmed (1 front, 1 rear). Ethernet and XLR sides are assumed rear., Ethernet link speed, XLR 4-pin connector is not in the connector enum; xlr3 used as a placeholder, XLR signal (assumed DC lamp supply), rack (not rack-mountable)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

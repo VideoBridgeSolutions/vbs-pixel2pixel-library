@@ -162,7 +162,7 @@
   "https://www.apple.com/om/mac-mini/specs/"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (Apple gives idle 4W and measured max 70W for M6, not a typical value), power_connector (Apple's rear image shows a power socket, but the connector standard is not named), psu (internal single PSU inferred from one power socket; the count isn't stated explicitly), rack/u (desktop unit, not rack-mountable; 0 U used), HDMI version (not stated in the sources found), Per-port direction/signal for HDMI and Thunderbolt follow the standard behavior; Apple lists no explicit direction, Genlock on M5 Pro Thunderbolt 5 ports: Apple's listing doesn't say which ports carry it, max_w: 155W is the maximum continuous power rating; measured max draw is 70W (M6) / 145W (M5 Pro)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

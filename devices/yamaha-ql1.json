@@ -264,7 +264,7 @@
   "https://www.canford.co.uk/ProductResources/resources/Y/Yamaha/Yamaha%20QL%20Series%20Datasheet.pdf"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : u (rack units: rack-mountable with optional RK1 kit, but the number of U is not confirmed), rack (19-inch assumed but not confirmed, left unset), typ_w (Yamaha gives only one figure, 135 W, with no typical/max distinction), max_w (135 W is the only listed figure and is assumed to be the maximum), power_connector (Yamaha says 'V-Lock' locking AC inlet; iec-c14 is only the closest enum value), exact physical position of USB host port (top panel, treated as 'front'), signal enum for NETWORK port (actual 10/100 Mbps, mapped to eth1g)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

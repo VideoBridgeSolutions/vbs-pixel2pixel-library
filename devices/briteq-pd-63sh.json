@@ -252,7 +252,7 @@
   "https://www.huss-licht-ton.de/product_info.php/Briteq-PD-63SHGERMAN-Stromverteiler/info/24164.html?language=en"
  ],
  "confidence": "partial",
- "notes": "Part B04648. 3U per Briteq text; one reseller lists 6U (conflict). Dimensions/weight not found. Breaker allocation for Socapex/Harting circuits not stated. Per-phase digital V/A meters. Sources are reseller pages reproducing maker text.\nIA — non confirmé : typ_w, max_w, psu (not applicable – passive distributor), side (front/rear) of every connector – not stated, axis order of dimensions (W x H x D assumed from 6U height), input cable length 1.5 m and bypass outlet from dealer copy of manufacturer text / FRA-BEL sister page, signal on Harting/Socapex outputs assumed 230V single-phase circuits",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

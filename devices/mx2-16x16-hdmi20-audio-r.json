@@ -1,6 +1,6 @@
 {
  "id": "mx2-16x16-hdmi20-audio-r",
- "brand": "•",
+ "brand": "LIGHTWARE",
  "model": "MX2-16x16-HDMI20-Audio-R",
  "category": "matrix",
  "dims": {
@@ -548,7 +548,7 @@
   "https://www.manua.ls/lightware/mx2-16x16-hdmi20-audio-r/specifications"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : Dimensions/weight: values (441 x 132.6 x 280.2 mm, 8540 g) come from a third-party aggregator (manua.ls) quoting the Lightware manual; the manual's drawing shows 440.5 mm width. The manual's footnote calling these '2 RU-high' conflicts with the 3RU on Lightware's product page, and 132.6 mm height matches 3U., Typical/max power: 47 W (no signal) / 83 W (max) is listed in the Lightware manual under MX2-16x16-HDMI20, and aggregator pages attribute it to the Audio-R. A separate Audio-R-specific value was not found. 'Typical' is the no-signal figure., USB mini-B side (front vs rear) is not confirmed for this model. I placed it on the front., Ethernet signal type: the manual says 10/100Base-T, and the schema has no 100 Mbit option, so the signal field is left empty., PSU count (2) and TRUE1 inlet are from Lightware's R-model pages. Some listings say just 'powerCON'., Audio output split: 4 next to the HDMI outputs plus 4 independent. Exact front/rear positions of the front panel items (LCD, jog dial, buttons) are not listed as ports.",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

@@ -1,6 +1,6 @@
 {
  "id": "embedder-audio-vers-sdi-hd-blackmagic-3gsdi",
- "brand": "Embedder",
+ "brand": "BLACKMAGIC DESIGN",
  "model": "Audio vers SDI - HD BlackMagic 3GSDI",
  "category": "converter",
  "dims": {
@@ -125,7 +125,7 @@
   "https://proavexpress.com.au/blackmagic-mini-converter-audio-to-sdi/"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : max_w (no separate maximum published; only 8.40 W quoted), power_connector (external 12V DC adapter jack; no matching connector type in the list, so left unset), port side (front/rear) not confirmed, USB connector type (mini-B assumed, not confirmed), dimensions axis assignment (W x D x H) from reseller, not the BMD PDF, rack/u (desktop unit, not rackmount; rack field left unset)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

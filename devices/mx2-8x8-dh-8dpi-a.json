@@ -1,6 +1,6 @@
 {
  "id": "mx2-8x8-dh-8dpi-a",
- "brand": "•",
+ "brand": "LIGHTWARE",
  "model": "MX2-8x8-DH-8DPi-A",
  "category": "matrix",
  "dims": {
@@ -385,7 +385,7 @@
   "https://www.cpl.tech/wp-content/uploads/2021/07/MX2-8X8-HDMI20-User-Guide.pdf"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : w_mm, h_mm (1RU stated; exact mm not confirmed for this model), d_mm, kg, typ_w, max_w, Ethernet speed (10/100 vs 1G), front-panel connectors (none confirmed), exact IEC inlet type (C14 inferred from 'standard IEC')",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

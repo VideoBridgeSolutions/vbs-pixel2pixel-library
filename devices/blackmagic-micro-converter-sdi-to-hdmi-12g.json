@@ -1,6 +1,6 @@
 {
  "id": "blackmagic-micro-converter-sdi-to-hdmi-12g",
- "brand": "Blackmagic Design",
+ "brand": "BLACKMAGIC DESIGN",
  "model": "Micro Converter SDI to HDMI 12G",
  "category": "converter",
  "dims": {
@@ -109,7 +109,7 @@
   "https://daleproaudio.com/products/blackmagic-design-micro-converter-sdi-to-hdmi-12g-video-format-converter-with-power-supply"
  ],
  "confidence": "verified",
- "notes": "Dimensions/weight only shown as images on maker page (null). 4 W max via USB-C; PSU only in wPSU variant. Print-PDF id W-CONU-18.\nIA — non confirmé : typ_w (typical power consumption not published; only 4 W max), w_mm/h_mm/d_mm (manufacturer physical specs not visible in retrieved text; 76.45 x 45.7 x 24.89 mm taken from retailer listings, Gear4music lists 78 x 45.8 x 24.8 mm; axis assignment W/H/D is assumed), kg (150 g from retailer listings, not directly from manufacturer page), port side front/rear (not specified; micro converter has no front/rear panel, so 'side' left empty), exact placement of connectors on each end of the unit, rack (not rack-mountable; no rack format)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

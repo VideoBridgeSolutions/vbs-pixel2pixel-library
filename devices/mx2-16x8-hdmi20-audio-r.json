@@ -1,6 +1,6 @@
 {
  "id": "mx2-16x8-hdmi20-audio-r",
- "brand": "•",
+ "brand": "LIGHTWARE",
  "model": "MX2-16x8-HDMI20-Audio-R",
  "category": "matrix",
  "dims": {
@@ -476,7 +476,7 @@
   "https://penguinmediasolutions.com/sales/lightware/matrices-switchers/mx2-16x8-hdmi20-audio-r"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : kg (weight of the 16x8-Audio-R is not listed; only the 16x16-R at 8540 g and others are given), typ_w (no per-model power figure for the 16x8-Audio-R), max_w (no per-model power figure for the 16x8-Audio-R), port side (front/rear) for each connector: rear is inferred from the quick start guide rear-view of the sibling 16x16-Audio-R model, USB port side, Ethernet speed, RS-232 and Ethernet port counts (assumed 1 each), dimensions: taken from the user manual entry for the 16x16-Audio-R/-R group, which the manual says shares the same size as the 16x8-Audio-R",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

@@ -412,7 +412,7 @@
   "https://www.lightware.com/en/products/AV-over-IP/gvn-hc-tx220ap"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (only a family-level ~10 W figure; no DNT-specific typical value found), front/rear placement of every port (no face layout found in the text sources, so 'side' left unset), exact count and presence of extra USB-A ports (manual mentions USB 2.0 5V ports, but no count found), whether the secondary USB-C is a separate host input exactly as listed (taken from the non-DNT A&E spec 'USB-C Data only'), number of PSUs (1 external PSU or PoE; inferred), DC inlet type 'dclock' mapped from 'barrel locking connector' in the non-DNT spec, A&E specification sheet specific to the -DNT model not found (the non-DNT one was used for connector details)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

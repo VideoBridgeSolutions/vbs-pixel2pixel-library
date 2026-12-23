@@ -1,6 +1,6 @@
 {
  "id": "blackmagic-atem-1me-pan-10-atem-1m-e-advanced-panel-10-1",
- "brand": "blackmagic",
+ "brand": "BLACKMAGIC DESIGN",
  "model": "ATEM/1ME-PAN-10 ATEM 1M/E Advanced Panel 10 1",
  "category": "control",
  "dims": {
@@ -95,7 +95,7 @@
   "https://hdvparts.com/index.php/product/blackmagic-design-atem-1-m-e-advanced-panel/"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (only a single 45 W consumption figure is published), rack / u (described as fitting a standard equipment rack for shelf mounting, not rack-mounted; no U value given), h_mm (141.7 mm comes from a retailer listing; the spec sheet gives only 38.9 x 43 cm), exact IEC inlet type (C14 assumed from 'IEC'), front-panel connectors (none listed), official Blackmagic datasheet could not be opened directly; values come from retailer pages that reproduce the manufacturer spec",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

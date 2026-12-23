@@ -1,6 +1,6 @@
 {
  "id": "mx2-24x24-dh-12dpi-r",
- "brand": "•",
+ "brand": "LIGHTWARE",
  "model": "MX2-24x24-DH-12DPi-R",
  "category": "matrix",
  "dims": {
@@ -572,7 +572,7 @@
   "https://penguinmediasolutions.com/sales/lightware/matrices-switchers/mx2-24x24-dh-12dpi-r"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : kg (weight not published for this model; the 24x24-HDMI20 siblings are 8.54-10.09 kg, so I did not guess), typ_w (typical power not published for this model; the 24x24-HDMI20 figure of 53 W is a different model), max_w (max power not published for this model; the 24x24-HDMI20 figure of 108 W is a different model), Panel side (front/rear) of the USB mini-B port, Ethernet speed (signal set to eth1g as an assumption), Exact rear-panel location of the video ports (assumed rear, as is standard for this series), Exact DP input numbering (inputs 1-12 vs 13-24 per the manual's port table)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

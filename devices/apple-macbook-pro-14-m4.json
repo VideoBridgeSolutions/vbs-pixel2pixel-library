@@ -112,7 +112,7 @@
   "https://support.apple.com/en-ie/121552"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (Apple publishes no typical power consumption for the laptop), max_w (Apple publishes no maximum power draw; only the 70W adapter rating is given, which is not the same as consumption), psu: the unit has an internal battery and no internal PSU. 1 refers to the external 70W USB-C adapter., power_connector: the adapter connects by USB-C to MagSafe 3. MagSafe 3 has no enum value, so usb-c is used because the Thunderbolt 4 ports also charge., HDMI version (hdmi21 is inferred from the 8K60/4K240 capability), Physical side (front/rear) of the ports: not applicable to a laptop, and Apple's tech specs don't give it, Wi-Fi/Bluetooth versions: not confirmed from Apple's page; only a reseller listing mentions them",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

@@ -1,7 +1,7 @@
 {
  "id": "stream-deck-controleur-xl-elgato-ecran-tactile-32-touches-assignables",
- "brand": "Stream",
- "model": "Deck controleur XL Elgato Ecran tactile / 32 touches assignables",
+ "brand": "ELGATO",
+ "model": "Streamdeck XL 32",
  "category": "control",
  "dims": {
   "w": 182,
@@ -60,7 +60,7 @@
   "https://focuscamera.com/products/elgato-10gat9901-production-equipment-audio-streaming-control"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (not published; USB bus-powered), max_w (not published; USB bus-powered, 5 V), power_connector (no separate inlet; powered via the USB-C port), physical position (front/rear) of the USB-C port, rack / u (not a rackmount device), official elgato.com datasheet not retrieved directly; values come from retailer listings that reproduce Elgato's specs",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

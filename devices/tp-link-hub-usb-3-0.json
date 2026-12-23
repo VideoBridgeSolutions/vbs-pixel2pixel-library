@@ -169,7 +169,7 @@
   "https://www.tp-link.com/us/document/29714/"
  ],
  "confidence": "partial",
- "notes": "IA — non confirmé : kg (weight not given in the datasheet), typ_w (typical power consumption not given), max_w (max power consumption not given; only the adapter rating of 12V/2.5A in the datasheet, 12V/2A on some web pages, and 5V/1.5A per-port output), psu (assumed 1 external adapter; the datasheet doesn't state a count), power_connector (DC jack type not specified), port side front/rear (not specified), DC input port connector type (dcbarrel is an assumption), Micro-B connector mapped to usb-b (the enum has no micro-B option), Exact model (the user didn't specify one; UH700 chosen, UH400 is the alternative), Chipset (VIA VL812 vs RTS5411 depending on datasheet revision)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

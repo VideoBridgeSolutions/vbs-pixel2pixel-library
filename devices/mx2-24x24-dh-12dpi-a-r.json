@@ -1,6 +1,6 @@
 {
  "id": "mx2-24x24-dh-12dpi-a-r",
- "brand": "•",
+ "brand": "LIGHTWARE",
  "model": "MX2-24x24-DH-12DPi-A-R",
  "category": "matrix",
  "dims": {
@@ -745,7 +745,7 @@
   "https://www.lightware.com/en/products/Matrix-Switchers/mx2-24x24-dh-24dpio-a-r"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : kg (weight not found for this exact model), typ_w (no typical power figure found for this model), max_w (max power not found for this model), audio connector type (Phoenix assumed from MX2 series manual, not confirmed for this variant), Ethernet speed/signal, USB panel side (front/rear), exact dimensions (taken from the series manual; another Lightware page lists 442 x 277.5 x 177.8 mm), front panel connectors (none confirmed; the front has an LCD and buttons)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

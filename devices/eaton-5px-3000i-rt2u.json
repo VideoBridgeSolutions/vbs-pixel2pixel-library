@@ -267,7 +267,7 @@
   "https://www.eaton.com/content/dam/eaton/products/backup-power-ups-surge-it-power-distribution/backup-power-ups/eaton-5px-ups/eaton-5px-ups-userguides-en.pdf"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (Eaton publishes no typical power consumption), max_w (2700 W is the output rating; input draw at full load and charging is not given), USB connector type (USB-B assumed), RS232 connector type (DB9 assumed), EBM connector type (not specified), ROO/RPO terminal block connector type (Eaton says 'mini terminal block'; mapped to phoenix), exact number of power supplies (single AC input assumed), dir for USB, RS232 and EBM auto-recognition ports",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

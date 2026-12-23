@@ -130,7 +130,7 @@
   "https://everymac.com/systems/apple/macbook_pro/specs/macbook-pro-m5-pro-18-core-cpu-20-core-gpu-16-2026-specs.html"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (Apple gives no typical consumption; only a 100 Wh battery and a 140 W adapter), max_w (Apple gives no maximum consumption figure; 140 W is the adapter rating, not the measured draw), power_connector (MagSafe 3 is not in the connector list), HDMI version, QLAB 4K branded datasheet (not found; the manufacturer is Apple), rack (not rack-mountable)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

@@ -1,6 +1,6 @@
 {
  "id": "mx2-8x8-hdmi20-ca",
- "brand": "•",
+ "brand": "LIGHTWARE",
  "model": "MX2-8x8-HDMI20-CA",
  "category": "matrix",
  "dims": {
@@ -341,7 +341,7 @@
   "https://www.lightware.com/en/products/matrix-switchers/mx2-8x8-hdmi20-audio-l"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w, max_w (the manual only gives 10 W no signal / 75 W max for MX2-8x8-HDMI20-Audio and -L, not the -CA, so I left it blank), power inlet connector type (manufacturer says 'IEC standard, 110/220V'; iec-c14 is inferred from that), side/location of USB mini port (assumed rear, not confirmed), front panel connectors (none confirmed; only an LCD menu is listed), Ethernet speed (10/100 taken from the Audio-L brief, not the CA sheet), audio port signal direction labels per connector (counts of 2 in / 2 out from spec table)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

@@ -778,7 +778,7 @@
   "https://s3.eu-west-3.amazonaws.com/aw.store01/Site+Internet/Series/Alta+4k/Products/Zenith+200/Quick+Start+Guide/zenith-200-quick-start-guide.pdf"
  ],
  "confidence": "verified",
- "notes": "Included in place of 'Aquilon RS Alta 4K' (no such model: the Alta 4K series = Zenith 100 / Zenith 200). Same input mapping as Zenith 100 plus In 14-15 HDMI 2.0 and In 16 DP 1.2. Out 1-6 HDMI 2.0 + 12G-SDI, Out 3-6 also 12G-SFP. Control Ethernet count/connector not stated (1 RJ45 assumed); front USB type assumed A. Max 250 W; PSU count/inlet not stated.\nIA — non confirmé : typ_w (no typical consumption published; only max 250 W), power_connector (inlet type not stated; a power cord is supplied, but the connector is not named), psu count (1 is inferred: one internal autoswitching supply and one cord; not stated explicitly), side for Ethernet and USB (front vs rear not confirmed), exact input number-to-connector mapping for inputs 3-16, multiviewer output connector (separate HDMI and BNC not confirmed), Dante optional card Ethernet port count (inferred 2 from 'dual redundancy'), rear/front placement of video I/O (assumed rear)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

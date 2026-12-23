@@ -828,7 +828,7 @@
   "https://www.manualslib.com/manual/2096006/Panasonic-Av-Hs6000-Series.html"
  ],
  "confidence": "partial",
- "notes": "IA — non confirmé : typ_w (Panasonic gives only one figure, 110 W; used as max_w), power_connector (inlet type not stated in datasheet), psu count (datasheet says 'redundant power supply'; 2 is inferred), rack mounting / u (3U inferred from the 132 mm height; the datasheet doesn't state rack units), port side (front/rear) not stated in the datasheet; all ports assumed rear, front-panel connectors (none documented), multiviewer / DVI-D or other monitor outputs on the mainframe (not found), USB port on the mainframe (the USB type-A is documented for the control panel only), exact count of AC inlets (the E version ships 4 AC cables)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

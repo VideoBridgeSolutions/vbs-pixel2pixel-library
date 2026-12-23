@@ -1,6 +1,6 @@
 {
  "id": "mx2-48x48-dh-48dpio-a-r",
- "brand": "•",
+ "brand": "LIGHTWARE",
  "model": "MX2-48x48-DH-48DPio-A-R",
  "category": "matrix",
  "dims": {
@@ -1373,7 +1373,7 @@
   "https://www.cpl.tech/wp-content/uploads/2021/07/MX2-8X8-HDMI20-User-Guide.pdf"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : kg (weight for DPio model not published; only 23.4 kg for MX2-48x48-HDMI20-A-R), typ_w (not published for this model), max_w (not published for this model; HDMI20-A-R sibling is 203 W max), w_mm/h_mm/d_mm (taken from 48x48-HDMI20-A-R, manual states 8RU models share size; not a DPio-specific figure), port side (front/rear) - assumed rear for all connectors; not explicitly confirmed in text found, Ethernet port count and speed, USB/RS-232 port counts (assumed 1 each), Audio port counts (16 in / 48 out from Lightware comparison chart; connector 5-pole Phoenix from MX2 manual), front-panel connectors (none confirmed)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

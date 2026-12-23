@@ -1,6 +1,6 @@
 {
  "id": "panasonic-aw-rp50",
- "brand": "Panasonic",
+ "brand": "PANASONIC",
  "model": "AW-RP50",
  "category": "control",
  "dims": {
@@ -140,7 +140,7 @@
   "https://www.slideshare.net/slideshow/awrp50-brochure/9787005"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : max_w (no maximum wattage published; only 0.5 A at 12 V), typ_w (6 W is derived from 12 V x 0.5 A, not stated by Panasonic), power_connector / DC IN connector type (spec says only 'DC IN x 1'), inlet connector on the unit is DC 12 V from an external AC adapter; the adapter's mains inlet is not specified, rack (desktop unit; 'half-rack width' comes from resellers, not Panasonic), port side/location (front vs rear is not stated in the spec; all ports assumed rear), tally/GPI connector counted as three groups sharing one D-sub 15 pin female, USB or other ports (none listed in the spec)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

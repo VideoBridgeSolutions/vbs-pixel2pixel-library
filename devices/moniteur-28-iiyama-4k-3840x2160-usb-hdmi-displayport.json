@@ -146,7 +146,7 @@
   "https://www.displaydb.com/monitor/iiyama-prolite-xub2893uhsu-b5"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : max_w (iiyama publishes only typical, standby and off power; no maximum), power_connector (inlet type not stated; an AC cable is supplied, probably IEC C13/C14 type but unconfirmed), port side front/rear (iiyama page does not say where the ports are), HDMI version (HDMI 2.0 vs 1.4 conflicting among non-manufacturer sources), DisplayPort version (1.2 only from third-party sources), USB upstream connector type (USB-B assumed), exact model/variant (B1 vs B5) since the product name given is generic",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

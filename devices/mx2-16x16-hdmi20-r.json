@@ -1,6 +1,6 @@
 {
  "id": "mx2-16x16-hdmi20-r",
- "brand": "•",
+ "brand": "LIGHTWARE",
  "model": "MX2-16x16-HDMI20-R",
  "category": "matrix",
  "dims": {
@@ -415,7 +415,7 @@
   "https://www.rcblogic.co.uk/images/product/PDFDocs/MX2HDMI20_series_QSG_v1.2_web.pdf"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (manufacturer lists 47 W only as 'no signal', not as typical; left empty), Ethernet link speed (signal set to eth1g as a placeholder; speed not stated), Front vs rear placement of USB (front per quick start guide's front-panel list) and of RS-232/LAN/HDMI/AC (rear per the rear view description); not checked against the drawings, Exact AC input current/fuse per inlet for the R model (a label shows 100-240 VAC, 2.3-1.1 A)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

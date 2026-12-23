@@ -455,7 +455,7 @@
   "https://manuals.plus/analog-way/aquilon-rs2-4k8k-multi-screen-presentation-system-manual"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (typical power consumption not published; only max 700 W), power_connector (AC inlet type not stated in datasheet/QSG; only '2 x power supply cords' mentioned), Tally/GPI-O connector type (db15 is a guess), USB connector type and exact front/rear split (sources only say 2 USB plugs, front and rear), Exact connector types of the rear panel for SDI (BNC assumed standard for SDI), Rear panel side placement of each port group (inferred from QSG, not an explicit per-port statement)\nIA — non confirmé : typ_w (no typical power consumption published; only max 700 W), power_connector (inlet type not stated in the datasheet or quick start guide; the 12-7 A rating is given but the connector is not), Tally/GPI-O connector count and exact pinout, Device sync ports: count and connector type (not in the manufacturer documents I found), USB: connector type and front/rear split (the manufacturer says 2 USB plugs, front and rear), Framelock BNC counts: 1 in + 1 loop out assumed from 'dedicated BNC with loop out'; one retailer lists 2x BNC, Rear-panel placement of each port group (the quick start guide does not give a per-connector front/rear list)",
+ "notes": "",
  "defaultCfg": {
   "cards": {
    "in": [

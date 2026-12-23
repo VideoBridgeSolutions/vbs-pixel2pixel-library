@@ -1,6 +1,6 @@
 {
  "id": "mx2-8x8-dh-4dpio-a",
- "brand": "•",
+ "brand": "LIGHTWARE",
  "model": "MX2-8x8-DH-4DPio-A",
  "category": "matrix",
  "dims": {
@@ -473,7 +473,7 @@
   "https://assets.prod.pim.lightware.com/assets/File-Downloads/Guides-and-Manuals/User-Manual/HTML/MX2_Standalone_series/UM.html"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : w_mm, h_mm, d_mm, kg, typ_w, max_w, USB port (mini USB B listed for 4DPi-A but not in 4DPio-A table), Ethernet link speed, exact C14 vs other IEC inlet type (manufacturer only says 'standard IEC'), front vs rear placement of AC inlet/control ports (assumed rear), number of PSUs (inferred 1 from non-R model name)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

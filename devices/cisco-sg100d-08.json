@@ -149,7 +149,7 @@
   "https://community.cisco.com/t5/small-business-switches/sg100d-08/td-p/2809810"
  ],
  "confidence": "partial",
- "notes": "IA — non confirmé : typ_w (no typical power consumption published), max_w (only the DC 12V/1.0A input rating is given, which implies at most 12 W, but no consumption figure), power_connector (the adapter plug type is not specified; dcbarrel is an assumption), port side (front/rear not specified in the sources, so left blank), rack field (the unit is a desktop device, not rack-mount; 'half' is a placeholder and should be ignored, u=0), MAC-table size and jumbo-frame support come from reseller pages, not the Cisco datasheet",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

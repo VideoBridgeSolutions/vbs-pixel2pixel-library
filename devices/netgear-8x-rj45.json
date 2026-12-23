@@ -121,7 +121,7 @@
   "https://www.netgear.com/business/wired/switches/fully-managed/gsm4210px/"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (NETGEAR gives with-PoE, without-PoE 18.14W and standby 9.51W figures but no 'typical' value), power_connector (external adapter; the inlet type for the adapter and its cord is not specified), rack (desktop/wall mount only, no rack-mount ears confirmed by NETGEAR), DC input side/placement, exact model intended by the user (GSM4210PX assumed)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

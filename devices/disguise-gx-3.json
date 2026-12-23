@@ -820,7 +820,7 @@
   "https://www.disguise.one/media/8463/spec_sheet_gx3.pdf"
  ],
  "confidence": "verified",
- "notes": "Network connector types not stated. 2025 sheet: 440x176x595 mm, 17.7 kg; older sheet: 445x178x593 mm, 14.4 kg (2025 values used). Peak 700 W; typical/PSU count not stated. Toslink ADAT/S-PDIF and headphone not modelled.",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

@@ -195,7 +195,7 @@
   "https://community.cisco.com/t5/small-business-switches/sg-100-16-sr2016t-power-and-heat/td-p/1608271"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (typical power consumption not published), max_w (only a community-forum figure of 15.6 W @110V / 15.9 W @220V; not in official datasheet), power_connector (datasheet says only 'internal, universal' 100-240 VAC; inlet type not stated), rack (compact 279.4 mm-wide rack-mount; does not match a full 19-in or half-rack option, so not set), port side front/rear (datasheet doesn't state it; assumed front), u (1U from 44.5 mm height and reseller listing; datasheet doesn't state 'U')",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

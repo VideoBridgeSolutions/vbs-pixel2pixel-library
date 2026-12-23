@@ -114,7 +114,7 @@
   "https://www.ldlc.com/en/product/PB00726514.html"
  ],
  "confidence": "partial",
- "notes": "IA — non confirmé : exact model (generic name matches BE43A-H/C-H/D-H/F-H), power inlet connector type (IEC/other not stated in sources), connector side (front/rear) for all ports, HDMI version / signal, Ethernet speed, RF F-type, CI+ and optical audio out (EU variant only, no matching connector enum), size/weight/power differ slightly between India official page and EU variant, number of power supplies (1 internal inferred from 'internal power supply' brochure)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

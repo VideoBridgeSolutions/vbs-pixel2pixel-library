@@ -408,7 +408,7 @@
   "https://www.av-iq.com/avcat/ctl1642/index.cfm?manufacturer=av-stumpfl&product=px4-4-g2"
  ],
  "confidence": "verified",
- "notes": "Art. PX4-0-G2 / PX4-2-G2 / PX4-4-G2. Peak 1200 W (Dual) / 1600 W (Quad). Rack U derived from 176 mm height; max with handles 481x578 mm. PSU count/connector not stated.\nIA — non confirmé : power_connector (manual only says 'IEC power inlet' for two separate AC sources; C14 vs C20 not stated), psu count: 2 inferred from redundant hot-plug PSU plus IEC inlet from two separate AC sources; exact count not stated as a number, typ_w: 'average with high load' (850 W Dual / 950 W Quad) used as typical; manufacturer gives no true 'typical' figure, max_w: peak 1200 W is Dual; Quad is 1600 W, LAN and IPMI connector type (RJ45 assumed from 10GbE copper description), Video output connector size (full DP vs mini-DP) for Gen2, Audio input exact type/count (XLR vs 6.35 jack) and whether timecode and audio input are the same ports, IPMI port speed, Number and exact location of front/rear option slots and which optional cards (SDI/HDMI/genlock) are fitted by default, Dimension choice: max product size 481x578x176 mm used; case size is 437x533x176 mm",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

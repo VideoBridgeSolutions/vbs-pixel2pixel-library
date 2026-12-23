@@ -353,7 +353,7 @@
   "https://lightware.com/gvn-hdmi-rx110ap"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (only '<10 W typical' stated for the non-DNT model, so not set), max_w (12 W is my reading of an ambiguous manual table; 11 W is listed for the non-DNT), kg (714 g in datasheet vs 694 g in user manual), d_mm/w_mm/h_mm (taken from the non-DNT product brief, not a DNT-specific sheet), power_connector (12 V DC inlet type not stated), rack (not a rack unit; a shelf-compatible size was not stated), side (front/rear per port not set; manual rear-view images are not readable as text), USB port direction (assumed host-side outputs), analog audio direction (older manual says output only; datasheet says selectable)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

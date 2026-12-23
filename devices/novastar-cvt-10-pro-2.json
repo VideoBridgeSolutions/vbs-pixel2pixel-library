@@ -222,7 +222,7 @@
   "https://www.chauvetprofessional.com/products/novastar-cvt-10-pro/"
  ],
  "confidence": "partial",
- "notes": "IA — non confirmé : max_w (NovaStar gives only 22 W rated consumption; the 150 W on reseller sheets conflicts and is not manufacturer data), typ_w (22 W is the 'rated power consumption'; no separate typical figure is published), rack units (2U comes from the Chauvet listing and the 88.1 mm height; NovaStar's PDF text does not state U; an Ecco reseller listing says 1U), optical connector (NovaStar says LC on the module; Chauvet's version lists opticalCON DUO as the outer connector), Ethernet connector type (etherCON per Chauvet; NovaStar text only says Gigabit Ethernet ports), PowerCON variant (NovaStar says only 'PowerCON'; no distinction between True1 and standard), front/rear panel placement (all connectors assumed on the rear; no front-panel connectors confirmed), power supply count (single AC input assumed; the datasheet does not state it explicitly)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

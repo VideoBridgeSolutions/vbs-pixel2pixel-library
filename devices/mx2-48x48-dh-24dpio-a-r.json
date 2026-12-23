@@ -1,6 +1,6 @@
 {
  "id": "mx2-48x48-dh-24dpio-a-r",
- "brand": "•",
+ "brand": "LIGHTWARE",
  "model": "MX2-48x48-DH-24DPio-A-R",
  "category": "matrix",
  "dims": {
@@ -1292,7 +1292,7 @@
   "https://archive.lightware.com/pub/media/lightware/filedownloader/file/Catalogue/Live_Events_press_web_compressed.pdf"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : w_mm, h_mm, d_mm, kg, typ_w, max_w, port side (front/rear) for each connector group, audio connector type (Phoenix 5-pole assumed from the 24x24 sibling), exact audio port split (H/D), Ethernet speed, USB mini-B (no matching enum value; set to usb-b)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

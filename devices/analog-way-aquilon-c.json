@@ -525,7 +525,7 @@
   "https://catalogue.lang-ag.com/files/22184/16101.pdf"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (no typical power consumption published; only max 1010 W), Inlet connector IEC C13 comes from a reseller listing (Lang AG), not the manufacturer datasheet, Exact per-card port lists (inputs and outputs) were not itemised as fixed ports because they depend on the cards installed, Device Sync connector type and count, Tally/GPI-O connector type (MCO 5-pin) and count, USB connector type (USB-A assumed), Dimensions: two datasheet versions differ (with or without rack ears), Image processing card slot count/layout\nIA — non confirmé : typ_w (typical power consumption not published), power inlet connector (IEC C13 comes from reseller listing, not the manufacturer datasheet), Multiviewer output connector type, Frame Lock connector type (BNC assumed), Device Sync connector type and count, Tally/GPI-O connector type and count, USB connector type (USB-A assumed), exact max power (1050 W vs 1010 W depending on datasheet revision), weight (37.3 kg datasheet vs 39 kg reseller), Dimensions with/without rack ears differ between datasheet revisions, Exact SFP+ card model name/count per card and the 7 card models",
+ "notes": "",
  "defaultCfg": {
   "cards": {
    "slot-1": [

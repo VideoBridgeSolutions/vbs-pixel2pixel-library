@@ -155,7 +155,7 @@
   "https://pondesk.com/product/netgear-xs508m-10g-ethernet-unmanaged-switch-swho-309"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : u (rack units): not stated. Height is 43.2 mm, but the unit is 328 mm wide, so it isn't a full 19-inch unit. Rack-mount kit details were not confirmed., rack (19/half/third): not confirmed, typ_w: 21.31 W comes only from third-party listings, not the NETGEAR page, psu count and power inlet connector: the DC barrel jack comes from third-party listings. NETGEAR's page does not state whether the adapter is external, and the rear inlet type is unconfirmed., port side (front/rear): not stated in the sources, front is assumed, SFP+ combo port: the sources do not say whether the SFP+ and copper sides can be used at the same time",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

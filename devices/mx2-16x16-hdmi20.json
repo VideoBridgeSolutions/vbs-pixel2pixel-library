@@ -1,6 +1,6 @@
 {
  "id": "mx2-16x16-hdmi20",
- "brand": "•",
+ "brand": "LIGHTWARE",
  "model": "MX2-16x16-HDMI20",
  "category": "matrix",
  "dims": {
@@ -393,7 +393,7 @@
   "https://penguinmediasolutions.com/sales/lightware/matrices-switchers/mx2-16x16-hdmi20"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : kg (8.54 kg is listed for the -R variant; no separate weight found for the non-R unit), typ_w (manual gives 'no signal' 47 W and 'max signal' 83 W; no separate 'typical' figure), power_connector (datasheet says only 'IEC standard, 110/220V'; C14 is inferred as the usual IEC inlet), psu (1 on standard build; 2 only on the optional redundant build/-R model), LAN link speed (signal set to eth1g as an assumption; not stated), USB connector enum (mini-USB B mapped to usb-b), Exact HDMI/port positions and any port not listed in the datasheet, Dimensions of the non-R unit (manual lists the shared 16x16 family size; Lightware's website lists only '3RU')",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

@@ -293,7 +293,7 @@
   "https://panavidgear.com/products/brompton-tessera-xd-data-distribution-unit"
  ],
  "confidence": "verified",
- "notes": "Brompton datasheet Mar 2026 (now listed as legacy, XD-T is successor). 10G in on copper (etherCON Cat6A 60 m) or fibre (opticalCON DUO, 1310 nm SM, 2 km). Thru daisy-chains up to 5 more XDs with shared bandwidth, auto-switching copper/fibre; listed as two connectors (assumed). 10 x 1G outputs, 525K px each. Power W not stated (100-240 V, 0.4-0.2 A); TRUE1 in+thru, 16 A max. Management connector type not stated. Truss clamp mountable.\nIA — non confirmé : typ_w (not published), max_w (not published; only 0.4-0.2A at 100-240V given), Management Ethernet connector type (RJ45 vs etherCON) and speed, Exact split of 10G thru ports (copper and fibre thru counts assumed 1 each), w_mm is unboxed body width per datasheet (likely without rack ears)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

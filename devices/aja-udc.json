@@ -159,7 +159,7 @@
   "https://www.aja.com/pdf/support/manuals_conv/AJA_manual_UDC.pdf"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (AJA publishes only one power figure, 7.0 W; 3 W appears in older revisions), power inlet connector type (DC jack on the external DWP-U-R1 supply; barrel/locking type not confirmed), Ref In connector type (BNC assumed), USB connector type (not confirmed), front/rear placement of each port (not stated in the retrieved text), u/rack (desktop unit; set to 0)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

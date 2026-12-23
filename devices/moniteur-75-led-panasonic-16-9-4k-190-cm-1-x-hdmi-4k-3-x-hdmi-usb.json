@@ -288,7 +288,7 @@
   "https://www.bhphotovideo.com/c/product/1602518-REG/panasonic_th_75bq1w_bq1w_series_75_class.html"
  ],
  "confidence": "partial",
- "notes": "IA — non confirmé : Exact model identification (assumed TH-75BQ1W from the retailer title), Power inlet connector type (not stated in the datasheet), Number of power supplies (not stated; 1 assumed), DisplayPort version (datasheet says only HDCP 2.2), Speaker-out connector type, HDMI version (HDMI 2.0 assumed from 4K60 and HDCP 2.2), Typical power is the 'on-mode average' figure. It was taken from the B&H and kvm-switches-online listings (Panasonic's figures), not from the PDF itself.",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

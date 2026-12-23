@@ -148,7 +148,7 @@
   "https://business.currys.co.uk/catalogue/tv-entertainment/digital-signage-displays/samsung-qh65h-qhh-series-65-class-64-5-viewable-led-backlit-lcd-display-4k/P254447P"
  ],
  "confidence": "partial",
- "notes": "IA — non confirmé : power_connector (AC inlet type not stated in any source found), port side (front/rear) for every port group — not stated, USB connector type (type A assumed), RS232C physical connector type, RJ45 speed/signal, Wi-Fi/Bluetooth standard versions (embedded wireless not listed as a port), exact model: request did not name a reference, QH65H assumed, Samsung's own PDF datasheet not directly opened; dimensions come from third-party pages quoting Samsung data (1444.1 x 820.9 x 44.0 mm, 23.9 kg)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

@@ -1,6 +1,6 @@
 {
  "id": "camera-full-hd-hxc100-hd",
- "brand": "caméra",
+ "brand": "SONY",
  "model": "Full HD HXC100 HD",
  "category": "camera",
  "dims": {
@@ -175,7 +175,7 @@
   "https://manualmachine.com/sony/hxc100/4658135-service-manual/"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : w_mm/h_mm/d_mm (Sony datasheet text found did not list dimensions; only a rental site gave 36.3 x 26.3 x 13.6 cm for the camera head), typ_w (not stated), max_w (only 180 V DC 1.0 A and 12 V DC 7 A max ratings given; one retailer quotes ~40 W, not confirmed by Sony; no wattage figure set), psu (camera has no internal AC PSU; powered via triax/DC), power_connector (DC input is XLR 4-pin, not available in enum), port side (front/rear) for each connector, signal type for HD/SD-SDI (1.485 Gbps, no matching enum), signal for Triax, Remote, Tracker, Lens, VF, Return Ctrl (proprietary), Mic 1 / Audio CH1-CH2 exact panel locations\nIA — non confirmé : w_mm, h_mm, d_mm (Sony datasheet gives no dimensions; only a third-party listing of 363 x 263 x 136 mm), typ_w (not specified), max_w (Sony specifies only 180 V DC 1.0 A max via triax or 12 V DC 7 A max, not a wattage; not converted), psu (no internal AC supply; powered via triax from the CCU or the DC IN, so a count is not defined), triax CCU connector, 6-pin return control, 4-pin DC OUT, 10-pin tracker, 8-pin remote, 12-pin lens and 20-pin viewfinder not listed in ports (no matching connector type in the schema), Test Out signal type, Front/rear panel side of Intercom and Earphone connectors, SDI signal enum (HD-SDI 1.485G does not match sdi3g exactly)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

@@ -329,7 +329,7 @@
   "https://www.avc-group.com/assets/products/Lightware/pdf-manuals/lightware-um-gvn_series.pdf"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : rack (not rack-mount; shelf only), front/rear placement of each connector (side not set), exact USB-A port speed split (2x USB1.1 + 2x USB2.0 vs 4x USB2.0 between manual versions), weight (694 g vs 714 g between documents), PoE standard on RX (802.3at vs 802.3af in different docs), whether RX has separate 10/100/1000 control RJ45 (not confirmed; likely MMU only), typical power given as '<10 W' (10 used)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

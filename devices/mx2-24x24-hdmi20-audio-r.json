@@ -1,6 +1,6 @@
 {
  "id": "mx2-24x24-hdmi20-audio-r",
- "brand": "•",
+ "brand": "LIGHTWARE",
  "model": "MX2-24x24-HDMI20-Audio-R",
  "category": "matrix",
  "dims": {
@@ -730,7 +730,7 @@
   "https://avitdirect.co.uk/products/lightware-mx2-24x24-hdmi20"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (manual gives 53 W no-signal, not a 'typical' figure; left blank), max_w 108 W is from the MX2-24x24-HDMI20 family row, not confirmed specifically for the -Audio-R, USB Mini-B port location (front vs rear) - the manual mentions a front-panel USB connector, but I could not confirm it from the rear/front drawings, Ethernet speed (10/100 only from a retailer listing; signal left unset), Exact audio port numbering/start index",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

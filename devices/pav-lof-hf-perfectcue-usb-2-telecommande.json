@@ -140,7 +140,7 @@
   "https://dsan.fr/fr/accueil/67-perfectcue-mini-standard-kit.html"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : weight (DSAN only gives 6 lb / ~2.7 kg for the whole kit with case, not the unit), typical power consumption (W), max power consumption (W), exact power inlet connector type (a barrel jack per B&H; not in the connector list), number of PSUs (1 external 12 V AC wall adapter supplied; internal PSU count not stated), dimension orientation (W/D/H assumed from L x W x H); B&H lists 145 x 28 x 76 mm, front vs rear placement of each connector, XLR pin count and serial signal standard (RS-232/RS-422 not stated), headphone jack size (3.5 mm vs 6.35 mm), USB connector type on the unit (inferred as USB-B), rack mounting (not a rack unit; u set to 0)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

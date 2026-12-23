@@ -191,7 +191,7 @@
   "https://www.analogway.com/products/dph104"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (typical power consumption not published; only max 30 W), power_connector (AC inlet type not stated; a power cord is supplied and the unit has a fuse cartridge), psu (1 is inferred from the single 100-240 VAC supply; not stated explicitly), port side (front/rear) for DisplayPort, HDMI and USB not stated in the text sources, so left unset, USB connector type (not stated; usb-b is a guess), USB port count and direction (the guide only says it connects to a computer for firmware update)\nIA — non confirmé : typ_w (typical power consumption not published; only max 30 W), power_connector (AC inlet type not stated in the text I found; a power cord is supplied), USB firmware-update port (connector type and front/rear location not stated, so not listed in ports), Front/rear side of the DisplayPort input and HDMI outputs (assumed rear, not confirmed), Whether the front panel has any other connectors (only LEDs and the power button are mentioned)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

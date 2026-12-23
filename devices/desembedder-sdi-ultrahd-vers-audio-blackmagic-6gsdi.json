@@ -1,6 +1,6 @@
 {
  "id": "desembedder-sdi-ultrahd-vers-audio-blackmagic-6gsdi",
- "brand": "Desembedder",
+ "brand": "BLACKMAGIC DESIGN",
  "model": "SDI UltraHD vers Audio BlackMagic 6GSDI",
  "category": "converter",
  "dims": {
@@ -144,7 +144,7 @@
   "https://7bd.com/television/blackmagic-design-mini-converter-sdi-to-audio-4k.html"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : max_w (no maximum power figure published), typ_w (5.52 W is the manufacturer's single 'Power Consumption' figure; not labelled typical or max, and some retailers list 8.4 W or 4.5 W), w_mm/h_mm/d_mm and kg (from retailers; Blackmagic's page text did not show the values; the width/depth axes are listed inconsistently across retailers), power_connector (external 12V DC barrel jack, not in the connector list, so left empty), port sides front/rear (not stated), USB connector type (mini-USB presumed, not confirmed), rack (not rack-mounted; optional rack shelf only)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

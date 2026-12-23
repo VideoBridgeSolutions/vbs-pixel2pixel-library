@@ -1,6 +1,6 @@
 {
  "id": "blackmagic-teranex-mini-sdi-to-audio-12g",
- "brand": "blackmagic",
+ "brand": "BLACKMAGIC DESIGN",
  "model": "teranex mini SDI to Audio 12G",
  "category": "converter",
  "dims": {
@@ -243,7 +243,7 @@
   "https://sixstarpsl.com/products/teranex-mini-sdi-to-audio-12g"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (only a single power consumption figure is published: 15 W; some listings say 16 W), max_w (15 W used as the single published figure), exact count/connector type of XLR outputs (2 inferred), Ethernet speed, USB connector type, RCA and TOSLINK connectors not representable in the connector enum (described in notes), front-panel ports (none found), official Blackmagic datasheet page was not directly retrieved; data came from retailer pages copying the manufacturer specs. Dimensions (44 x 140 x 170 mm) are from a listing for the sibling Audio to SDI 12G and match the 14 x 4.6 x 17 cm listed for this model.",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

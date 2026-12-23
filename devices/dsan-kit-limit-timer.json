@@ -75,7 +75,7 @@
   "https://vauxmediagroup.com/product/dsan-limitimer/"
  ],
  "confidence": "partial",
- "notes": "IA — non confirmé : typ_w, max_w, power_connector (12 V DC external adapter; jack type not stated), psu count (one external 12 V supply per timer, inferred), dimension axis assignment (w/h/d), port side (front/rear), port direction for Cat5 jacks, signal type for Cat5 and XLR jacks, XLR pin count (3-pin assumed), exact kit total weight, rack (not rack-mounted)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

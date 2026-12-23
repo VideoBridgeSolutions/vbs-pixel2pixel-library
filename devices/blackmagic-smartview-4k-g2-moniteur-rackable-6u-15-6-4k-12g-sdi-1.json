@@ -1,6 +1,6 @@
 {
  "id": "blackmagic-smartview-4k-g2-moniteur-rackable-6u-15-6-4k-12g-sdi-1",
- "brand": "blackmagic",
+ "brand": "BLACKMAGIC DESIGN",
  "model": "SMARTVIEW/4K-G2 Moniteur rackable 6U 15.6” 4K 12G-SDI 1",
  "category": "monitor",
  "dims": {
@@ -199,7 +199,7 @@
   "https://proland.ru/upload/iblock/ceb/56z6nordbyawih3m2v08yc26tbk4eu5v.pdf"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : max_w (Blackmagic only gives 24 W; a reseller sheet says <25 W, so no separate max is listed), w_mm/h_mm/d_mm (from third-party spec aggregators; not read from the Blackmagic PDF; a retailer gives 482.1 x 265.9 x 69.6 mm), kg (3.6 kg from retailers, not confirmed in the Blackmagic PDF), AC inlet connector exact type (manufacturer says 'IEC'; C14 assumed as the standard), USB connector type (manual only says USB port; G3 uses USB-C, G2 type not confirmed), DC input jack type (12V DC jack; size not confirmed), front-panel ports (none documented; front has control buttons only)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

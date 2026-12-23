@@ -1,6 +1,6 @@
 {
  "id": "mx2-24x24-hdmi20",
- "brand": "•",
+ "brand": "LIGHTWARE",
  "model": "MX2-24x24-HDMI20",
  "category": "matrix",
  "dims": {
@@ -532,7 +532,7 @@
   "https://www.cpl.tech/wp-content/uploads/2021/07/MX2-8X8-HDMI20-User-Guide.pdf"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : Inlet connector exact type (manufacturer says only 'IEC standard'; C14 is inferred), Ethernet speed (10/100 vs 1G; manufacturer lists only RJ45), Panel side of the USB mini-B port (rear assumed), Front-panel connectors (only LCD, push buttons and rotary switch are listed; no connectors confirmed)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

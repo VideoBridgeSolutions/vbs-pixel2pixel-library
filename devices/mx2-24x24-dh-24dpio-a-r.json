@@ -1,6 +1,6 @@
 {
  "id": "mx2-24x24-dh-24dpio-a-r",
- "brand": "•",
+ "brand": "LIGHTWARE",
  "model": "MX2-24x24-DH-24DPio-A-R",
  "category": "matrix",
  "dims": {
@@ -811,7 +811,7 @@
   "https://penguinmediasolutions.com/sales/lightware/matrices-switchers/mx2-24x24-dh-24dpio-a-r"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : kg (weight not found for this model; only the HDMI-only MX2-24x24 models are listed, at 8.54-10.09 kg), typ_w (not published for this model), max_w (not published for this model; the 53 W / 108 W figures are for the MX2-24x24-HDMI20, not this DP model), Ethernet speed/signal type, front USB connector type (Mini USB B comes from a reseller listing, not the Lightware page), exact front/rear port positions (taken from text descriptions; the port diagram images were not readable)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

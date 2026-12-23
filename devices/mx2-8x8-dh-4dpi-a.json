@@ -1,6 +1,6 @@
 {
  "id": "mx2-8x8-dh-4dpi-a",
- "brand": "•",
+ "brand": "LIGHTWARE",
  "model": "MX2-8x8-DH-4DPi-A",
  "category": "matrix",
  "dims": {
@@ -342,7 +342,7 @@
   "https://manuals.plus/m/7c5d3615b6b74b6a2e69f8966694859ec1b0cf8f0ebac328c7313223406a349b"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : kg (weight: manufacturer gives 3210-3250 g only for the MX2-8x8-HDMI20 siblings, not for the DH-4DPi-A, so left blank), typ_w (no typical figure published for this model), max_w (75 W is published only for the MX2-8x8-HDMI20-Audio/-L siblings, so not applied), power_connector (the datasheet says only 'IEC standard, 110/220V'; C14 is assumed), psu count (inferred from 'built-in PSU'; no redundant PSU mentioned), audio output connector type and pole count (the product page does not list it for this model; 5-pole Phoenix is used on sibling models), Ethernet connector (RJ45 vs. etherCon) and speed, USB port side (front vs. rear), dimensions (taken from the user manual's statement that this model is the same size as the MX2-8x8-HDMI20-L/-CA, not a DH-specific table)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

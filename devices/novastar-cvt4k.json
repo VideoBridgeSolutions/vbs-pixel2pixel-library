@@ -333,7 +333,7 @@
   "https://oss.novastar.tech/uploads/2023/12/CVT4K-M-Fiber-Converter-Specifications-V1.0.4.pdf"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : u (rack units): the datasheet gives only 96.0 mm height and a 482.6 mm width, with no U value. 2U is inferred., max_w: NovaStar gives only a 'rated power consumption' (21 W in V1.0.6, 10 W in older versions) and no maximum figure. typ_w uses the rated value., Inlet type of the '3-pin power socket': likely IEC C14, but the datasheet does not say., PowerCON variant (A/blue or True1) is not stated., Optical port signal: the sheet describes 10G optical transport of Ethernet data. 'fiber-video' is only the closest available enum value., Depth: the NovaStar PDFs say 377.0 mm. Some resellers list 386 mm and 500 mm, which probably include handles and connectors., Dimensions in the sheet's drawing include no separate figure for rack ears or handles.",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

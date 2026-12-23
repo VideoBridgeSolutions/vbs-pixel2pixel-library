@@ -147,7 +147,7 @@
   "https://media.startech24.com/startech-media/datasheets/636cf668-a41a-4108-970c-05bed33b90d4.pdf"
  ],
  "confidence": "partial",
- "notes": "IA — non confirmé : max_w (Samsung only publishes an on-mode figure of 55 W, not labelled typical or max; typ_w assumes it is typical), power_connector (inlet type not stated in the datasheets; a power cable is supplied), psu (count not stated; 1 assumed as a single internal AC100-240 V supply), port locations: rear/front/side not specified in the sources, HDMI version (user title says 2.0; Samsung specs say 1.4 with HDCP 2.2), RS-232C connector type on the display (adapter supplied), IR In connector type, LAN speed, rack (not rack-mounted)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

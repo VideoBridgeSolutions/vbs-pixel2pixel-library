@@ -1,6 +1,6 @@
 {
  "id": "mx2-16x16-hdmi20-audio",
- "brand": "•",
+ "brand": "LIGHTWARE",
  "model": "MX2-16x16-HDMI20-Audio",
  "category": "matrix",
  "dims": {
@@ -524,7 +524,7 @@
   "https://assets.prod.pim.lightware.com/assets/File-Downloads/Guides-and-Manuals/Quick-Start-Guide/MX2-HDMI20_series_QSG.pdf"
  ],
  "confidence": "partial",
- "notes": "IA — non confirmé : kg (weight): manual lists 8540 g only for the MX2-16x16-HDMI20-R, not explicitly for the -Audio model, so left blank, typ_w / max_w: 47 W (no signal) / 83 W (max signal) are listed under MX2-16x16-HDMI20 in the manual, not explicitly for the -Audio model; 'typical' is really the no-signal figure, power_connector: datasheet says only 'IEC standard'; C14 inlet is assumed from that, psu count: 1 for the standard build (a second PSU is an optional redundancy build), USB port side: front vs rear not confirmed (release notes mention front-panel USB support; datasheet lists one Mini USB B), Ethernet speed: datasheet says RJ45 only, so the 1G signal is assumed, Exact rear/front placement of the 4 independent audio outputs not confirmed (assumed rear)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

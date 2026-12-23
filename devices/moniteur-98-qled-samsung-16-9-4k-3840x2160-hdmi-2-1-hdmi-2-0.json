@@ -210,7 +210,7 @@
   "https://manuals.plus/m/6547fde1a8fcda8f5aa7842bced09582bbe943feaad7b4d4562cb635ba2def3a"
  ],
  "confidence": "partial",
- "notes": "IA — non confirmé : Exact model (no 98-inch Samsung QLED with HDMI 2.1 found; sheet filled with QM98C, which is LCD with HDMI 2.0), typ_w (197 W is from a third-party copy of the Samsung leaflet, not read directly from Samsung's page), number of power supplies (psu), power inlet connector (power_connector), port side (front/rear) for all ports, RS232 and IR connector types (jack35 assumed), LAN speed, Wi-Fi/Bluetooth version, USB version (2.0 from retailers), rack (not applicable, wall-mount display)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

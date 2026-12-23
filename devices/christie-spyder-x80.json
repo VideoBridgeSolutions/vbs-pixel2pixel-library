@@ -1479,7 +1479,7 @@
   "https://www.bhphotovideo.com/c/product/1684175-REG/christie_120_093103_01_spyder_x80_4k_image.html"
  ],
  "confidence": "partial",
- "notes": "Ports = fully loaded (6 input modules = 24 inputs, 4 output cards = 16 outputs); each input/output exposes DP 1.2, HDMI 2.0 and 12G-SDI connectors (whether only one is active per channel not stated). Multiviewer is assigned on outputs (no dedicated MVR port). Control card also has PCIe link IN/OUT (not modelled). RS-232 in/out connector type not stated. Front USB type assumed A. 1680 W max fully loaded; 4 AC inlets (2 used + 2 redundant), inlet type not stated.\nIA — non confirmé : typ_w (manual lists '75 watts' alongside input voltage; not clearly typical consumption), power_connector (AC inlet type not specified), psu (4 AC receptacles confirmed; exact number of PSU modules inferred), kg (35.75 kg in install manual vs 36.17 kg fully loaded in brochure/resellers), Ethernet port count (not stated by Christie), Front USB connector type, PCI Express In/Out connector type",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

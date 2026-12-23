@@ -209,7 +209,7 @@
   "https://www.ldlc.com/en/product/PB00593922.html"
  ],
  "confidence": "partial",
- "notes": "IA — non confirmé : typ_w (Samsung publishes only On-mode 330 W and Sleep 0.5 W; no typical value), max_w (330 W is the On-mode figure, not explicitly a maximum), power_connector (IEC C14 is an assumption; inlet type not stated in datasheet), psu count (1 assumed; internal single PSU not explicitly stated), port side (front/rear) not stated, RS232 / IR / audio-out physical connector types (3.5mm jack assumed), LAN speed and Wi-Fi generation, USB ports direction/function",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

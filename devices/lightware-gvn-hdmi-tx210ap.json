@@ -353,7 +353,7 @@
   "https://www.avc-group.com/assets/products/Lightware/pdf-manuals/lightware-um-gvn_series.pdf"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (the brief only gives '<10 W' / '~10 W', no typical figure), max_w (11 W comes from the spec table on the -DNT variant page, not the plain TX210AP brief), kg (692 g in the current manual vs 712 g in an older spec table), h_mm (25 mm in the brief vs 26 mm in the spec table), port side (front/rear) for every port: the manuals have front/rear drawings, but the text I found doesn't say which connector is on which side, so I left it blank, exact PSU inlet connector model (the manual only says 'locking DC 12V connector'), rack (the unit is not rack-mount; it only fits the optional Lightware rack shelf), USB-A (the spec table lists USB-A and USB-B receptacles, but the manual describes the TX210AP as having only one USB-B)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

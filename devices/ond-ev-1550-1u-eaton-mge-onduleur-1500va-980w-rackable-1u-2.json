@@ -219,7 +219,7 @@
   "https://www.topachat.com/pages/detail2_cat_est_peripheriques_puis_rubrique_est_w_ond_puis_ref_est_in10065317.html"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (Eaton publishes no typical power consumption; not invented), max_w is the 1100 W output rating, not an input consumption; the '980W' in the listing could not be confirmed, exact product match: 'OND-EV-1550-1U' assumed to be Eaton Evolution 1550 Rack 1U (68458); 1500VA/980W in the title conflicts with datasheet 1550VA/1100W, USB connector type (assumed USB-B) and RS232 connector type (assumed DB9), front-panel ports (none documented; front has only controls/LCD/button), number of power supplies (single AC input assumed = 1), weight: Eaton lists 20 kg; another source (MGE manual) also 20 kg; the Eaton PDF brochure lists 44.1 lb",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

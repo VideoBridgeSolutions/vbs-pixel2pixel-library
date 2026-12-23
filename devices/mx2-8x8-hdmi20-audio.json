@@ -1,6 +1,6 @@
 {
  "id": "mx2-8x8-hdmi20-audio",
- "brand": "•",
+ "brand": "LIGHTWARE",
  "model": "MX2-8x8-HDMI20-Audio",
  "category": "matrix",
  "dims": {
@@ -425,7 +425,7 @@
   "https://www.lightware.com/en/products/matrix-switchers/mx2-8x8-hdmi20-audio"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (no typical figure published; only 10 W no-signal and 75 W max), USB mini-B panel side (front or rear) not confirmed, Ethernet speed (1G vs 10/100) not confirmed for this model, Depth conflict: user manual says 177.5 mm, Lightware web page says 277.5 mm (the web page appears to copy -L data; 297 mm incl. jog dial/inlet is for the -L), Weight conflict: manual 3210 g vs web page 3250 g (-L value), Front panel connectors (none listed in datasheet)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

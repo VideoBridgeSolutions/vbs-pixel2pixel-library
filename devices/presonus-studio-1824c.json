@@ -494,7 +494,7 @@
   "https://equipboard.com/items/presonus-studio-1824c"
  ],
  "confidence": "partial",
- "notes": "IA — non confirmé : typ_w, max_w, power_connector (inlet connector type on the unit not confirmed), PSU details: external adapter, 12V DC output from non-manufacturer source only, front/rear placement of combo inputs 1-2 (front) not explicitly confirmed in extracted text, S/PDIF connector type (RCA assumed from common practice, not confirmed), ADAT/S/PDIF signal type (no ADAT enum available)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

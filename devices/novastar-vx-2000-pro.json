@@ -724,7 +724,7 @@
   "https://manuals.plus/m/1dfc8f52ffa10b0034c46fb9bc7f1eeb19fcd87920692b76f2dc7981ea576336"
  ],
  "confidence": "partial",
- "notes": "IA — non confirmé : max_w (datasheet gives only rated consumption 83 W, no separate typical/max), u (2U inferred from 94.6 mm height and 482.6 mm width; datasheet does not state rack units), psu (number of power supplies not stated), power_connector (inlet type not stated; datasheet says only 100-240V~ 50/60Hz 2.5-1.0A; accessory list mentions a power cord), depth (493.0 mm in latest revisions vs 409.0 mm in an older revision), connector types: SDI/Genlock BNC, 3D, Light Sensor, RS232 (Phoenix), front USB (Type-B) and U-DISK (Type-A) are assumed/not explicitly stated, panel side of audio in/out, HDMI monitor out and 3D/Light sensor (assumed rear), rear panel USB port presence (one source mentions USB 2.0 on rear; official datasheet text lists USB on front panel)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

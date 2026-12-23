@@ -221,7 +221,7 @@
   "https://support.roland.com/hc/en-us/articles/13823341869083-V-160HD-Tally-GPIO-Connector-Specifications"
  ],
  "confidence": "partial",
- "notes": "Desktop switcher, rack-mount angles included (U not stated; 103 mm height). HDMI version not stated (1080p device, mapped hdmi14). Any output (HDMI/SDI/USB) can carry multiview (3 types). Reference = single BNC IN/THRU. LAN is 100BASE-TX (mapped eth1g). Tally/GPIO is DB-25F (16 tally/GPO + 8 GPI) - no connector id, null. Audio In 1-2 combo XLR/TRS w/ phantom; RCA in, XLR/RCA out, phones and CTL/EXP jack not modelled. External AC adaptor (55 W, 2.5 A). Panel side assumed rear.\nIA — non confirmé : u (4U inferred from 177.8 mm bracket height in Roland dimension guide), typ_w (Roland gives a single 55 W figure, not stated as typical or maximum), power_connector (DC barrel jack from external AC adaptor; not in enum), AC adaptor output voltage/current (24 V from a third-party source only, not used), HDMI version of inputs/outputs (not stated; hdmi14 assumed for 1080p), RCA connectors for AUDIO IN 3/4 and AUDIO OUT RCA (no enum value), LAN speed (100BASE-TX mapped to eth1g)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

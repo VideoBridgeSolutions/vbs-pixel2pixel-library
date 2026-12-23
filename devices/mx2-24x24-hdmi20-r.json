@@ -1,6 +1,6 @@
 {
  "id": "mx2-24x24-hdmi20-r",
- "brand": "•",
+ "brand": "LIGHTWARE",
  "model": "MX2-24x24-HDMI20-R",
  "category": "matrix",
  "dims": {
@@ -528,7 +528,7 @@
   "https://shop.diginet.pro/en-us/lightware-mx2-24x24-hdmi20-r-5-24-input-and-24-out-092611"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : Weight, width, height and depth: only found on a manual aggregator (manua.ls) and a reseller (diginet), both consistent. They are not in the Lightware datasheet, and it is unclear whether depth includes connectors or rack ears., Typical power: Lightware lists 53 W as no-signal consumption for the 24x24-HDMI20, and aggregators call it typical. The R variant has no separate figure., Ethernet speed: the manual says 10/100Base-T, so the eth1g signal tag is an approximation. The manual's connector note (RJ45 on -R models, etherCON on others) conflicts with Lightware's product page, which lists Ethercon for the -R. I followed the product page., Physical location of the USB mini-B, RS-232 and Ethernet ports (rear assumed). The manual only says the front USB port is not supported., Power inlet signal: tagged ac230, but the unit accepts 100-240 V, 50-60 Hz., Front-panel connectors: none found. Only the LCD, buttons and rotary control are documented.",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

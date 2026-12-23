@@ -464,7 +464,7 @@
   "https://manualzz.com/doc/55682190/analog-way-aquilon-c--aquilon-rs1--aquilon-rs2-user-manual"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (typical power consumption not published; only max 540 W), power_connector (inlet type not stated in the datasheet text I could access), Ethernet control port count, USB connector type (USB-A assumed), GPIO MCO 5-pin connector family mapped to phoenix (assumed), Front panel display and controls not detailed, Exact rear-panel layout not verified, Dimensions with handles differ between datasheet revisions (177 mm vs 221.2 mm height)\nIA — non confirmé : typ_w (typical power consumption not published; only max 540 W), power_connector (AC inlet type not stated in the datasheets found; 2 power cords supplied), USB connector type (USB-A assumed; manual only says 'USB ports'), Ethernet control port speed, MCO 5-pin connector mapping (mapped to 'phoenix'), Exact port positions/numbering on the rear panel, Dimensions with rack ears (width given: 439.8 mm without ears, 482.4 mm with handles; height differs between datasheet revisions: 177 mm vs 221.2 mm with handles)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

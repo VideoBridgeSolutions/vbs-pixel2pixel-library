@@ -1,6 +1,6 @@
 {
  "id": "embedder-audio-vers-sdi-ultrahd-blackmagic-6gsdi",
- "brand": "Embedder",
+ "brand": "BLACKMAGIC DESIGN",
  "model": "Audio vers SDI UltraHD BlackMagic 6GSDI",
  "category": "converter",
  "dims": {
@@ -124,7 +124,7 @@
   "https://store.jigsaw24.com/products/blackmagic-design-mini-converter-audio-to-x064aak"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (only a single 8.4 W figure is published; entered as max_w), power_connector (external 12V DC adapter; the DC barrel jack type is not in the allowed list and not specified), port sides (front/rear not confirmed in any source, so omitted), USB connector type (assumed USB-B family; mini-B not confirmed), dimensions and weight come from retailer listings that match the Blackmagic specs in inches/oz; the Blackmagic product page fetched did not show them, audio jack wiring (TRS) taken from the sister SDI to Audio 4K product, not confirmed for this model",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

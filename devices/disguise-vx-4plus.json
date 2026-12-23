@@ -853,7 +853,7 @@
   "https://www.disguise.one/en/products/vx-4plus"
  ],
  "confidence": "verified",
- "notes": "Typical power, PSU count/redundancy not stated (peak 785 W). Mgmt port connector unknown; USB type assumed. Optical ADAT/S-PDIF (Toslink), headphone jack and LTC/VITC timecode inputs not modelled (no connector id). Width with rack handles 483 mm.\nIA — non confirmé : typ_w (not published), psu count (single powerCON True1 inlet; internal PSU count not stated), max_w: 785 W in current sheets vs 860 W in Q3 2022 sheet, USB connector type and front/rear split, headphone jack and MIDI panel side, management port connector type (assumed RJ45), TOSLINK connector not in enum; ADAT/SPDIF signal approximated as aes, SDI connector is HD-BNC (mapped to bnc), HDMI outputs depend on fitted VFC cards",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

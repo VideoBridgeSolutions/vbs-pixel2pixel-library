@@ -237,7 +237,7 @@
   "https://www.tp-link.com/au/business-networking/soho-switch-unmanaged/tl-sg1024/"
  ],
  "confidence": "partial",
- "notes": "IA — non confirmé : kg (weight: no manufacturer figure found; only a reseller listing of 2.54 kg), typ_w (typical power consumption: not published, only max), power_connector (inlet type not stated in the datasheet; only 'Power Cord' in the package contents), port side front/rear (not stated in the sources found, so no side was set), d_mm (180 mm on US page; 140 mm on AU page for V16), max_w (varies by version/region: 13.08-14.08 W), model identification (assumed TL-SG1024 from a vague product name)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

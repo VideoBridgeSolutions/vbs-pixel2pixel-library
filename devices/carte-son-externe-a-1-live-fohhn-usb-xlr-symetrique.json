@@ -1,6 +1,6 @@
 {
  "id": "carte-son-externe-a-1-live-fohhn-usb-xlr-symetrique",
- "brand": "carte",
+ "brand": "FOHHN",
  "model": "Carte son Fohhn USB /XLR",
  "category": "audio",
  "dims": {
@@ -104,7 +104,7 @@
   "https://allevents.fr/index.php/catalogue/sonorisation-2/peripheriques/fohhn-carte-son-a1-live/"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : kg (190 g from resellers only, not on Fohhn page), typ_w (not published; USB bus-powered), max_w (not published; USB bus-powered), power_connector (none; powered over USB), USB connector type (manufacturer says only 'USB 1.1 port'; USB-B assumed), port side (front/rear) not specified by manufacturer, XLR output count per side/pinout details beyond 2 × XLR male",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

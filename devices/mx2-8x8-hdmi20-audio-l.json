@@ -1,6 +1,6 @@
 {
  "id": "mx2-8x8-hdmi20-audio-l",
- "brand": "•",
+ "brand": "LIGHTWARE",
  "model": "MX2-8x8-HDMI20-Audio-L",
  "category": "matrix",
  "dims": {
@@ -296,7 +296,7 @@
   "https://catalogue.lang-ag.com/files/14634/10688.pdf"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (no typical figure published; only 10 W no-signal and 75 W max), power inlet connector exact type (datasheet says 'IEC standard'; C14 assumed), port side (front/rear) for connectors: not explicitly stated; rear assumed, USB could be elsewhere, Ethernet speed and port count for RS-232/Ethernet/USB (counts of 1 assumed), USB mini connector type has no exact enum value (usb-b used), number of power supplies (single built-in universal PSU inferred)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

@@ -183,7 +183,7 @@
   "https://www.huss-licht-ton.de/product_info.php/en/BriteQ-PD-32-SHGE-Power-Distribution/info/18625.html"
  ],
  "confidence": "verified",
- "notes": "Input CEE 32A 5p on 1.5 m cable, 3x32 A 400 V. Dimensions only in drawings (not extracted); width = 19\" nominal. Breaker curve letter and RCD type (A/AC) not stated. Socket variants /FR, /GE (Schuko), /SA. Source is Briteq (Beglec) manual hosted by a reseller.\nIA — non confirmé : w_mm (only stated as 19\" rack width), h_mm (only stated as 3U), typ_w / max_w own consumption (not published; 22,080 W is distribution capacity), psu (not applicable - passive distributor), port sides front/rear not confirmed, depth 258 mm from reseller copies of manual data, not the Briteq product page, weight: Briteq site 8.78 kg vs manual/reseller 8.8 kg",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

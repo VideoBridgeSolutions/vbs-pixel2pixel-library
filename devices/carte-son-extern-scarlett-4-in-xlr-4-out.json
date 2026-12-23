@@ -1,6 +1,6 @@
 {
  "id": "carte-son-extern-scarlett-4-in-xlr-4-out",
- "brand": "carte",
+ "brand": "FOCUSRITE",
  "model": "son extern Scarlett 4 IN-XLR 4 OUT",
  "category": "audio",
  "dims": {
@@ -290,7 +290,7 @@
   "https://djtechreviews.com/reviews/audio-interfaces/focusrite-scarlett-4i4"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (Focusrite gives no typical power figure), max_w (only bus spec of 5V/1.5A is given, no wattage stated by manufacturer), psu (no internal PSU; bus-powered via USB-C, optional external 5V adapter - count not confirmed), rack (desktop unit, not rack-mounted; u set to 0), MIDI In/Out DIN-5 connectors (taken from a review citing the user guide; not seen in the manufacturer spec snippet), exact model identification (\"Scarlett 4 IN-XLR 4 OUT\" assumed to be the Scarlett 4i4 4th Gen)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

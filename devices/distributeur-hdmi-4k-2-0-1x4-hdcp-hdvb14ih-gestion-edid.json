@@ -115,7 +115,7 @@
   "https://impact-even.com/produits/hdv-b14ih/"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : max_w (manual lists only 'Power Consumption 2W', not split into typical/max; 2W entered as typ_w), power_connector (external 5V/1A DC adapter jack; barrel connector type not stated and not in the allowed list; no AC inlet on the unit), port side (front/rear not confirmed in text of the manual), rack/u (desktop unit, not rack-mounted; no rack ears in datasheet, u set to 0)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

@@ -426,7 +426,7 @@
   "https://www.manula.com/manuals/green-hippo/hippotizer-v4/4.6.4/en/topic/boreal-mk2"
  ],
  "confidence": "verified",
- "notes": "Height not stated (4U => 177.8 mm nominal). Width 480 mm / depth 660 mm with ears. Max consumption 1000 VA (W not stated), 100-250 V. PSU count not stated. Network connectors not stated. No separate genlock input listed (genlock stated on all outputs).\nIA — non confirmé : h_mm (not given on the MK2 page; the previous-generation Boreal+ datasheet lists 175 mm, but this is not confirmed for MK2), typ_w (no typical power consumption published), max_w (manufacturer gives 1000VA, not W), 10Gb network connector type (RJ45 vs SFP+ not stated), Genlock connector type and count (BNC assumed), Network port counts as 'io' direction and exact XLR channel counts (stereo = 2 assumed), w_mm (425 mm is body width; 480 mm with rack ears), PSU count of 1 (from architectural spec: single integrated 1000W PSU), Power loop output is listed on the manufacturer page, but the connector count is inferred as 1, Hardware EDID emulation applies to HDMI model only (not a port field)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

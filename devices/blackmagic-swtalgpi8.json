@@ -1,6 +1,6 @@
 {
  "id": "blackmagic-swtalgpi8",
- "brand": "blackmagic",
+ "brand": "BLACKMAGIC DESIGN",
  "model": "SWTALGPI8",
  "category": "control",
  "dims": {
@@ -145,7 +145,7 @@
   "https://www.mediacastsys.com/blackamgic-design/gpi-tally-interface.html"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : kg (weight: retailers disagree: 120 g, 417 g, 450 g, ~558 g/1.23 lb; the manufacturer PDF text I retrieved did not include the physical table), typ_w (not published in the data found), max_w (not published in the data found), w_mm/d_mm orientation (only retailer-sourced, not read from the Blackmagic PDF), power inlet connector type (12 V DC external adapter; barrel type assumed), USB connector type (USB 2.0 confirmed, connector shape not stated), Ethernet port count (2 inferred from 'loop through'), front/rear placement of every port (not stated in the data found), rack: none (desktop unit, not rack-mountable per specs)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

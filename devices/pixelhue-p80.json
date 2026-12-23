@@ -998,7 +998,7 @@
   "https://pixelpitchers.com/pixelhue/p80"
  ],
  "confidence": "partial",
- "notes": "Ports = fixed base unit, both input slots empty (up to 28 input channels with cards). 4 of the 8 fixed HDMI inputs share a channel with the 4 DP 1.2 inputs (one active). Main HDMI outs in 4 pairs (copy or split); OPT outs copy HDMI (10G SFP). LTC In, USB-C and Dante marked future update; LTC connector type not stated. Ethernet connector type not stated (RJ45 assumed). Max 450 W, no typical figure; 2 AC inlets (primary + backup), inlet type not stated.\nIA — non confirmé : typ_w (not published), power_connector (AC inlet type not stated, IEC C14 likely but unconfirmed), OPT 100G link connector type (QSFP assumed), LTC IN connector type, Genlock connector type (BNC assumed, not explicitly stated), USB configuration differs between spec revisions (rear USB 3.0 Type-A + Type-C vs front USB 2.0 Type-A), Signal type for 100G link (proprietary, mapped to eth100g), rack units taken from reseller description (4RU) plus 177 mm height; 4RU also in manufacturer spec v1.3.0",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

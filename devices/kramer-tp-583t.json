@@ -130,7 +130,7 @@
   "https://www.shi.com/product/37162197/Kramer-DigiTOOLS-TP-583T"
  ],
  "confidence": "verified",
- "notes": "Power: 12 V DC 2 A adapter, 480 mA consumption (typW 5.8 W computed from these). DC connector not stated. Rack: 3 units per 1U with optional RK-3T-B adapter. IR 3.5 mm jack not modelled (no connector id). Pairs with TP-583R.\nIA — non confirmé : typ_w (no typical consumption published), max_w (calculated from 12V x 480mA, not a stated wattage), power_connector (DC barrel jack, not in the connector enum), port side front/rear (not confirmed without the user manual PDF), IR signal type (no matching enum value), rack (standalone unit, not rack mounted unless using an optional rack adapter), official Kramer datasheet PDF not directly retrieved; values come from retailer pages reproducing the Kramer specs",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

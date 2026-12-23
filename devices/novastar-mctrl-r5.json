@@ -369,7 +369,7 @@
   "https://www.prodj.com/products/adj-mctrl-r5"
  ],
  "confidence": "verified",
- "notes": "NovaStar spec V1.0.4. 25 W rated. 10G OPT fiber/connector type not stated (SFP+ assumed). Power connector not stated. 1U inferred from 52 mm. Ethernet outputs carry no audio. Supports arbitrary rotation.\nIA — non confirmé : u (manufacturer gives height 52 mm but no explicit 'U' rating; 1U assumed from 19-inch width), max_w (manufacturer only gives 'rated power consumption 25 W'; no separate max figure; typ_w uses the rated value), psu count (datasheet shows a single AC power input; number of PSUs not stated), power_connector (inlet type not specified in datasheet text; left blank), SDI input connector type (BNC assumed), Genlock IN/LOOP connector type (BNC assumed), Optical output connector type (LC assumed; only '10G optical ports' stated), Front panel layout details beyond the USB port (LCD, knob)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

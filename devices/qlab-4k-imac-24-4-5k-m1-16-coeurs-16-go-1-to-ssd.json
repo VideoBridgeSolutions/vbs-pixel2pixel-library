@@ -147,7 +147,7 @@
   "https://computers.woot.com/offers/apple-24-imac-m1-8x8-core-2021z-1"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w, max_w, power_connector (inlet on the external power brick not documented in sources), rack (not rackmountable), headphone jack side placement (side edge, not front/rear), QLAB 4K-specific manufacturer datasheet (not found; Apple iMac specs used)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

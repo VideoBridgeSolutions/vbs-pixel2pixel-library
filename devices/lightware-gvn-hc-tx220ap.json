@@ -362,7 +362,7 @@
   "https://assets.prod.pim.lightware.com/assets/File-Downloads/Marketing-Literature/Product-Brief/GVN-HC-TX220AP-DNT_Product_Brief_Online.pdf"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : Front/rear placement of each port (not stated in the sources I found, so 'side' is left empty), Typical power consumption: 10 W is a family-level marketing figure ('around 10 watts'), not a datasheet value for this model, DC inlet connector: the User Manual says 2-pole Phoenix on HC models, but the A&E spec dataset says 'barrel locking connector'. I used phoenix, Serial port standard: the dataset lists a 3-pole Phoenix with command-injection mode and serial parameters, but the snippets I saw do not name RS-232 explicitly, Whether other ports exist (GPIO, USB-A, etc.) that I could not see in the full dataset, Height: 26 mm (manual/web) vs 25 mm (DNT product brief), Exact signal type for the USB-C ports (DP 1.2a alt mode, USB 2.0), because no exact enum value fits. I used 'usb'",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

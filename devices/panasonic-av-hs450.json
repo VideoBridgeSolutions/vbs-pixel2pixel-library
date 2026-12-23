@@ -187,7 +187,7 @@
   "https://na2.panasonic.com/us/us/us/us/audio-video-solutions/broadcast-cinema-pro-video/switchers/av-hs450-hdsd-video-switcher"
  ],
  "confidence": "partial",
- "notes": "IA — non confirmé : typ_w (no typical power consumption published; only 120 W 'power consumption'), max_w (120 W is the published power consumption figure, not explicitly labelled as maximum), power_connector (AC inlet type not stated in the sources found; likely IEC C14 but not confirmed), front-panel connectors (none documented for the mainframe in the sources found), side (rear placement assumed from typical layout, not explicitly stated), TALLY/GPI D-sub 50-pin port omitted (no matching connector enum), exact signal enums for SDI (HD/SD only) and 100 Mbps LAN, Ref In direction and loop-through (io used)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

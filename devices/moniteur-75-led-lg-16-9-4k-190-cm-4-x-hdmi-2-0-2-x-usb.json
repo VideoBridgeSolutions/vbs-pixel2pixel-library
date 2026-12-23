@@ -97,7 +97,7 @@
   "https://www.ldlc.com/fiche/PB00273882.html"
  ],
  "confidence": "partial",
- "notes": "IA — non confirmé : Exact LG model reference (no model number in the title; several LG 75\" TVs match), u (rack units; not rack-mounted, 0 presumed but not confirmed), w_mm / h_mm / d_mm, kg, typ_w, max_w, psu (number of power supplies), power_connector (inlet connector), rack, Port placement (front/rear/side) for HDMI and USB, USB version and HDMI port labels (ARC etc.), Other ports (Ethernet, RS-232C, audio out, optical, RF, CI+) - model-dependent, not confirmed, Manufacturer datasheet (only retailer pages found for the 4 x HDMI 2.0 / 2 x USB models)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

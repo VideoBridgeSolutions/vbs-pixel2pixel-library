@@ -249,7 +249,7 @@
   "https://www.rentex.com/rental-products/barco-s3/"
  ],
  "confidence": "verified",
- "notes": "Standard full config 12 in / 10 out: 2x HDMI/DP input cards + 1x SDI input card; 1x HDMI + 1x SDI output card + MVR card. DP inputs are DP 1.1 (mapped to dp12, closest id). SDI is 3G ('6G ready'). 700 W rating, no typical; 2 hot-swap redundant PSUs, inlet type not stated. S3-4K Jr: same chassis, 8 in / 4 out. S3D sync DIN ports not modelled.\nIA — non confirmé : typ_w (no typical power consumption published), power_connector (AC inlet type not stated in the datasheet), port side front/rear (datasheet does not say; not set), USB port count and EtherCon connector type (reseller data only), S3D Sync DIN pin type (din5 is assumed), Link/expansion ports (optical/CXP) not specified in datasheet, max_w conflict: 826 W on Barco S3-4K sheet vs 700 W on reseller listings",
+ "notes": "",
  "defaultCfg": {
   "cards": {
    "input-slot": [

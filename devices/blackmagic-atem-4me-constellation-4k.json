@@ -1,6 +1,6 @@
 {
  "id": "blackmagic-atem-4me-constellation-4k",
- "brand": "Blackmagic Design",
+ "brand": "BLACKMAGIC DESIGN",
  "model": "ATEM 4 M/E Constellation 4K",
  "category": "switcher",
  "dims": {
@@ -860,7 +860,7 @@
   "https://www.broadcastbruce.com/product/atem-constellation-4k-4-m-e/"
  ],
  "confidence": "partial",
- "notes": "Fixed I/O. 24 aux outputs (PGM/PVW/any source) + 4 multiview SDI; one selectable HD down-converted PGM output (listed separately, may share a connector - unclear). Remote port is RJ12 (RS-422) - no connector id, left null. Audio not modelled: 2x 1/4in jack in/out, MADI 1 in / 2 out BNC, 5-pin XLR talkback in/out, RJ45 talkback. Tally via Ethernet to separate GPI and Tally Interface. 255 W, 2 internal PSUs (redundancy not explicitly stated). Dimensions/weight only shown as image on BMD site - null.\nIA — non confirmé : typ_w (manufacturer lists TBA), max_w (manufacturer lists TBA), USB-C port location (front/rear), Talkback 3rd-party connector type (RJ45 in spec table vs RJ12 in marketing text), Dimension axis order (482 x 337 x 90 mm assumed W x D x H), IEC C14 inlet type confirmed by reseller (B&H) only, not manufacturer",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

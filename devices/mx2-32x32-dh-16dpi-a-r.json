@@ -1,6 +1,6 @@
 {
  "id": "mx2-32x32-dh-16dpi-a-r",
- "brand": "•",
+ "brand": "LIGHTWARE",
  "model": "MX2-32x32-DH-16DPi-A-R",
  "category": "matrix",
  "dims": {
@@ -898,7 +898,7 @@
   "https://penguinmediasolutions.com/sales/lightware/matrices-switchers/mx2-32x32-dh-16dpi-a-r"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : kg (weight not found in available sources), typ_w (power consumption for this exact model not found), max_w (power consumption for this exact model not found; only the sibling MX2-32x32-HDMI20-A-R is published at 98 W / 167 W), d_mm (depth: mechanical drawing figures were garbled, so not confirmed), Exact width: 483 mm is with rack ears, chassis 440.5 mm (from drawing, mapping not fully confirmed), LAN speed (eth1g assumed from the etherCON connector), Front-panel connectors (none documented; front has LCD and buttons), Audio output port numbering (the manufacturer's table says 1-8 and 33-40; another reseller text describes it differently), Exact datasheet PDF (MX2-32x32-DH-16DPi-A-R_v05) could not be opened; data comes from the manufacturer web page and user manual",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

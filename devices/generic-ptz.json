@@ -115,7 +115,7 @@
  "picFront": null,
  "src": [],
  "confidence": "verified",
- "notes": "Générique : dimensions, poids et consommation indicatifs ; choisir les ports présents dans le synoptique. Alimentation 12 V ou PoE (port Ethernet) : retirer le port 230 V si alimentée en PoE.",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

@@ -327,7 +327,7 @@
   "https://www.downloads.netgear.com/files/GDC/M4250/M4250_Brochure.pdf"
  ],
  "confidence": "verified",
- "notes": "AV Line. PoE budget 125 W. typW = consumption without PoE load, maxW = with full PoE. Internal fixed PSU, C14 with on/off switch. Ports on rear; reversible mounting puts them at front. Port numbering order assumed.\nIA — non confirmé : typ_w: Netgear does not publish a 'typical' figure; 17.32W (no PoE) used as proxy, max_w: 163.9W is Netgear's 'with PoE' consumption, not an explicitly labelled maximum (third-party NetBox lists 175W, not used), USB-A storage port: not confirmed for this model (the datasheet bullet appears to belong to another M4250 model), so omitted, Front-panel connectors: none confirmed (front has LEDs only), Exact AC input voltage range / PSU rating: not found in the retrieved text; signal set to ac230 as a generic assumption, Datasheet PDF was only partly readable; values come from the Netgear product page and datasheet excerpts",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

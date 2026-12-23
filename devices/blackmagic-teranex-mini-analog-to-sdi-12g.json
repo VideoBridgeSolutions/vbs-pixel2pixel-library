@@ -1,6 +1,6 @@
 {
  "id": "blackmagic-teranex-mini-analog-to-sdi-12g",
- "brand": "blackmagic",
+ "brand": "BLACKMAGIC DESIGN",
  "model": "teranex mini Analog to SDI 12G",
  "category": "converter",
  "dims": {
@@ -228,7 +228,7 @@
   "https://studiocare.com/products/blackmagic-design-convntrm-bb-ansdi-teranex-mini-analog-to-sdi-12g"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w, max_w (manufacturer gives one power figure; resellers disagree: 15 W vs 16 W), exact physical dimensions and weight not seen on the blackmagicdesign.com page excerpt; taken from reseller listings, Ethernet link speed, u/rack: 1U third-rack inferred from the 3-per-1U rack shelf, not a datasheet field, exact analog video BNC wiring per mode (Y/composite, B-Y/Y, R-Y/C) taken from manual excerpts",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

@@ -423,7 +423,7 @@
   "https://www.bhphotovideo.com/c/product/1836355-REG/roe_visual_311003_00202_processor_brompton_tessera_s8.html"
  ],
  "confidence": "partial",
- "notes": "Brompton datasheet Mar 2025; 2U per Brompton compare page. 8 x 1G outputs, ~525K px each at 8bpc 60 Hz, 4.5 Mpx total. Output connector (Neutrik etherCON) and IEC C14 inlet from ROE 2021 sheet. Power W not published (100-240 V, 1.2-0.6 A). Datasheet lists SDI thru only.\nIA — non confirmé : typ_w (not published; only current 1.2-0.6A given), max_w (not published in W), power inlet type IEC C14 confirmed by ROE/B&H, not seen explicitly in Brompton datasheet text, psu count (single switched autoranging PSU implied, redundancy not mentioned), management Ethernet connector type (RJ45 vs etherCON not confirmed), genlock and SDI connector type BNC assumed (standard, not explicitly stated), DisplayPort version (DP++ stated, version not confirmed), rack units 2U derived from 88.9 mm height and reseller data",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

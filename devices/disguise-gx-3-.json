@@ -792,7 +792,7 @@
   "https://help.disguise.one/hardware/gx-range/common-operations/audio-input-and-output"
  ],
  "confidence": "verified",
- "notes": "Network connector types not stated. 2025 sheet: 440x176x595 mm, 17.7 kg; older sheet: 445x178x593 mm, 14.4 kg (2025 values used). Peak 700 W; typical/PSU count not stated. Toslink ADAT/S-PDIF and headphone not modelled.\nIA — non confirmé : typ_w, psu (number of power supplies), HDMI version of default VFC (HDMI 2.0 per GX 3 sheet, not confirmed for GX 3+), 10GbE and MGMT connector type (RJ45 vs etherCON) and MGMT speed, exact SDI connector split (spec says 3x12G or 12x3G; panel drawing lists 8x 3G + 3x 12G), front headphone jack direction (GX 3 sheet lists it as input; audio guide calls it a monitoring socket), Toslink connector not in enum",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

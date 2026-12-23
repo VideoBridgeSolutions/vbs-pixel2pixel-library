@@ -442,7 +442,7 @@
   "https://www.lightware.com/en/products/AV-over-IP/gvn-lws-1g-26g4f-p"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (NETGEAR gives 401 W with PoE, 35.8 W without PoE and 23.4 W standby; no single 'typical' figure), power inlet connector (C14 comes from a reseller listing; the NETGEAR guide only says AC receptacle, 4.4 A), exact physical layout of ports per panel (the 'rear-facing' statement comes from the product description, not a port-by-port diagram), number of PSUs (inferred: single power cable supplied for this model; the PoE++ model has two), whether the 2 extra 1G ports are RJ45 only or combo with SFP",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

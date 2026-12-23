@@ -132,7 +132,7 @@
   "https://www.broadbandbuyer.com/products/47750-netgear-gsm4210pd-100eus/specifications/"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : Exact model: the request was ambiguous and I assumed GSM4210PD / M4250-9G1F-PoE+, the only NETGEAR AV-line switch described as '8-port'; the M4250-8G2XF-PoE+ and the GS108/GS308 families are other candidates, typ_w: no typical power consumption figure in the manufacturer data, max_w: 132.25W is the 'with PoE' consumption on retail/product pages; the datasheet's own max-consumption table was not clearly legible and one reseller lists 401W, power_connector: the switch has a DC receptacle (54V 2.4A) fed by an external adapter; no matching enum value, so left empty, u / rack: desktop unit, rack kit not confirmed; third-party NetBox lists '1U half-depth', side of the 8 PoE+, RJ45 and SFP data ports: datasheet says all ports are at the back for AV line models; not explicitly confirmed for the desktop model, USB-C console signal listed as usb; the datasheet does not give a serial signalling spec, PSU count: 1 external adapter, not an internal PSU",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

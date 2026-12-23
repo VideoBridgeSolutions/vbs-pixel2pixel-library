@@ -275,7 +275,7 @@
   "https://www.manualslib.com/manual/2176828/Megapixel-Helios.html"
  ],
  "confidence": "verified",
- "notes": "Megapixel brochure PDF could not be parsed. 1 RU; 8 x 10G fiber outputs to Megapixel switches (SFP+ assumed); 100G QSFP input with ST 2110/IPMX; up to 35 Mpx. Weight 3.9 kg, 50 W and IEC C13/C14 from ROE 2020 sheet (HELIOS 8K). Dimensions, genlock, USB unknown. LAN connector type not stated.\nIA — non confirmé : typ_w (worked out from the 256 BTU/hr heat load, not a stated wattage), max_w (not published; only 3 A / 3.8 A input current rating), psu count of 2 is based on 'redundant power' wording and is assumed to mean two IEC C14 inlets, front panel ports (only LCD + knob documented), QSFP 100G card is optional; exact port count/placement of HDMI 2.1 card",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

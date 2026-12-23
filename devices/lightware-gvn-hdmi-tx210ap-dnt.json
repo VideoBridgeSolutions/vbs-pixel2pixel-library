@@ -367,7 +367,7 @@
   "https://www.avc-group.com/assets/products/Lightware/pdf-manuals/lightware-um-gvn_series.pdf"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (no typical power consumption published), max_w (conflicting: 14 W in user manual vs 11 W on web spec table; brief says <10 W for non-DNT), kg (conflicting: 692 g in manual vs 712 g on web spec table), h_mm (25 mm in brief vs 26 mm on web table), side (front/rear) for every port: the available text does not say which panel each connector is on, Control LAN RJ45 presence and exact count on this model, Analog audio connector type (Phoenix pole count) for the TX210AP-DNT, USB-A ports on the transmitter (only a USB-B is confirmed), rack (not rack-mounted; shelf-compatible only), u set to 0, Dante physical port (appears to share the GVN network RJ45, not confirmed)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

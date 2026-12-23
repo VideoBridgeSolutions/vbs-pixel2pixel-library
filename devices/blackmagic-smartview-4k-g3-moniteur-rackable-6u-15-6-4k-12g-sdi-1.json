@@ -1,6 +1,6 @@
 {
  "id": "blackmagic-smartview-4k-g3-moniteur-rackable-6u-15-6-4k-12g-sdi-1",
- "brand": "blackmagic",
+ "brand": "BLACKMAGIC DESIGN",
  "model": "SMARTVIEW/4K-G3 Moniteur rackable 6U 15.6” 4K 12G-SDI 1",
  "category": "monitor",
  "dims": {
@@ -167,7 +167,7 @@
   "https://shop.solotech.com/products/blackmagic-design-smartview-4k-g3-monitor"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (official gives only a single '24 W' figure; not split into typical/max - 24 W put in max_w), dimensions and weight (from retailers, not confirmed on the official page text retrieved), USB connector type (Mini-USB 2.0 per reseller; mapped to usb-b as nearest), number of RJ45 ports (official Blackmagic text lists 1 x 10G RJ-45; one reseller lists 2 x LAN), front/rear port placement (assumed all connectors on rear; official page doesn't state it in retrieved text), SFP cage direction/type (SFP+ per reseller; official says 'SFP optical fiber connector cage'; in/out via module), tally signal type (mapped to gpio)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

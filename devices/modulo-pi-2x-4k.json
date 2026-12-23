@@ -202,7 +202,7 @@
   "https://www.modulo-pi.com/media-servers/modulo-player/"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : psu (number of power supplies not stated; a single 850 W PSU is implied), power_connector (inlet connector not stated; only 'EU power cord' is supplied), max_w (850 W is the PSU rating; no measured maximum consumption is given), side (front/rear placement of the ports is not stated), USB port types and counts (USB-A for the Gen 1 ports is inferred from 'USB 3.2 Gen 1'; the Gen 2 port is stated as USB-C), exact weight for the 2024-1 revision (~20 kg comes from older sheets and a reseller), exact dimensions for the 2024-1 revision (the sheet excerpt shows only 175 mm and 470 mm; width 427 mm is from an older/reseller copy), u (4U comes from the older spec sheet revisions), audio outputs (none built in), genlock and live capture (optional cards, not standard)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

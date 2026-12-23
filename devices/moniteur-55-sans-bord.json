@@ -308,7 +308,7 @@
   "https://automa.net/product/panasonic/th-55lfv9-65e1fdd4df5450fa9c06773b"
  ],
  "confidence": "partial",
- "notes": "IA — non confirmé : Exact manufacturer/model (the name 'Moniteur 55'' sans bord' is generic; Panasonic TH-55LFV9 assumed), Number of power supplies (not stated in datasheet), Power inlet connector type (not stated in datasheet), Front/rear side of each connector (not stated in text; side left unset), Typical power: 103 W is the 'on mode average' figure, not a declared typical, Depth: 98.0 mm vs 95 mm between Panasonic documents, RCA audio in (L/R pair) and external speaker output not included (no matching enum connector)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

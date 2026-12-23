@@ -123,7 +123,7 @@
   "https://strattoncamera.com/pdf/AJA_manual_Hi5.pdf"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : kg (weight not found in the manufacturer's Hi5 manuals; an eBay listing says 1.6 lb, which looks like shipping weight, so it was not used), typ_w / max_w (3 W in the 2008 manual vs 7.5 W supply capacity in the 2014 manual; no measured maximum given), power_connector (the manual does not name the DC jack type; dcbarrel is assumed), side (front/rear) of each connector (the manual does not say; all marked rear as an assumption), SDI signal enum (HD-SDI 1.5G is not an enum option, so sdi3g is used as the closest), HDMI version (not stated in the original Hi5 manual; hdmi14 is an assumption)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

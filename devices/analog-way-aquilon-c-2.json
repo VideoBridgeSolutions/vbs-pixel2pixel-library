@@ -463,7 +463,7 @@
   "https://manuals.plus/m/867dcc503fc4c62c81780053e57fc648d9d980f512f79f98d13982db52ceab3f"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (typical power consumption: not given by the manufacturer, only max 740 W), power_connector (AC inlet type not stated in datasheet; 2 power cords are supplied), Tally/GPI-O port: connector type and count, Device Sync port(s): connector type and count, LAN/Ethernet control port count and speed, Rear USB and front USB connector type (assumed USB-A), Output card slot count (6 in latest datasheet vs 4 in older one), Exact fixed I/O of a base unit (modular; depends on installed cards), Weight (31.5 kg latest datasheet vs 29.8 kg in the 2021 datasheet)\nIA — non confirmé : typ_w (typical power consumption not published), power_connector (inlet type not stated in the datasheet; a reseller lists IEC C13 for the C+ only), Number and exact connector type of Ethernet control port(s), Exact physical type of the MCO 5-pin connectors (mapped to phoenix), Rear-panel position of Dante/USB/sync ports (assumed rear; front has USB + OLED), Weight varies by source (29.8 kg base datasheet vs 31.5 kg Link version), Fixed card ports (input/output) are modular so they are listed as slots rather than fixed ports, Optional Link cards (6x QSFP+ 40G) and 'Device Sync' port not detailed",
+ "notes": "",
  "defaultCfg": {
   "cards": {
    "slot-1": [

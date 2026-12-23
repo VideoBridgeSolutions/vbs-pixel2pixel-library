@@ -232,7 +232,7 @@
   "https://www.novelty.fr/wp-content/uploads/downloaded/downloads/materiel_manuels/lightware_modex_manuel.pdf"
  ],
  "confidence": "partial",
- "notes": "IA — non confirmé : Rear/front placement of the optical LC connector (assumed rear), Exact power inlet variant per SKU (IEC C14 assumed; PowerCON is also listed), Exact video/audio output connectors (depend on the installed module, so none listed), Ethernet signal speed (10/100 only, so eth1g is an approximation), Weight discrepancy: 1.95 kg vs 1.85 kg excluding modules, Number of power supplies (assumed 1 internal PSU, not explicitly stated), Dimensions come from the manual and a reseller summary, not a standalone Lightware datasheet, Typical/max power consumption for the frame only, taken from the Lightware brochure hosted by a reseller",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

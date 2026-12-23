@@ -1,6 +1,6 @@
 {
  "id": "blackmagic-videohub-40x40",
- "brand": "blackmagic",
+ "brand": "BLACKMAGIC DESIGN",
  "model": "Videohub 40x40",
  "category": "matrix",
  "dims": {
@@ -757,7 +757,7 @@
   "https://disksystems.cz"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : w_mm, h_mm, d_mm, kg, typ_w, max_w, psu, power_connector, Ref In signal type for this model, Ethernet speed, USB connector type, RS-422 connector type (DB9 vs RJ11) and count, reference loop output (not confirmed on this model)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

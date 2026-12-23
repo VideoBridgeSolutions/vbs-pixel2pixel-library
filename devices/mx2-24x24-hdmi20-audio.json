@@ -1,6 +1,6 @@
 {
  "id": "mx2-24x24-hdmi20-audio",
- "brand": "•",
+ "brand": "LIGHTWARE",
  "model": "MX2-24x24-HDMI20-Audio",
  "category": "matrix",
  "dims": {
@@ -649,7 +649,7 @@
   "https://catalogue.lang-ag.com/files/14634/10688.pdf"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : kg: the manual lists 9250 g for MX2-24x24-HDMI20 and 10090 g for -Audio-R, but gives no weight for the non-R -Audio model, so it is left blank, typ_w / max_w: the manual lists 53 W / 108 W for MX2-24x24-HDMI20, with no separate line for the -Audio model; the same figures appear for the -Audio-R in a third-party listing, power_connector: datasheet says only 'IEC standard'; C14 inlet is inferred, not stated, Ethernet speed: not stated by the manufacturer in the sources found, Port side (front/rear): the datasheet doesn't state it; all connectors are assumed rear, and the front panel is described only as LCD, buttons and rotary switch, Exact HDMI input numbers carrying audio: the manual table shows audio ports 1-8 for both inputs and outputs, but the mapping was not verified in detail, Dimensions: 440.5 x 177 x 280.2 mm are the manual's values for the 24x24 -Audio/-Audio-R/-R family",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

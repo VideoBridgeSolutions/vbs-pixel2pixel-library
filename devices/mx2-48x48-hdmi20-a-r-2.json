@@ -1,6 +1,6 @@
 {
  "id": "mx2-48x48-hdmi20-a-r-2",
- "brand": "•",
+ "brand": "LIGHTWARE",
  "model": "MX2-48x48-HDMI20-A-R",
  "category": "matrix",
  "dims": {
@@ -1148,7 +1148,7 @@
   "https://catalogue.lang-ag.com/files/15885/11392.pdf"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (Lightware gives only 108 W no-signal and 203 W max-signal; no typical figure, so none entered), side (front/rear) of every port group: the sources I found don't say which panel carries the HDMI, audio, RS-232, LAN, USB and AC inlets, LAN speed (eth1g is assumed for etherCON; not confirmed for this model), Exact count of audio Phoenix pins per port (5-pole stated in the series quick start guide, not in the model-specific sheet)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],

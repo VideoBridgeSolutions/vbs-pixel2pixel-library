@@ -125,7 +125,7 @@
   "https://www.bhphotovideo.com/c/product/1128870-REG/aja_3g_ama_3g_sdi_4_channel_analog_audio.html"
  ],
  "confidence": "verified",
- "notes": "IA — non confirmé : typ_w (only 5 W given, unclear whether typical or max), power_connector (DC jack type not stated in sources), port sides (front/rear not stated), USB connector type (assumed USB-B), weight (0.29 kg from reseller, not AJA page), rack/u (not rack-mountable; set u=0)",
+ "notes": "",
  "defaultCfg": null,
  "family": "",
  "alsoFits": [],
