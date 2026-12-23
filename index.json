@@ -1,8 +1,8 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 168,
- "date": "2026-12-23T10:41:57.783Z",
+ "version": 169,
+ "date": "2026-12-23T10:45:34.399Z",
  "count": 277,
  "items": [
   {
@@ -2099,8 +2099,8 @@
    "model": "CVT10",
    "category": "converter",
    "file": "devices/novastar-cvt10.json",
-   "hash": "27e91cf7",
-   "v": 4
+   "hash": "496b4b4c",
+   "v": 6
   },
   {
    "id": "novastar-cvt4k",
@@ -2499,5 +2499,5 @@
    "v": 1
   }
  ],
- "hash": "7a2cc5f4"
+ "hash": "9a92b05a"
 }
