@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 175,
- "date": "2026-12-23T16:13:34.059Z",
- "count": 281,
+ "version": 176,
+ "date": "2026-12-23T19:34:01.750Z",
+ "count": 283,
  "items": [
   {
    "id": "aja-3g-ama",
@@ -1374,6 +1374,24 @@
    "v": 6
   },
   {
+   "id": "generic-lcd-43",
+   "brand": "Générique",
+   "model": "LCD 43\"",
+   "category": "monitor",
+   "file": "devices/generic-lcd-43.json",
+   "hash": "80bd8c44",
+   "v": 7
+  },
+  {
+   "id": "generic-lcd-46",
+   "brand": "Générique",
+   "model": "LCD 46\"",
+   "category": "monitor",
+   "file": "devices/generic-lcd-46.json",
+   "hash": "1e8f533a",
+   "v": 6
+  },
+  {
    "id": "generic-mac-mini",
    "brand": "Générique",
    "model": "Mac mini",
@@ -2535,5 +2553,5 @@
    "v": 1
   }
  ],
- "hash": "e7d35057"
+ "hash": "b813be38"
 }
