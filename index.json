@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 166,
- "date": "2026-12-23T07:41:12.608Z",
- "count": 275,
+ "version": 167,
+ "date": "2026-12-23T10:37:04.325Z",
+ "count": 276,
  "items": [
   {
    "id": "aja-3g-ama",
@@ -1635,6 +1635,15 @@
    "v": 1
   },
   {
+   "id": "lightware-modex-tx",
+   "brand": "LIGHTWARE",
+   "model": "modex TX",
+   "category": "extender",
+   "file": "devices/lightware-modex-tx.json",
+   "hash": "cb0ca5df",
+   "v": 1
+  },
+  {
    "id": "luminex-giga-20t-giga-switch-16ports-4-x-10gb-1",
    "brand": "Luminex",
    "model": "GIGA-20T Giga switch 16ports + 4 x 10Gb 1",
@@ -2481,5 +2490,5 @@
    "v": 1
   }
  ],
- "hash": "29fc6ca6"
+ "hash": "e8af045a"
 }
