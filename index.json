@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 176,
- "date": "2026-12-23T19:34:01.750Z",
- "count": 283,
+ "version": 177,
+ "date": "2026-12-23T19:35:04.197Z",
+ "count": 288,
  "items": [
   {
    "id": "aja-3g-ama",
@@ -1392,6 +1392,51 @@
    "v": 6
   },
   {
+   "id": "generic-lcd-49",
+   "brand": "Générique",
+   "model": "LCD 49\"",
+   "category": "monitor",
+   "file": "devices/generic-lcd-49.json",
+   "hash": "8b1891b2",
+   "v": 6
+  },
+  {
+   "id": "generic-lcd-55",
+   "brand": "Générique",
+   "model": "LCD 55\"",
+   "category": "monitor",
+   "file": "devices/generic-lcd-55.json",
+   "hash": "ac5509f3",
+   "v": 6
+  },
+  {
+   "id": "generic-lcd-65",
+   "brand": "Générique",
+   "model": "LCD 65\"",
+   "category": "monitor",
+   "file": "devices/generic-lcd-65.json",
+   "hash": "fdbaec7d",
+   "v": 6
+  },
+  {
+   "id": "generic-lcd-75",
+   "brand": "Générique",
+   "model": "LCD 75\"",
+   "category": "monitor",
+   "file": "devices/generic-lcd-75.json",
+   "hash": "1609a507",
+   "v": 6
+  },
+  {
+   "id": "generic-lcd-98",
+   "brand": "Générique",
+   "model": "LCD 98\"",
+   "category": "monitor",
+   "file": "devices/generic-lcd-98.json",
+   "hash": "fe431bed",
+   "v": 6
+  },
+  {
    "id": "generic-mac-mini",
    "brand": "Générique",
    "model": "Mac mini",
@@ -2553,5 +2598,5 @@
    "v": 1
   }
  ],
- "hash": "b813be38"
+ "hash": "3878b4fe"
 }
