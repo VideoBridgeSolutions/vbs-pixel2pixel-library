@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 167,
- "date": "2026-12-23T10:37:04.325Z",
- "count": 276,
+ "version": 168,
+ "date": "2026-12-23T10:41:57.783Z",
+ "count": 277,
  "items": [
   {
    "id": "aja-3g-ama",
@@ -1635,6 +1635,15 @@
    "v": 1
   },
   {
+   "id": "lightware-modex-rx",
+   "brand": "LIGHTWARE",
+   "model": "Modex RX",
+   "category": "extender",
+   "file": "devices/lightware-modex-rx.json",
+   "hash": "74ea575b",
+   "v": 1
+  },
+  {
    "id": "lightware-modex-tx",
    "brand": "LIGHTWARE",
    "model": "modex TX",
@@ -2490,5 +2499,5 @@
    "v": 1
   }
  ],
- "hash": "e8af045a"
+ "hash": "7a2cc5f4"
 }
