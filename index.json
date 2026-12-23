@@ -1,9 +1,9 @@
 {
  "format": "p2p-gear",
  "schema": 1,
- "version": 165,
- "date": "2026-12-22T21:54:09.663Z",
- "count": 273,
+ "version": 166,
+ "date": "2026-12-23T07:41:12.608Z",
+ "count": 275,
  "items": [
   {
    "id": "aja-3g-ama",
@@ -1626,6 +1626,15 @@
    "v": 1
   },
   {
+   "id": "lightware-hdmi20-optc-tx220-pro",
+   "brand": "LIGHTWARE",
+   "model": "HDMI20-OPTC-TX220-Pro",
+   "category": "extender",
+   "file": "devices/lightware-hdmi20-optc-tx220-pro.json",
+   "hash": "c2a2f110",
+   "v": 1
+  },
+  {
    "id": "luminex-giga-20t-giga-switch-16ports-4-x-10gb-1",
    "brand": "Luminex",
    "model": "GIGA-20T Giga switch 16ports + 4 x 10Gb 1",
@@ -2193,6 +2202,15 @@
    "v": 2
   },
   {
+   "id": "panasonic-av-hs450",
+   "brand": "Panasonic",
+   "model": "AV-HS450",
+   "category": "switcher",
+   "file": "devices/panasonic-av-hs450.json",
+   "hash": "839605ac",
+   "v": 1
+  },
+  {
    "id": "panasonic-av-hs60c2e",
    "brand": "Panasonic",
    "model": "AV-HS60C2E",
@@ -2463,5 +2481,5 @@
    "v": 1
   }
  ],
- "hash": "e694730b"
+ "hash": "29fc6ca6"
 }
